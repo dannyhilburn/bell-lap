@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bell Lap — Mid-Distance Training</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="theme-color" content="#1d1628">
 <style>
 :root{
   /* Spoto High School (Riverview, FL) — Spartans: purple / black / grey */
@@ -94,7 +98,7 @@ tr.meetwk td{background:#1f1728}
 .hide{display:none}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
-@media(max-width:760px){.two,.three{grid-template-columns:1fr}.meetrow{grid-template-columns:1fr 1fr}.rep{grid-template-columns:26px 1fr 74px 74px;gap:6px;font-size:12.5px}}
+@media(max-width:760px){.two,.three{grid-template-columns:1fr}.meetrow,.racerow{grid-template-columns:1fr 1fr}.rep{grid-template-columns:26px 1fr 74px 74px;gap:6px;font-size:12.5px}}
 
 /* ---- phone pass (375-430px class devices) ----
    Fixes: iOS auto-zoom on form focus (inputs need >=16px), nav/button tap
@@ -122,6 +126,16 @@ tr.meetwk td{background:#1f1728}
   .seg h5 span{float:none!important;display:block!important;margin-top:4px}
   .auth-name{max-width:76px}
 }
+/* Standard and Endurance Mode */
+.end,body.endurance .trk{display:none}
+body.endurance .end{display:block}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-bottom:16px}
+.modes button{background:var(--panel2);border:1.5px solid var(--line);border-radius:11px;padding:14px;cursor:pointer;color:var(--ink);text-align:left;font-family:inherit}
+.modes button[aria-pressed=true]{border-color:var(--accent);background:#271a38}
+.modes b{display:block;font-size:14.5px;margin-bottom:4px}
+.modes span{font-size:12px;color:var(--dim);line-height:1.45}
+.racerow{grid-template-columns:1fr 145px 150px 140px 36px}
+.rep.steps{grid-template-columns:26px 1fr auto 76px}
 /* check-off, progress, Today */
 .ck{padding:9px 12px;font-size:12.5px}
 .ck.on{background:rgba(46,194,126,.16);border-color:var(--t);color:#8ff0c0}
@@ -191,13 +205,20 @@ tr.meetwk td{background:#1f1728}
 <!-- ================= 1 SETUP ================= -->
 <section id="s1">
   <h2>Build your season</h2>
-  <p class="sub">Training plans for the 800, 1600, 3200 and 5K — built backward from your championship meet. Fill this in once and you'll get every workout, with paces, for the whole season.</p>
+  <p class="sub end">Plans for 10K to 50 mile, built backward from your goal race. Fill this in once and you'll get every run, with paces, to race day.</p>
+  <p class="sub trk">Training plans for the 800, 1600, 3200 and 5K — built backward from your championship meet. Fill this in once and you'll get every workout, with paces, for the whole season.</p>
+
+  <div class="modes" role="group" aria-label="Kind of plan">
+    <button type="button" id="mode-track" aria-pressed="true" onclick="setMode('track')"><b>Standard</b><span>High school track and XC, 800 to 5K</span></button>
+    <button type="button" id="mode-endurance" aria-pressed="false" onclick="setMode('endurance')"><b>Endurance Mode</b><span>10K, half, marathon, 50K and 50 mile</span></button>
+  </div>
 
   <div class="warn" style="margin-bottom:16px">
     <b>Read this first.</b> If you have a coach, their workouts win. Use this to understand what you're doing and why, to fill in the days your team doesn't program, or to plan an off-season. Don't run two plans at once — that's how people get hurt. And if something hurts in a way that changes how you run, stop and tell someone. No workout here is worth a season.
   </div>
+  <p class="hint" style="margin:0 0 14px">New here? <a class="link" href="guide.html">Read the user guide</a>.</p>
 
-  <div class="card" style="margin-bottom:14px">
+  <div class="card trk" style="margin-bottom:14px">
     <div class="three">
       <div><label>Your main event</label>
         <select id="ev">
@@ -225,7 +246,7 @@ tr.meetwk td{background:#1f1728}
     </div>
   </div>
 
-  <div class="card" style="margin-bottom:14px">
+  <div class="card trk" style="margin-bottom:14px">
     <h4 style="margin:0 0 3px;font-size:14px">Your fitness</h4>
     <p class="hint" style="margin:0 0 14px">Two numbers, not one. A distance race tells us your aerobic fitness. A flat sprint tells us your speed. Most training apps only ask for the first one, which is why they're bad at the 800.</p>
     <div class="three">
@@ -261,6 +282,39 @@ tr.meetwk td{background:#1f1728}
     </div>
   </div>
 
+  <div class="card end" style="margin-bottom:14px">
+    <h4 style="margin:0 0 3px;font-size:14px">Your goal race</h4>
+    <p class="hint" style="margin:0 0 14px">Built for adults with a running base. High school runners should use Standard.</p>
+    <div class="three">
+      <div><label for="eRace">Distance</label><select id="eRace"><option value="10k">10K</option><option value="15k">15K</option><option value="half">Half marathon</option><option value="marathon" selected>Marathon</option><option value="50k">50K</option><option value="50mi">50 mile</option></select></div>
+      <div><label for="eGoal">Goal time (optional)</label><input id="eGoal" placeholder="h:mm:ss">
+        <div class="hint">Blank uses what your recent race supports.</div></div>
+      <div><label for="eStart">Plan starts</label><input id="eStart" type="date"></div>
+    </div>
+    <div id="races" style="margin-top:14px"></div>
+    <button type="button" class="btn ghost" onclick="addRace()">+ Add tune-up race</button>
+  </div>
+
+  <div class="card end" style="margin-bottom:14px">
+    <h4 style="margin:0 0 14px;font-size:14px">Where you are now</h4>
+    <div class="three">
+      <div><label for="eSeedD">Recent race</label><select id="eSeedD"><option value="5k">5K</option><option value="10k">10K</option><option value="15k">15K</option><option value="half" selected>Half marathon</option><option value="marathon">Marathon</option></select></div>
+      <div><label for="eSeedT">Time</label><input id="eSeedT" value="1:50:00" placeholder="1:50:00">
+        <div class="hint">From the last few months. Every pace comes from this.</div></div>
+      <div><label for="eLong">Longest run, past 4 weeks (mi)</label><input id="eLong" type="number" min="3" value="10">
+        <div class="hint">Long runs grow at most 10% beyond this at a time.</div></div>
+    </div>
+    <div class="three" style="margin-top:14px">
+      <div><label for="eVol">Miles per week right now</label><input id="eVol" type="number" min="8" value="30"></div>
+      <div><label for="ePeak">Most you want to run in a week</label><input id="ePeak" type="number" min="8" value="45"></div>
+      <div><label for="eDpw">Days per week you run</label><select id="eDpw"><option>4</option><option selected>5</option><option>6</option><option>7</option></select></div>
+    </div>
+    <div class="three" style="margin-top:14px">
+      <div><label for="eDay">Long run day</label><select id="eDay"><option value="6" selected>Sunday</option><option value="5">Saturday</option></select>
+        <div class="hint">With 5 days, you rest the day after it and two days before it.</div></div>
+    </div>
+  </div>
+
   <div class="card" style="margin-bottom:14px">
     <h4 style="margin:0 0 3px;font-size:14px">Heart rate</h4>
     <p class="hint" style="margin:0 0 14px">This is the part that keeps easy days actually easy. The pace math alone will hand you an "easy" pace that's too fast — almost every plan does. Heart rate catches that. If you don't know these numbers yet, skip them; the plan still works, just less precisely.</p>
@@ -279,7 +333,7 @@ tr.meetwk td{background:#1f1728}
     <div id="hrpreview" style="margin-top:13px"></div>
   </div>
 
-  <div class="card" style="margin-bottom:14px">
+  <div class="card trk" style="margin-bottom:14px">
     <h4 style="margin:0 0 3px;font-size:14px">Paces you already know</h4>
     <p class="hint" style="margin:0 0 14px">The paces below get worked out from your race time, which is a decent guess but only a guess. If you already know what you actually hold in a workout, put it here — real beats estimated. Leave blank to use the estimate. Enter per mile (<span class="mono">6:20</span>) or per 400 (<span class="mono">95</span>).</p>
     <div class="three">
@@ -294,7 +348,7 @@ tr.meetwk td{background:#1f1728}
     <div id="paceadj" style="margin-top:13px"></div>
   </div>
 
-  <div class="card" style="margin-bottom:14px">
+  <div class="card trk" style="margin-bottom:14px">
     <h4 style="margin:0 0 3px;font-size:14px">Your PRs</h4>
     <p class="hint" style="margin:0 0 14px">Goal times move every week as you get fitter, and they'll never be set slower than something you've already run.</p>
     <div class="three">
@@ -312,14 +366,14 @@ tr.meetwk td{background:#1f1728}
     </div>
   </div>
 
-  <div class="card" style="margin-bottom:14px">
+  <div class="card trk" style="margin-bottom:14px">
     <h4 style="margin:0 0 3px;font-size:14px">Your meets</h4>
     <p class="hint" style="margin:0 0 14px">Mark which ones actually matter. The plan is built backward from your <b>A</b> meet — everything else either gets trained through or gets a small taper.</p>
     <div id="meets"></div>
     <button class="btn ghost" onclick="addMeet()">+ Add meet</button>
   </div>
 
-  <div class="card" style="margin-bottom:18px">
+  <div class="card trk" style="margin-bottom:18px">
     <h4 style="margin:0 0 3px;font-size:14px">How you want to train</h4>
     <p class="hint" style="margin:0 0 14px">These are real, named training systems that serious runners argue about. Each one builds a genuinely different week. Read the "How it works" tab if you want the reasoning before you pick.</p>
     <div class="methods" id="methods"></div>
@@ -361,7 +415,7 @@ tr.meetwk td{background:#1f1728}
     <p class="hint" style="margin:0">Tap any week to see the actual workouts. Notice the goal times drop and the workouts grow — that's the plan progressing, not just repeating.</p>
     <div class="phasebar" id="phasebar"></div>
     <div class="tablewrap">
-      <table><thead><tr><th style="width:40px">Wk</th><th style="width:74px">Date</th><th>Phase</th><th>Focus / progression</th><th style="width:78px">VDOT</th><th style="width:74px">Goal</th><th style="width:110px">Volume</th><th style="width:124px">Meet</th></tr></thead>
+      <table><thead><tr><th style="width:40px">Wk</th><th style="width:74px">Date</th><th>Phase</th><th>Focus / progression</th><th style="width:78px" id="thA">VDOT</th><th style="width:74px" id="thB">Goal</th><th style="width:110px">Volume</th><th style="width:124px">Meet</th></tr></thead>
       <tbody id="weeks"></tbody></table>
     </div>
   </div>
@@ -391,6 +445,7 @@ tr.meetwk td{background:#1f1728}
 <section id="s5" class="hide">
 <div class="doc">
   <h2>How this works</h2>
+  <p class="hint">This tab explains the training math. For how to use the app, see the <a class="link" href="guide.html">user guide</a>.</p>
   <p class="sub">Nothing here is magic and none of it is hidden. If you disagree with a number, you should be able to find out exactly where it came from and argue with it.</p>
 
   <h3>1. Turning one race into all your paces</h3>
@@ -473,7 +528,20 @@ wk12  4×1000m @ 3:26  rest 180s  [down week]</pre>
     <li><b>Whether today is a good day to push.</b> Only you know that. The abort criteria on each workout exist for a reason — when reps fall more than 2–3% off target, the session is done. Finishing a workout that's already fallen apart trains the wrong thing.</li>
   </ul>
 
-  <h3>8. Where the training models come from</h3>
+  <h3>8. Endurance Mode</h3>
+  <p>Plans from 10K to 50 mile follow different rules from the track plans above. What is different, and why:</p>
+  <ul>
+    <li><b>Paces stay at today's fitness.</b> Nothing assumes you will improve. Race again, update your time and rebuild.</li>
+    <li><b>Marathon times get 5% added</b> when they come from a shorter race. In a study of recreational runners, the usual formula was about 10 minutes too fast for half of them (Vickers and Vertosick, 2016). Ultra times are looser still.</li>
+    <li><b>Long runs grow at most 10%</b> beyond the longest run of the past four weeks. In 5,200 runners, single runs 10 to 30% longer than that went with a 64% higher rate of overuse injury (Frandsen and others, 2025). Weekly mileage jumps did not show the same link.</li>
+    <li><b>Long runs stop growing</b> at 22 miles or 3.5 hours for a marathon, and 26 miles or 5.5 hours for 50 miles. 50K and 50 mile plans use back-to-back weekends instead.</li>
+    <li><b>For the half and marathon, two of every three race-phase long runs finish at race pace.</b> Marathon weeks with one drop the second workout. 50K and 50 mile long runs stay easy.</li>
+    <li><b>The taper cuts miles, not pace.</b> A review of taper studies found the best results from 41 to 60% less volume over 8 to 14 days, with intensity kept (Wang and others, 2023). Marathon and longer spread it over three weeks.</li>
+    <li><b>Race pace has a brake.</b> If your goal is faster than your recent race supports, race-pace work is set to the supported pace, and the plan tells you.</li>
+  </ul>
+  <p>The caps, the back-to-back split and the ultra time estimate are coaching judgment, not measured facts. The plan does not know about hills, heat, trail or strength work.</p>
+
+  <h3>9. Where the training models come from</h3>
   <ul>
     <li><b>Daniels VDOT</b> — Jack Daniels, <i>Daniels' Running Formula</i></li>
     <li><b>Norwegian Singles &amp; Double Threshold</b> — Marius Bakken's lactate-threshold model, built over two decades and 5,500+ lactate tests, and the training the Ingebrigtsen brothers are known for</li>
@@ -597,6 +665,7 @@ function goalFor(ev,V,prs,adj){
 
 /* ============ STATE ============ */
 let S={}, PLAN=null, curWeek=0, curDay=0;
+let planMode='track';                      // or 'endurance', see js/endurance.js
 
 const METHODS={
   daniels:{n:'Daniels VDOT',d:'Speed work early for economy, VO₂ intervals mid-season, threshold and race-pace sharpening late. The classic.',req:null,
@@ -631,11 +700,12 @@ function drawMeets(){
 
 /* ---------- live HR preview ---------- */
 function drawHR(){
+  const end=planMode==='endurance';
   const g=id=>+document.getElementById(id).value;
   const box=document.getElementById('hrpreview'); if(!box)return;
   const lthr=g('lthr');
   if(!lthr){box.innerHTML=`<div class="warn"><b>No heart rate set.</b> Without your threshold HR the plan falls back to a pace estimate that is usually too fast to be genuinely easy. Easy days are the most commonly botched sessions in any plan, and this one input is what prevents it.</div>`;return;}
-  const seedD=+document.getElementById('seedD').value, seedT=parseT(document.getElementById('seedT').value);
+  const seedD=end?TUNEUPS[document.getElementById('eSeedD').value].km*1000:+document.getElementById('seedD').value, seedT=parseT(document.getElementById(end?'eSeedT':'seedT').value);
   if(!seedT){box.innerHTML='';return;}
   const V=vdot(seedD,seedT), h=hrModel(lthr,g('hrmax'),g('hrrest'),g('hrcap'),V);
   const vd=vAt(V,PCT.E);
@@ -840,6 +910,7 @@ function weekGoal(ev,wi){
 
 /* ---------- week builder ---------- */
 function buildWeek(wi){
+  if(PLAN.weeks[wi].days) return PLAN.weeks[wi].days;   // Endurance Mode lays its weeks out up front
   const w=PLAN.weeks[wi], V=w.V, ev=S.ev;              // this week's projected fitness
   const dpw=S.dpw, mi=w.vol.mi;
   const hr=w.hr;
@@ -969,6 +1040,7 @@ window.applySettings=function(data){
 /* ============ BUILD ============ */
 /* opts.quiet rebuilds a saved season: no alerts, no change of screen */
 function build(opts){
+  if(planMode==='endurance') return buildEndurance(opts);
   const quiet=!!(opts&&opts.quiet), stop=msg=>{if(!quiet)alert(msg);return false;};
   const g=id=>document.getElementById(id).value;
   S={ev:g('ev'),ev2:g('ev2'),dpw:+g('dpw'),vol:+g('vol'),peak:+g('peak'),method,start:g('start'),maxSess:+g('maxSess')||0};
@@ -1024,6 +1096,7 @@ function build(opts){
 
 /* ============ RENDER ============ */
 function renderSeason(){
+  seasonHead('VDOT','Goal');
   const V=PLAN.V, ev=S.ev;
   document.getElementById('s2h').textContent=`${PLAN.nw}-week season → ${PLAN.champ.nm||'Championship'}`;
   document.getElementById('s2sub').textContent=`${METHODS[S.method].n} · ${S.ev}m primary${S.ev2?' / '+S.ev2+'m secondary':''} · ${S.dpw} days/week · peak ${S.peak} mi`;
@@ -1114,24 +1187,26 @@ let WEEK=null;
 function openWeek(i){
   curWeek=i; const w=PLAN.weeks[i]; WEEK=buildWeek(i);
   document.getElementById('s3h').textContent=`Week ${i+1} — ${w.phase.name}`;
-  document.getElementById('s3sub').textContent=`${w.ws.toLocaleDateString('en-US',{month:'long',day:'numeric'})} – ${w.we.toLocaleDateString('en-US',{month:'short',day:'numeric'})} · ${w.vol.mi} mi target · ${METHODS[S.method].n}`;
-  const warn=[];
+  document.getElementById('s3sub').textContent=`${w.ws.toLocaleDateString('en-US',{month:'long',day:'numeric'})} – ${w.we.toLocaleDateString('en-US',{month:'short',day:'numeric'})} · ${w.vol.mi} mi target · ${S.mode==='endurance'?'Endurance Mode':METHODS[S.method].n}`;
+  const warn=(w.warn||[]).slice();
+  if(w.warn){} else {
   if(w.vol.down)warn.push('<b>Down week.</b> Mileage cut about 22% and one workout removed. You get fitter during these weeks, not during the hard ones. Do not add anything back.');
   if(w.meet&&w.meet.ty==='A')warn.push('<b>Championship week.</b> About 55% of peak mileage and one sharpener. Fresh legs beat fit legs. Do not add work.');
   if(w.meet&&w.meet.ty==='C')warn.push('<b>Train-through meet.</b> The race counts as this week\'s workout — one session was already removed rather than stacking both.');
   if(S.method==='double'&&w.phase.ph===2)warn.push('<b>Double threshold week.</b> Two sessions the same day. If the evening one feels harder than the morning one, you ran the morning too fast.');
+  }
   document.getElementById('weekwarn').innerHTML=warn.length?`<div class="warn">${warn.join('<br><br>')}</div>`:'';
 
   const col={t:'var(--t)',i:'var(--i)',r:'var(--r)',cv:'var(--cv)',sub:'var(--sub)'};
   document.getElementById('days').innerHTML=WEEK.map((d,j)=>{
     if(d.type==='rest')return `<div class="day rest"><div class="dn">${d.d}</div><div class="tt">Rest</div><div class="dd">Full day off</div></div>`;
-    const clickable=d.type==='q'||d.type==='race';
+    const clickable=d.type==='q'||d.type==='race'||!!d.steps;
     return `<div class="day ${clickable?'q':''}" ${clickable?`onclick="openWorkout(${j})"`:''}
       ${d.tag?`style="border-left-color:${col[d.tag]}"`:d.type==='race'?'style="border-left:3px solid var(--r)"':''}>
       <div class="dn">${d.d}${d.sess&&d.sess.ampm?' · '+d.sess.ampm:''}</div>
       <div class="tt">${esc(d.title)}</div><div class="dd">${d.sub||''}</div>
       <div class="dd" style="color:var(--faint)">${d.detail||''}</div>
-      <div class="mi">${d.mi||0} mi${clickable?' · tap for splits →':''}</div></div>`;
+      <div class="mi">${d.mi||0} mi${clickable?(d.type==='long'?' · tap for details →':' · tap for splits →'):''}</div></div>`;
   }).join('');
   decorateWeek(); go(3);
 }
@@ -1139,6 +1214,7 @@ function openWeek(i){
 function openWorkout(j){
   const d=WEEK[j], w=PLAN.weeks[curWeek], V=w.V, hr=w.hr; curDay=j;
   document.getElementById('s4h').textContent=d.title;
+  if(d.steps){openSteps(d,w);return;}
   document.getElementById('s4sub').textContent=`Week ${curWeek+1} · ${d.d} · ${w.phase.name} · VDOT ${V.toFixed(1)}`;
   const P={}; for(const k in PCT) P[k]=zoneV(V,k,S.adj);
   P.E=easyV(V,hr);                                     // warm-up / cool-down jog is an aerobic day too
@@ -1252,6 +1328,7 @@ function go(n){[1,2,3,4,5].forEach(i=>{document.getElementById('s'+i).classList.
   drawMethods();
 })();
 </script>
+<script src="js/endurance.js"></script>
 <script src="js/season.js"></script>
 <script src="js/export.js"></script>
 <script src="js/strava.js"></script>

@@ -95,7 +95,7 @@ const isDone=date=>!!(BLStore.state.checks[checkKey(date)]||{}).d;
 const isPlanned=x=>x.day.type!=='rest';
 function progressOf(list){
   const plan=list.filter(isPlanned), done=plan.filter(x=>isDone(x.date));
-  const mi=a=>a.reduce((s,x)=>s+(x.day.mi||0),0);
+  const mi=a=>Math.round(a.reduce((s,x)=>s+(x.day.mi||0),0));
   return {total:plan.length,done:done.length,mi:mi(done),miTotal:mi(plan),
     pct:plan.length?Math.min(done.length<plan.length?99:100,Math.round(done.length/plan.length*100)):0};
 }
@@ -154,7 +154,7 @@ function decorateSeason(){
 /* Seasons set aside when signed-out work met an account that already had one. */
 function otherSeasons(){const s=BLStore.state; return s.others.filter(o=>!BLData.sameSeason(o,s.season));}
 function drawOthers(){
-  document.getElementById('others').innerHTML=otherSeasons().map((o,i)=>`<div class="note" style="margin-top:12px">You also have a saved ${esc(o.settings.mode==='endurance'?'Endurance':o.settings.ev+'m')} season starting ${niceDay(o.settings.start)}.
+  document.getElementById('others').innerHTML=otherSeasons().map((o,i)=>`<div class="note" style="margin-top:12px">You also have a saved ${esc(o.settings.mode==='endurance'?(RACES[o.settings.eRace]||{n:'Endurance'}).n:o.settings.ev+'m')} season starting ${niceDay(o.settings.mode==='endurance'?o.settings.eStart:o.settings.start)}.
     <button type="button" class="btn ghost" style="margin-left:8px" onclick="useOther(${i})">Switch to it</button></div>`).join('');
 }
 function useOther(i){
@@ -165,7 +165,7 @@ function useOther(i){
 /* ============ TODAY ============ */
 function openDay(date){
   const x=seasonDays().find(x=>x.date===date); if(!x) return;
-  openWeek(x.wi); if(x.day.type==='q'||x.day.type==='race') openWorkout(x.j);
+  openWeek(x.wi); if(x.day.type==='q'||x.day.type==='race'||x.day.steps) openWorkout(x.j);
 }
 function dayLine(x){
   const d=x.day; return `<b>${esc(d.title)}</b><span class="dd">${[d.sub,d.mi?d.mi+' mi':''].filter(Boolean).map(esc).join(' · ')}</span>`;

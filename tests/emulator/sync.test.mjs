@@ -96,6 +96,16 @@ test('sign out clears a shared computer, and the next person starts clean', asyn
   await p.context().close();
 });
 
+test('an Endurance Mode plan follows the athlete to another device', async () => {
+  const who = person(), a = await visit();
+  await a.evaluate(([s, g]) => { setMode('endurance'); document.getElementById('eStart').value = s; document.getElementById('eRace').value = '50k'; races = [{ nm: 'Trail 50', dt: g, ds: '50k', ty: 'A' }]; build(); }, [D0, iso(120)]);
+  const day = await a.evaluate(() => seasonDays().find(isPlanned).date); await tick(a, day);
+  const uid = await signIn(a, who); await until(async () => (await cloud(uid))?.checks?.['E' + day], 'save'); await a.context().close();
+  const b = await visit(); await signIn(b, who); await owner(b, uid); await b.waitForFunction(() => PLAN && S.mode === 'endurance');
+  assert.match(await b.textContent('#s2h'), /Trail 50/); assert.match(await b.textContent('#progress'), /1 of/);
+  await b.context().close();
+});
+
 test('offline ticks are kept and sync later', async () => {
   const p = await visit(); await build(p); const uid = await signIn(p, person());
   await until(async () => (await cloud(uid))?.settings, 'save');

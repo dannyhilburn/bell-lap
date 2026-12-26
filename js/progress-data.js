@@ -20,11 +20,16 @@
     if(!isObj(x)) return null;
     const out={};
     Object.keys(x).slice(0,80).forEach(k=>{
-      if(k!=='meets'&&/^[A-Za-z][A-Za-z0-9]{0,20}$/.test(k)&&(typeof x[k]==='string'||typeof x[k]==='number')) out[k]=String(x[k]).slice(0,40);
+      if(k!=='meets'&&k!=='races'&&/^[A-Za-z][A-Za-z0-9]{0,20}$/.test(k)&&(typeof x[k]==='string'||typeof x[k]==='number')) out[k]=String(x[k]).slice(0,40);
     });
     if(!out.start||!DATE_RE.test(out.start)) return null;
     out.meets=(Array.isArray(x.meets)?x.meets:[]).slice(0,MAX_MEETS).filter(isObj).map(m=>({
       nm:String(m.nm==null?'':m.nm).slice(0,80), dt:DATE_RE.test(m.dt)?m.dt:'', ty:['A','B','C'].includes(m.ty)?m.ty:'B'}));
+    if(out.mode==='endurance'){
+      if(!DATE_RE.test(out.eStart||'')) return null;
+      out.races=(Array.isArray(x.races)?x.races:[]).slice(0,MAX_MEETS).filter(isObj).map(m=>({
+        nm:String(m.nm==null?'':m.nm).slice(0,80), dt:DATE_RE.test(m.dt)?m.dt:'', ds:String(m.ds).slice(0,10), ty:['A','B','C'].includes(m.ty)?m.ty:'B'}));
+    } else delete out.mode;
     return out;
   }
   function cleanSeason(x){
