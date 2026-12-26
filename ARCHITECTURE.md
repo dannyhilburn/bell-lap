@@ -15,13 +15,39 @@ Everything below lives in the main script in `index.html`.
 7. **Easy pace.** `hrModel()` sets an easy band from heart rate. Without heart rate, easy pace is 70% of VDOT.
 8. **Screens.** `renderSeason()`, `openWeek()`, `openWorkout()` and `go()` draw the five tabs.
 
-## What was stored where, before this work
+Endurance Mode has its own planner, `buildEndurance()` in `js/endurance.js`. It uses the same pace engine and fills the same `PLAN` shape, with every week's days laid out up front.
 
-| Data | Where | Notes |
-|---|---|---|
-| Setup inputs, method, meets | Firestore `athletes/{uid}`, fields `settings` and `updatedAt` | Saved on each build when signed in, loaded at sign-in |
-| Name, email, photo | Firebase Authentication only | From Google sign-in. Never written to Firestore |
-| Season, weeks, workouts | Nowhere | Regenerated from the inputs |
-| Anything when signed out | Nowhere | A refresh lost it |
+## Files
 
-No security rules file was in the repo. The live rules can only be seen in the Firebase console.
+| File | Job |
+|---|---|
+| `index.html` | Look, screens, Standard plans, sign-in and Firestore sync |
+| `js/config.js` | Feature flags. Public, never holds a secret |
+| `js/progress-data.js` | Shape of saved progress, cleaning and merging. No page code |
+| `js/season.js` | Browser storage, dates, check-off, progress, Today card |
+| `js/export.js` | Print, calendar file, backup and restore, week as text |
+| `js/endurance.js` | Endurance Mode |
+| `js/strava.js` | Strava connect and matching. Idle while its flag is off |
+| `strava-worker/worker.js` | Server function for Strava. Not deployed |
+| `firestore.rules`, `firebase.json` | Security rules and emulator settings |
+| `guide.html`, `guide/` | User guide |
+
+## What is stored where
+
+| Data | Where |
+|---|---|
+| Setup inputs, meets or races, check-offs | Browser `localStorage`, key `bellLap.v1.anon`, or `bellLap.v1.<uid>` when signed in |
+| The same, when signed in | Firestore `athletes/{uid}`: `settings`, `settingsT`, `others`, `checks`, `updatedAt` |
+| Name, email, photo | Firebase Authentication only |
+| Strava connection | Browser only, as text encrypted by the server function |
+| Season, weeks, workouts | Nowhere. Rebuilt from the inputs |
+
+The browser copy always comes first. Sync reads the cloud copy, merges by latest action for each date, and writes back in one transaction. If sync fails, ticks stay in the browser and are sent later.
+
+## Before this work
+
+Only `settings` and `updatedAt` were stored, on each build while signed in. A refresh lost everything when signed out. No rules file was in the repo, so the live rules can only be seen in the Firebase console.
+
+## Tests
+
+`npm test` covers plans, features and pages in a real browser. `npm run test:cloud` runs the rules and sync tests in the Firebase emulator. `tests/golden/` holds the Standard plans captured before any feature work.
