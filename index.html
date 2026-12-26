@@ -12,7 +12,7 @@
 :root{
   /* Spoto High School (Riverview, FL) — Spartans: purple / black / grey */
   --bg:#0c0a10; --panel:#17131e; --panel2:#201a29; --line:#362b45;
-  --ink:#ede9f4; --dim:#a89bbd; --faint:#6f6180;
+  --ink:#ede9f4; --dim:#a89bbd; --faint:#9c8fb0;
   --accent:#8b3ce0; --accent2:#c9c2d6;
   --e:#4ba3f5; --t:#2ec27e; --cv:#f2b705; --i:#ff8a3d; --r:#ff4d6d; --sub:#29c2b6;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
@@ -41,7 +41,7 @@ h3{font-size:17px;margin:26px 0 8px;letter-spacing:-.3px}
 label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim);margin-bottom:6px;font-weight:700}
 input,select{width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:10px 11px;font:15px/1 inherit}
 input:focus,select:focus{outline:2px solid var(--accent);outline-offset:-1px}
-.hint{font-size:11.5px;color:var(--faint);margin-top:5px}
+.hint{font-size:13px;color:var(--faint);margin-top:5px}
 .btn{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:14px 24px;font:700 15px/1 inherit;cursor:pointer;width:100%;max-width:340px}
 .btn:hover{filter:brightness(1.1)}
 .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink);padding:9px 15px;font-size:13px;width:auto}
@@ -50,51 +50,51 @@ input:focus,select:focus{outline:2px solid var(--accent);outline-offset:-1px}
 .m:hover{border-color:var(--faint)}
 .m.on{border-color:var(--accent);background:#271a38}
 .m h4{margin:0 0 5px;font-size:14.5px}
-.m p{margin:0;font-size:12px;color:var(--dim);line-height:1.45}
-.m .req{margin-top:9px;font-size:10.5px;color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.m p{margin:0;font-size:13px;color:var(--dim);line-height:1.45}
+.m .req{margin-top:9px;font-size:11.5px;color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
 .m.locked{opacity:.45}
 .meetrow{display:grid;grid-template-columns:1fr 130px 120px 36px;gap:9px;margin-bottom:8px;align-items:end}
 .x{background:var(--panel2);border:1px solid var(--line);color:var(--dim);border-radius:8px;height:39px;cursor:pointer;font-size:16px}
-.paces{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:9px}
+.paces{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:9px}
 .p{background:var(--panel2);border:1px solid var(--line);border-left-width:3px;border-radius:9px;padding:11px}
-.p .k{font-size:10.5px;font-weight:800;letter-spacing:.7px;text-transform:uppercase}
+.p .k{font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase}
 .p .v{font-family:var(--mono);font-size:17px;font-weight:700;margin:4px 0 1px}
-.p .s{font-size:11px;color:var(--faint);font-family:var(--mono)}
-.p .d{font-size:10.5px;color:var(--dim);margin-top:5px;line-height:1.35}
+.p .s{font-size:12px;color:var(--faint)}
+.p .d{font-size:12.5px;color:var(--dim);margin-top:5px;line-height:1.35}
 .phasebar{display:flex;height:34px;border-radius:8px;overflow:hidden;border:1px solid var(--line);margin:14px 0 6px}
-.phasebar div{display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;letter-spacing:.5px;color:#0c0a10;text-transform:uppercase;overflow:hidden;white-space:nowrap}
+.phasebar div{display:block;line-height:34px;padding:0 6px;text-align:center;text-overflow:ellipsis;font-size:12px;font-weight:800;letter-spacing:.5px;color:#0c0a10;text-transform:uppercase;overflow:hidden;white-space:nowrap}
 table{width:100%;border-collapse:collapse;font-size:13px}
 .tablewrap{max-height:520px;overflow:auto;-webkit-overflow-scrolling:touch;margin-top:12px}
-th{text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim);padding:8px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.5px;color:var(--dim);padding:8px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{padding:9px;border-bottom:1px solid #291f35;vertical-align:middle}
 tr.wk{cursor:pointer}
 tr.wk:hover td{background:var(--panel2)}
 tr.meetwk td{background:#1f1728}
 .bar{height:7px;background:var(--accent);border-radius:9px;min-width:3px}
-.chip{display:inline-block;font-size:10px;font-weight:800;padding:2px 7px;border-radius:5px;letter-spacing:.5px;text-transform:uppercase}
+.chip{display:inline-block;font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;letter-spacing:.5px;text-transform:uppercase}
 .mono{font-family:var(--mono)}
 .days{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .day{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:13px;min-height:132px;cursor:pointer;transition:.12s}
 .day:hover{border-color:var(--faint)}
 .day.q{border-left:3px solid var(--accent)}
 .day.rest{opacity:.5}
-.day .dn{font-size:10.5px;font-weight:800;color:var(--faint);letter-spacing:.8px;text-transform:uppercase}
-.day .tt{font-size:14px;font-weight:700;margin:7px 0 5px;line-height:1.3}
-.day .dd{font-size:11.5px;color:var(--dim);font-family:var(--mono);line-height:1.5}
-.day .mi{font-size:11px;color:var(--faint);margin-top:8px}
+.day .dn{font-size:12px;font-weight:800;color:var(--faint);letter-spacing:.8px;text-transform:uppercase}
+.day .tt{font-size:15.5px;font-weight:700;margin:7px 0 5px;line-height:1.3}
+.day .dd{font-size:13px;color:var(--dim);line-height:1.5}
+.day .mi{font-size:12.5px;color:var(--faint);margin-top:8px}
 .rep{display:grid;grid-template-columns:34px 1fr 92px 92px;gap:10px;padding:9px 11px;border-bottom:1px solid #291f35;align-items:center;font-size:13.5px}
 .rep:last-child{border:0}
 .rep .n{color:var(--faint);font-family:var(--mono);font-size:12px}
 .rep .tgt{font-family:var(--mono);font-weight:700;text-align:right}
 .rep .rst{font-family:var(--mono);color:var(--dim);text-align:right;font-size:12.5px}
 .seg{background:var(--panel2);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:11px}
-.seg h5{margin:0;padding:9px 12px;font-size:11px;text-transform:uppercase;letter-spacing:.9px;color:var(--dim);background:#1c1624;border-bottom:1px solid var(--line)}
-.note{background:#1c1624;border-left:3px solid var(--accent2);border-radius:0 9px 9px 0;padding:12px 14px;font-size:13px;color:var(--dim);line-height:1.6}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:9px;margin-bottom:16px}
+.seg h5{margin:0;padding:9px 12px;font-size:12px;text-transform:uppercase;letter-spacing:.9px;color:var(--dim);background:#1c1624;border-bottom:1px solid var(--line)}
+.note{background:#1c1624;border-left:3px solid var(--accent2);border-radius:0 9px 9px 0;padding:12px 14px;font-size:14px;color:var(--dim);line-height:1.6}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:9px;margin-bottom:16px}
 .kpi{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:11px}
-.kpi .l{font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:var(--faint);font-weight:700}
-.kpi .v{font-size:18px;font-weight:800;font-family:var(--mono);margin-top:3px}
-.warn{background:#2c1c3a;border:1px solid #6d3f8f;border-radius:9px;padding:12px 14px;font-size:12.5px;color:#e9d9ff;line-height:1.55}
+.kpi .l{font-size:11.5px;text-transform:uppercase;letter-spacing:.7px;color:var(--faint);font-weight:700}
+.kpi .v{letter-spacing:-.6px;font-size:18px;font-weight:800;font-family:var(--mono);margin-top:3px}
+.warn{background:#2c1c3a;border:1px solid #6d3f8f;border-radius:9px;padding:12px 14px;font-size:13.5px;color:#e9d9ff;line-height:1.55}
 .hide{display:none}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
@@ -136,7 +136,7 @@ body.endurance .end{display:block}
 .modes button{background:var(--panel2);border:1.5px solid var(--line);border-radius:11px;padding:14px;cursor:pointer;color:var(--ink);text-align:left;font-family:inherit}
 .modes button[aria-pressed=true]{border-color:var(--accent);background:#271a38}
 .modes b{display:block;font-size:14.5px;margin-bottom:4px}
-.modes span{font-size:12px;color:var(--dim);line-height:1.45}
+.modes span{font-size:13px;color:var(--dim);line-height:1.45}
 .racerow{grid-template-columns:1fr 145px 150px 140px 36px}
 .rep.steps{grid-template-columns:26px 1fr auto 76px}
 /* check-off, progress, Today */
@@ -145,9 +145,9 @@ body.endurance .end{display:block}
 .day{display:flex;flex-direction:column}
 .day .ckrow{margin-top:auto;padding-top:9px}
 .day .ckrow .ck{width:100%;max-width:none}
-.day .dt{font-size:11px;color:var(--faint);margin-bottom:6px}
+.day .dt{font-size:12.5px;color:var(--faint);margin-bottom:6px}
 .day.done .tt{color:var(--dim)}
-.wkdone{color:var(--t);font-size:11px;margin-top:2px}
+.wkdone{color:var(--t);font-size:12px;margin-top:2px}
 #wdone{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
 #wdone .hint{margin:0}
 #progress h4{margin:0;font-size:14px}
@@ -240,7 +240,7 @@ body.endurance .end{display:block}
           <option value="3200">3200m / 2 Mile</option>
           <option value="5000">5000m</option>
         </select>
-        <div class="hint">If you double, the plan balances speed and endurance differently.</div>
+        <div class="hint">Pick one if you run two events. You can set a goal for it below.</div>
       </div>
       <div><label>Days per week you run</label>
         <select id="dpw"><option>4</option><option>5</option><option selected>6</option><option>7</option></select>
@@ -331,15 +331,15 @@ body.endurance .end{display:block}
     <h4 style="margin:0 0 3px;font-size:14px">Heart rate</h4>
     <p class="hint" style="margin:0 0 14px">This is the part that keeps easy days actually easy. The pace math alone will hand you an "easy" pace that's too fast — almost every plan does. Heart rate catches that. If you don't know these numbers yet, skip them; the plan still works, just less precisely.</p>
     <div class="three">
-      <div><label>Threshold HR (LTHR)</label><input id="lthr" type="number" value="" placeholder="e.g. 178">
-        <div class="hint">Your average HR over the last 20 min of a hard 30-min run. Ask your coach before you test this alone.</div></div>
-      <div><label>Max HR</label><input id="hrmax" type="number" value="" placeholder="e.g. 200">
+      <div><label>Threshold heart rate</label><input id="lthr" type="number" value="" placeholder="e.g. 178">
+        <div class="hint">Your average over the last 20 minutes of a hard 30-minute run. Ask your coach before you test this alone.</div></div>
+      <div><label>Highest heart rate</label><input id="hrmax" type="number" value="" placeholder="e.g. 200">
         <div class="hint">Highest number you've actually seen on a watch.</div></div>
-      <div><label>Resting HR</label><input id="hrrest" type="number" value="" placeholder="e.g. 48">
+      <div><label>Resting heart rate</label><input id="hrrest" type="number" value="" placeholder="e.g. 48">
         <div class="hint">Measured lying down, before you get up. This one matters more than you'd think.</div></div>
     </div>
     <div class="three" style="margin-top:14px">
-      <div><label>Easy-run HR ceiling (optional)</label><input id="hrcap" type="number" value="" placeholder="worked out for you">
+      <div><label>Easy-run heart rate limit (optional)</label><input id="hrcap" type="number" value="" placeholder="worked out for you">
         <div class="hint">Only fill this in if you already know yours.</div></div>
     </div>
     <div id="hrpreview" style="margin-top:13px"></div>
@@ -349,13 +349,13 @@ body.endurance .end{display:block}
     <h4 style="margin:0 0 3px;font-size:14px">Paces you already know</h4>
     <p class="hint" style="margin:0 0 14px">The paces below get worked out from your race time, which is a decent guess but only a guess. If you already know what you actually hold in a workout, put it here — real beats estimated. Leave blank to use the estimate. Enter per mile (<span class="mono">6:20</span>) or per 400 (<span class="mono">95</span>).</p>
     <div class="three">
-      <div><label>Sub-threshold / LT1</label><input id="pSUB" placeholder="estimate"></div>
-      <div><label>Threshold / LT2</label><input id="pT" placeholder="estimate"></div>
-      <div><label>Interval / VO₂</label><input id="pI" placeholder="estimate"></div>
+      <div><label>Steady pace</label><input id="pSUB" placeholder="estimate"></div>
+      <div><label>Threshold pace</label><input id="pT" placeholder="estimate"></div>
+      <div><label>Hard interval pace</label><input id="pI" placeholder="estimate"></div>
     </div>
     <div class="three" style="margin-top:14px">
-      <div><label>Rep / speed pace</label><input id="pR" placeholder="estimate"></div>
-      <div><label>Units</label><select id="pUnit"><option value="mi">per mile</option><option value="400">per 400m</option></select></div>
+      <div><label>Speed pace</label><input id="pR" placeholder="estimate"></div>
+      <div><label>Measured</label><select id="pUnit"><option value="mi">per mile</option><option value="400">per 400m</option></select></div>
     </div>
     <div id="paceadj" style="margin-top:13px"></div>
   </div>
@@ -380,7 +380,7 @@ body.endurance .end{display:block}
 
   <div class="card trk" style="margin-bottom:14px">
     <h4 style="margin:0 0 3px;font-size:14px">Your meets</h4>
-    <p class="hint" style="margin:0 0 14px">Mark which ones actually matter. The plan is built backward from your <b>A</b> meet — everything else either gets trained through or gets a small taper.</p>
+    <p class="hint" style="margin:0 0 14px">Mark which ones actually matter. The plan is built backward from your <b>A</b> meet — the others are run as part of normal training or after a few lighter days.</p>
     <div id="meets"></div>
     <button class="btn ghost" onclick="addMeet()">+ Add meet</button>
   </div>
@@ -428,7 +428,7 @@ body.endurance .end{display:block}
     <p class="hint" style="margin:0">Tap any week to see the actual workouts. Notice the goal times drop and the workouts grow — that's the plan progressing, not just repeating.</p>
     <div class="phasebar" id="phasebar"></div>
     <div class="tablewrap">
-      <table><thead><tr><th style="width:40px">Wk</th><th style="width:74px">Date</th><th>Phase</th><th>Focus / progression</th><th style="width:78px" id="thA">VDOT</th><th style="width:74px" id="thB">Goal</th><th style="width:110px">Volume</th><th style="width:124px">Meet</th></tr></thead>
+      <table><thead><tr><th style="width:40px">Wk</th><th style="width:74px">Date</th><th>Phase</th><th>What it is for</th><th style="width:120px" id="thA">Fitness score</th><th style="width:74px" id="thB">Goal</th><th style="width:110px">Volume</th><th style="width:124px">Meet</th></tr></thead>
       <tbody id="weeks"></tbody></table>
     </div>
   </div>
@@ -463,19 +463,19 @@ body.endurance .end{display:block}
   <p class="sub">Nothing here is magic and none of it is hidden. If you disagree with a number, you should be able to find out exactly where it came from and argue with it.</p>
 
   <h3>1. Turning one race into all your paces</h3>
-  <p>Everything starts with <b>VDOT</b> — a single fitness number from Jack Daniels' <i>Running Formula</i>. It comes from two equations. The first says how much oxygen it costs to run at a given speed:</p>
+  <p>Everything starts with <b>VDOT</b>, shown in the app as your <b>fitness score</b> — a single number from Jack Daniels' <i>Running Formula</i>. It comes from two equations. The first says how much oxygen it costs to run at a given speed:</p>
   <pre>VO₂ = −4.60 + 0.182258·v + 0.000104·v²        (v in metres/min)</pre>
   <p>The second says what fraction of your maximum you can hold for a given duration — you can hold a bigger fraction for 5 minutes than for 30:</p>
   <pre>%max = 0.8 + 0.1894·e^(−0.01278·t) + 0.2990·e^(−0.19326·t)   (t in minutes)</pre>
   <p>Divide one by the other and you get VDOT. Run it backward and you get equivalent times at every other distance. This engine was checked against the published tables: VDOT 50 gives a 5K of 19:56 against 19:57 in the book, threshold 6:51/mi, and 400m reps at 1:27 — all matching.</p>
   <p>Your zones are then percentages of VDOT:</p>
   <ul>
-    <li><b>E — Easy</b> (70%) — 70 to 80% of your weekly mileage lives here</li>
-    <li><b>Sub-T</b> (85.5%) — LT1, roughly 2.0–2.5 mmol/L lactate</li>
-    <li><b>T — Threshold</b> (88%) — about what you could race for an hour</li>
-    <li><b>CV — Critical Velocity</b> (92.5%) — between threshold and interval</li>
-    <li><b>I — Interval</b> (99%) — around 3K–5K pace, reps of 3–5 minutes</li>
-    <li><b>R — Repetition</b> (107%) — mile pace, for speed and running economy</li>
+    <li><b>Easy</b> (70%) — 70 to 80% of your weekly mileage lives here</li>
+    <li><b>Steady</b> (85.5%) — coaches call this sub-threshold or LT1, roughly 2.0–2.5 mmol/L lactate</li>
+    <li><b>Threshold</b> (88%) — about what you could race for an hour</li>
+    <li><b>Fast steady</b> (92.5%) — coaches call this critical velocity or CV, between threshold and hard interval</li>
+    <li><b>Hard interval</b> (99%) — coaches call this VO₂max pace, around 3K–5K pace, reps of 3–5 minutes</li>
+    <li><b>Speed</b> (107%) — coaches call this repetition or R pace, about mile pace, for speed and running economy</li>
   </ul>
 
   <h3>2. Why the 800 gets its own math</h3>
@@ -638,8 +638,8 @@ function hrModel(lthr,hrmax,hrrest,override,V){
   const pct=vo2(vFast)/V;
   return {lthr,hrmax:hrmax||0,hrrest:hrrest||0,cap:Math.round(cap),floor:Math.round(floor),
     fromL:Math.round(fromL), fromM:isFinite(fromM)?Math.round(fromM):0,
-    source: override>0?'your override':(fromL<=fromM?'78% of LTHR':'71.5% of HR max'),
-    model: full?'%HRR ≈ %VO₂R, re-anchored on measured threshold':'threshold-anchored linear (add HR max + resting HR to upgrade)',
+    source: override>0?'your override':(fromL<=fromM?'78% of your threshold heart rate':'71.5% of your highest heart rate'),
+    model: full?'uses all three of your heart rate numbers':'uses threshold heart rate only',
     full, vFast, vSlow, vMid, pct,
     flag: pct<E_LO?'low':(pct>E_HI?'high':'ok')};
 }
@@ -682,16 +682,16 @@ let S={}, PLAN=null, curWeek=0, curDay=0;
 let planMode='track';                      // or 'endurance', see js/endurance.js
 
 const METHODS={
-  daniels:{n:'Daniels VDOT',d:'Speed work early for economy, VO₂ intervals mid-season, threshold and race-pace sharpening late. The classic.',req:null,
+  daniels:{n:'Daniels',d:'Relaxed speed early, hard intervals in the middle, threshold and race speed late. The classic.',req:null,
     q:2,note:'The safest starting point. Well documented, forgiving of mistakes, and every pace traces back to a published table you can look up.'},
-  norwegian:{n:'Norwegian Singles',d:'Frequent sub-threshold running at LT1 (~2.0–2.5 mmol/L), one session a day. Lots of weekly time near race effort without wrecking yourself.',req:'35+ mi per week',min:35,
-    q:3,note:'The whole idea is restraint. The way people ruin this is running the sub-threshold sessions too fast — being 15–20s/mi slower than threshold IS the workout, not a rounding error.'},
-  double:{n:'Double Threshold',d:'Two threshold sessions in one day, twice a week. AM long reps at ~2.0–2.5 mmol/L, PM shorter reps at ~3.0–3.5 mmol/L.',req:'50+ mi per week · 7 days',min:50,days:7,
+  norwegian:{n:'Norwegian Singles',d:'Lots of steady running just below threshold, one workout a day. Plenty of good work without wrecking yourself.',req:'35+ mi per week',min:35,
+    q:3,note:'The whole idea is restraint. The way people ruin this is running the steady workouts too fast — being 15–20s/mi slower than threshold IS the workout, not a rounding error.'},
+  double:{n:'Double Threshold',d:'Two workouts in one day: longer steady reps in the morning, shorter and faster ones in the evening.',req:'50+ mi per week · 7 days',min:50,days:7,
     q:2,note:'This is what Jakob Ingebrigtsen does. It works, and it needs a real mileage base plus room for two runs a day. Stays locked until you have both — not to gatekeep, just because doing it early gets people hurt.'},
-  lydiard:{n:'Lydiard Progression',d:'Aerobic conditioning → hill resistance → anaerobic development → coordination → peak. Sequential blocks, not concurrent.',req:null,
+  lydiard:{n:'Lydiard Progression',d:'One thing at a time: easy miles, then hills, then hard speed, then rest up and race.',req:null,
     q:2,note:'Great with a long runway, poor for a short indoor season. The blocks run one after another and need roughly 20+ weeks to do their thing.'},
-  tinman:{n:'Tinman CV',d:'Critical velocity emphasis (~92–93% vVO₂max) as the aerobic workhorse, with short fast reps kept crisp and separate.',req:null,
-    q:2,note:'Sits between threshold and interval. Good if hard VO₂ sessions blow you up but easy running alone leaves you flat.'}
+  tinman:{n:'Tinman',d:'Built on fast steady running, a little quicker than threshold, with short fast reps on other days.',req:null,
+    q:2,note:'Good if very hard intervals wear you out but easy running alone leaves you flat.'}
 };
 
 /* ---------- meets ---------- */
@@ -705,8 +705,8 @@ function drawMeets(){
     <div><label${i?' style="display:none"':''}>Meet name</label><input value="${esc(m.nm)}" oninput="meets[${i}].nm=this.value"></div>
     <div><label${i?' style="display:none"':''}>Date</label><input type="date" value="${esc(m.dt)}" onchange="meets[${i}].dt=this.value"></div>
     <div><label${i?' style="display:none"':''}>Priority</label><select onchange="meets[${i}].ty=this.value">
-      <option value="C"${m.ty=='C'?' selected':''}>C · train through</option>
-      <option value="B"${m.ty=='B'?' selected':''}>B · small taper</option>
+      <option value="C"${m.ty=='C'?' selected':''}>C · part of training</option>
+      <option value="B"${m.ty=='B'?' selected':''}>B · want to be fresh</option>
       <option value="A"${m.ty=='A'?' selected':''}>A · championship</option></select></div>
     <button class="x" onclick="meets.splice(${i},1);drawMeets()">×</button>
    </div>`).join('');
@@ -718,20 +718,20 @@ function drawHR(){
   const g=id=>+document.getElementById(id).value;
   const box=document.getElementById('hrpreview'); if(!box)return;
   const lthr=g('lthr');
-  if(!lthr){box.innerHTML=`<div class="warn"><b>No heart rate set.</b> Without your threshold HR the plan falls back to a pace estimate that is usually too fast to be genuinely easy. Easy days are the most commonly botched sessions in any plan, and this one input is what prevents it.</div>`;return;}
+  if(!lthr){box.innerHTML=`<div class="warn"><b>No heart rate set.</b> Without your threshold heart rate the plan falls back to a pace estimate that is usually too fast to be genuinely easy. Easy days are the most commonly botched sessions in any plan, and this one input is what prevents it.</div>`;return;}
   const seedD=end?TUNEUPS[document.getElementById('eSeedD').value].km*1000:+document.getElementById('seedD').value, seedT=parseT(document.getElementById(end?'eSeedT':'seedT').value);
   if(!seedT){box.innerHTML='';return;}
   const V=vdot(seedD,seedT), h=hrModel(lthr,g('hrmax'),g('hrrest'),g('hrcap'),V);
   const vd=vAt(V,PCT.E);
-  const flagTxt={low:`<b style="color:var(--accent2)">Below Daniels' easy range (${(E_LO*100)|0}–${(E_HI*100)|0}% VO₂max).</b> Your cap may be so low it is not driving much adaptation — worth re-checking your threshold HR.`,
-                 high:`<b style="color:var(--r)">Above Daniels' easy range.</b> This is not actually easy running. Re-check your threshold HR.`,
-                 ok:`Lands inside Daniels' easy range (${(E_LO*100)|0}–${(E_HI*100)|0}% VO₂max), so your easy days are genuinely easy.`}[h.flag];
+  const flagTxt={low:`<b style="color:var(--accent2)">Below Daniels' easy range (${(E_LO*100)|0}–${(E_HI*100)|0}%).</b> Your cap may be so low it is not driving much adaptation — worth re-checking your threshold heart rate.`,
+                 high:`<b style="color:var(--r)">Above Daniels' easy range.</b> This is not actually easy running. Re-check your threshold heart rate.`,
+                 ok:`Lands inside Daniels' easy range (${(E_LO*100)|0}–${(E_HI*100)|0}%), so your easy days are genuinely easy.`}[h.flag];
   box.innerHTML=`<div class="note"><b>Easy cap ${h.cap} bpm</b> (${h.source}) · band <span class="mono">${h.floor}–${h.cap} bpm</span>
-    ${h.fromM?`<br><span style="color:var(--faint)">Anchors: 78% LTHR = ${h.fromL}, 71.5% HR max = ${h.fromM} — conservative wins.</span>`:''}
+    ${h.fromM?`<br><span style="color:var(--faint)">78% of threshold is ${h.fromL} and 71.5% of highest is ${h.fromM}. The lower one is used.</span>`:''}
     <br><br><b>Easy pace <span class="mono">${perMi(h.vFast)} – ${perMi(h.vSlow)}/mi</span></b>
-    &nbsp;<span style="color:var(--faint)">(VDOT alone would say ${perMi(vd)}/mi)</span>
-    <br><br>Model: ${h.model}. Intensity at the cap is <b>${(h.pct*100).toFixed(1)}% VO₂max</b>. ${flagTxt}
-    ${h.full?'':'<br><br><b style="color:var(--accent2)">Add HR max and resting HR</b> to switch from the linear fallback to the %HRR model.'}</div>`;
+    &nbsp;<span style="color:var(--faint)">(your race time alone would say ${perMi(vd)}/mi)</span>
+    <br><br>This ${h.model}. At that limit you use <b>${(h.pct*100).toFixed(1)}%</b> of your top aerobic effort. ${flagTxt}
+    ${h.full?'':'<br><br><b style="color:var(--accent2)">Add your highest and resting heart rate</b> for a better estimate.'}</div>`;
 }
 
 /* ---------- methodology cards ---------- */
@@ -759,11 +759,11 @@ function phasesFor(nw,ev,meth){
   while(base<1 && sup>0){sup--;base++;}          // sacrifice support first
   while(base<1 && spec>1){spec--;base++;}        // then specific, never below 1
   base=Math.max(base,0);
-  const L={daniels:['Base · E + strides','Repetition · economy','Interval · VO₂max','Sharpen & peak'],
-           norwegian:['Base · aerobic volume','Sub-T introduction','Sub-T + specific speed','Sharpen & peak'],
-           double:['Base · aerobic volume','Single threshold build','Double threshold','Sharpen & peak'],
-           lydiard:['Aerobic conditioning','Hill resistance','Anaerobic development','Coordination & peak'],
-           tinman:['Base · E + strides','CV development','CV + VO₂ specific','Sharpen & peak']}[meth];
+  const L={daniels:['Base · easy runs and strides','Speed · short, fast and relaxed','Hard intervals · race fitness','Sharpen · rest up and race'],
+           norwegian:['Base · easy miles','Steady running · controlled effort','Steady running plus race speed','Sharpen · rest up and race'],
+           double:['Base · easy miles','Threshold · one workout a day','Double days · two workouts in a day','Sharpen · rest up and race'],
+           lydiard:['Base · easy miles','Hills · building strength','Hard speed · the toughest weeks','Sharpen · rest up and race'],
+           tinman:['Base · easy runs and strides','Fast steady running','Race fitness · fast steady plus hard','Sharpen · rest up and race']}[meth];
   const C=['#4ba3f5','#2ec27e','#ff8a3d','#ff4d6d'];
   const out=[];[base,sup,spec,taper].forEach((len,i)=>{for(let j=0;j<len;j++)out.push({ph:i,name:L[i],c:C[i]});});
   return out.slice(0,nw);
@@ -803,59 +803,59 @@ function sessionsFor(phase,meth,ev,V,W,vol,adj){
   const rRep = sprinty?200:400;
 
   if(meth==='norwegian'){
-    if(phase===0){ S.push(mk('Sub-T intro','sub',[reps(5,1000,P.SUB,60,'sub-threshold','sub')],'Should feel comfortably hard — you can talk in short phrases, not sentences.'));
-                   S.push(mk('Hills + strides','r',[reps(8,200,P.R*1.02,90,'hill @ R effort','r')],'Hills build force while being easier on your legs than flat sprinting.')); }
-    else if(phase===1){ S.push(mk('AM-style long sub-T','sub',[reps(6,1600,P.SUB,60,'sub-threshold','sub')],'The longest sub-threshold block of your week.'));
-                        S.push(mk('Short sub-T','sub',[reps(20,400,P.SUB*1.02,30,'sub-threshold','sub')],'Short 30s recovery. The short rest is the point — it keeps lactate flat.'));
-                        S.push(mk('Speed touch','r',[reps(6,rRep,P.R,180,'rep pace','r')],'Take full recovery. This is about speed and form, not getting tired.')); }
-    else if(phase===2){ S.push(mk('Sub-T + specific','sub',[reps(4,1600,P.SUB,60,'sub-threshold','sub'),reps(4,400,P.I,90,'@ VO₂','i')],'Aerobic block, then a fast finish on tired legs.'));
-                        S.push(mk('Short sub-T','sub',[reps(25,400,P.SUB*1.02,30,'sub-threshold','sub')],'Lots of work at intensity without the damage.'));
-                        S.push(mk('Race-pace reps',ev==='800'?'r':'i',[reps(sprinty?6:5,sprinty?300:600,sprinty?P.R:P.I,sprinty?240:180,'race pace','r')],'Stop before your form falls apart.')); }
-    else { S.push(mk('Sharpener','i',[reps(4,300,P.R,180,'@ race pace','r')],'Touch race pace, leave the fatigue behind.')); }
+    if(phase===0){ S.push(mk('Steady 1000s','sub',[reps(5,1000,P.SUB,60,'steady pace','sub')],'Should feel comfortably hard — you can talk in short phrases, not sentences.'));
+                   S.push(mk('Hills and strides','r',[reps(8,200,P.R*1.02,90,'speed effort, uphill','r')],'Hills build force while being easier on your legs than flat sprinting.')); }
+    else if(phase===1){ S.push(mk('Long steady reps','sub',[reps(6,1600,P.SUB,60,'steady pace','sub')],'The longest steady workout of your week.'));
+                        S.push(mk('Short steady reps','sub',[reps(20,400,P.SUB*1.02,30,'steady pace','sub')],'Short 30s recovery. The short rest is the point. It keeps the effort even.'));
+                        S.push(mk('A little speed','r',[reps(6,rRep,P.R,180,'speed pace','r')],'Take full recovery. This is about speed and form, not getting tired.')); }
+    else if(phase===2){ S.push(mk('Steady reps, fast finish','sub',[reps(4,1600,P.SUB,60,'steady pace','sub'),reps(4,400,P.I,90,'hard interval pace','i')],'Steady running first, then fast running on tired legs.'));
+                        S.push(mk('Short steady reps','sub',[reps(25,400,P.SUB*1.02,30,'steady pace','sub')],'A lot of good running without wearing you out.'));
+                        S.push(mk('Race-speed reps',ev==='800'?'r':'i',[reps(sprinty?6:5,sprinty?300:600,sprinty?P.R:P.I,sprinty?240:180,'race pace','r')],'Stop before your form falls apart.')); }
+    else { S.push(mk('Short and fast','i',[reps(4,300,P.R,180,'race pace','r')],'Touch race pace, leave the fatigue behind.')); }
   }
   else if(meth==='double'){
-    if(phase===0){ S.push(mk('Threshold','t',[reps(4,1600,P.T,60,'threshold','t')],'One session for now. Building tolerance before you start doubling.'));
-                   S.push(mk('Hills','r',[reps(10,200,P.R*1.02,90,'hill','r')],'')); }
-    else if(phase===1){ S.push(mk('Threshold','t',[reps(5,1600,P.T,60,'threshold','t')],''));
-                        S.push(mk('Short threshold','t',[reps(15,400,P.T*1.03,45,'threshold','t')],''));
-                        S.push(mk('Speed','r',[reps(8,rRep,P.R,180,'rep','r')],'')); }
+    if(phase===0){ S.push(mk('Threshold','t',[reps(4,1600,P.T,60,'threshold pace','t')],'One session for now. Building tolerance before you start doubling.'));
+                   S.push(mk('Hills','r',[reps(10,200,P.R*1.02,90,'speed effort, uphill','r')],'')); }
+    else if(phase===1){ S.push(mk('Threshold','t',[reps(5,1600,P.T,60,'threshold pace','t')],''));
+                        S.push(mk('Short threshold reps','t',[reps(15,400,P.T*1.03,45,'threshold pace','t')],''));
+                        S.push(mk('Speed','r',[reps(8,rRep,P.R,180,'speed pace','r')],'')); }
     else if(phase===2){ // AM/PM volume scales with the week's actual mileage instead of a fixed rep
                         // count, and is hard-capped so neither session runs away at high volume
                         const amDist=2000, pmDist=400;
                         const amMi=Math.max(2.5,Math.min(4.5,vol*0.085)), pmMi=Math.max(2,Math.min(3.5,vol*0.06));
                         const amN=Math.max(3,Math.round(amMi*1609.344/amDist)), pmN=Math.max(10,Math.round(pmMi*1609.344/pmDist));
-                        S.push(mk('AM — long reps','sub',[reps(amN,amDist,P.SUB,60,'~2.0–2.5 mmol/L','sub')],'Morning session. Hold back on purpose — this is the aerobic half of the day.',{ampm:'AM'}));
-                        S.push(mk('PM — short reps','t',[reps(pmN,pmDist,P.T*1.03,30,'~3.0–3.5 mmol/L','t')],'Evening session, same day. Faster but shorter, so it stays controlled.',{ampm:'PM'}));
-                        S.push(mk('Specific','i',[reps(sprinty?5:6,iRep,P.I,180,'@ VO₂max','i')],'The only genuinely hard day of the week. Respect it.')); }
-    else { S.push(mk('Sharpener','i',[reps(4,300,P.R,180,'race pace','r')],'')); }
+                        S.push(mk('Morning: long reps','sub',[reps(amN,amDist,P.SUB,60,'steady pace','sub')],'Morning session. Hold back on purpose — this is the easier half of the day.',{ampm:'AM'}));
+                        S.push(mk('Evening: short reps','t',[reps(pmN,pmDist,P.T*1.03,30,'threshold pace','t')],'Evening session, same day. Faster but shorter, so it stays controlled.',{ampm:'PM'}));
+                        S.push(mk('Race workout','i',[reps(sprinty?5:6,iRep,P.I,180,'hard interval pace','i')],'The only genuinely hard day of the week. Respect it.')); }
+    else { S.push(mk('Short and fast','i',[reps(4,300,P.R,180,'race pace','r')],'')); }
   }
   else if(meth==='tinman'){
-    if(phase===0){ S.push(mk('CV intro','cv',[reps(6,800,P.CV,60,'critical velocity','cv')],'CV sits between threshold and interval pace.'));
-                   S.push(mk('Strides + hills','r',[reps(10,150,P.R,90,'strides','r')],'')); }
-    else if(phase===1){ S.push(mk('CV workhorse','cv',[reps(8,1000,P.CV,60,'critical velocity','cv')],''));
-                        S.push(mk('Short fast','r',[reps(10,rRep,P.R,150,'rep','r')],'Keep it crisp and separate from the CV work.')); }
-    else if(phase===2){ S.push(mk('CV + VO₂','cv',[reps(4,1000,P.CV,60,'CV','cv'),reps(4,400,P.I,90,'VO₂','i')],''));
-                        S.push(mk('Specific','i',[reps(sprinty?6:5,sprinty?400:800,sprinty?P.R:P.I,sprinty?240:180,'specific','i')],'')); }
-    else { S.push(mk('Sharpener','r',[reps(5,200,P.R,180,'race pace','r')],'')); }
+    if(phase===0){ S.push(mk('Fast steady 800s','cv',[reps(6,800,P.CV,60,'fast steady pace','cv')],'This pace sits between threshold and hard intervals.'));
+                   S.push(mk('Strides and hills','r',[reps(10,150,P.R,90,'a fast, relaxed pace','r')],'')); }
+    else if(phase===1){ S.push(mk('Fast steady 1000s','cv',[reps(8,1000,P.CV,60,'fast steady pace','cv')],''));
+                        S.push(mk('Short and fast','r',[reps(10,rRep,P.R,150,'speed pace','r')],'Quick and sharp. Rest fully between reps.')); }
+    else if(phase===2){ S.push(mk('Fast steady, then hard','cv',[reps(4,1000,P.CV,60,'fast steady pace','cv'),reps(4,400,P.I,90,'hard interval pace','i')],''));
+                        S.push(mk('Race workout','i',[reps(sprinty?6:5,sprinty?400:800,sprinty?P.R:P.I,sprinty?240:180,'race effort','i')],'')); }
+    else { S.push(mk('Short and fast','r',[reps(5,200,P.R,180,'race pace','r')],'')); }
   }
   else if(meth==='lydiard'){
-    if(phase===0){ S.push(mk('Aerobic time trial','t',[reps(1,4800,P.T*1.02,0,'steady aerobic','t')],'Sustained aerobic effort. Not a race.'));
-                   S.push(mk('Fartlek','cv',[reps(10,400,P.CV,60,'surge','cv')],'')); }
-    else if(phase===1){ S.push(mk('Hill resistance','r',[reps(12,200,P.R*1.03,120,'steep hill','r')],'Think springing, not grinding. Builds elastic strength.'));
-                        S.push(mk('Steady state','t',[reps(1,6400,P.T*1.03,0,'steady','t')],'')); }
-    else if(phase===2){ S.push(mk('Anaerobic development','i',[reps(sprinty?8:6,sprinty?400:800,P.I,180,'@ VO₂max','i')],'The hardest block of the year. It is supposed to feel like that.'));
-                        S.push(mk('Time trial','r',[reps(1,sprinty?600:1200,P.R,0,'time trial','r')],'A short time trial to see where your sharpening is at.')); }
-    else { S.push(mk('Coordination','r',[reps(6,200,P.R,180,'fast/relaxed','r')],'Alternate fast and float. Sharpening, not stressing.')); }
+    if(phase===0){ S.push(mk('Steady 3 miles','t',[reps(1,4800,P.T*1.02,0,'steady effort','t')],'One long, steady effort. Not a race.'));
+                   S.push(mk('Fartlek','cv',[reps(10,400,P.CV,60,'fast steady pace','cv')],'')); }
+    else if(phase===1){ S.push(mk('Hill repeats','r',[reps(12,200,P.R*1.03,120,'speed effort, up a steep hill','r')],'Think springing, not grinding. Hills build springy, strong legs.'));
+                        S.push(mk('Steady 4 miles','t',[reps(1,6400,P.T*1.03,0,'steady effort','t')],'')); }
+    else if(phase===2){ S.push(mk('Hard intervals','i',[reps(sprinty?8:6,sprinty?400:800,P.I,180,'hard interval pace','i')],'The hardest block of the year. It is supposed to feel like that.'));
+                        S.push(mk('Time trial','r',[reps(1,sprinty?600:1200,P.R,0,'full effort','r')],'A short time trial to see how race-ready you are.')); }
+    else { S.push(mk('Relaxed 200s','r',[reps(6,200,P.R,180,'a fast, relaxed pace','r')],'Run fast but loose. You should finish feeling fresh.')); }
   }
   else { // daniels
-    if(phase===0){ S.push(mk('Easy + strides','r',[reps(8,100,P.R,60,'strides','r')],'Strides are form work, not a workout. Fast and relaxed.'));
-                   S.push(mk('Threshold intro','t',[reps(3,1600,P.T,60,'threshold','t')],'')); }
-    else if(phase===1){ S.push(mk('R — economy','r',[reps(sprinty?10:8,rRep,P.R,sprinty?200:180,'R pace','r')],'Full recovery between reps. Quality over accumulation.'));
-                        S.push(mk('T — threshold','t',[reps(4,1600,P.T,60,'threshold','t')],'')); }
-    else if(phase===2){ S.push(mk('I — VO₂max','i',[reps(sprinty?6:5,iRep,P.I,180,'@ VO₂max','i')],'Reps of 3–5 minutes give you the most time at VO₂max.'));
-                        S.push(mk('T — threshold','t',[reps(5,1600,P.T,60,'threshold','t')],''));
-                        S.push(mk('R — speed','r',[reps(8,rRep,P.R,180,'R pace','r')],'')); }
-    else { S.push(mk('Race sharpener','r',[reps(4,300,P.R,240,'race pace','r')],'')); }
+    if(phase===0){ S.push(mk('Easy run with strides','r',[reps(8,100,P.R,60,'a fast, relaxed pace','r')],'Strides are short runs that build to fast, then ease off. Think smooth, not all-out.'));
+                   S.push(mk('Threshold miles','t',[reps(3,1600,P.T,60,'threshold pace','t')],'')); }
+    else if(phase===1){ S.push(mk('Speed reps','r',[reps(sprinty?10:8,rRep,P.R,sprinty?200:180,'speed pace','r')],'Full recovery between reps. Good form matters more than getting tired.'));
+                        S.push(mk('Threshold miles','t',[reps(4,1600,P.T,60,'threshold pace','t')],'')); }
+    else if(phase===2){ S.push(mk('Hard intervals','i',[reps(sprinty?6:5,iRep,P.I,180,'hard interval pace','i')],'These hard reps build the fitness you race on.'));
+                        S.push(mk('Threshold miles','t',[reps(5,1600,P.T,60,'threshold pace','t')],''));
+                        S.push(mk('Speed reps','r',[reps(8,rRep,P.R,180,'speed pace','r')],'')); }
+    else { S.push(mk('Short and fast','r',[reps(4,300,P.R,240,'race pace','r')],'')); }
   }
   return S;
 }
@@ -874,13 +874,13 @@ function mk(name,tag,sets,note,extra){return Object.assign({name,tag,sets,note:n
 function progressSets(sets,step,down,taper){
   const s=Math.max(0,step);
   return sets.map(r=>{
-    if(taper) return Object.assign({},r,{n:Math.max(2,Math.round(r.n*0.6)),prog:'taper — volume cut'});
-    if(down)  return Object.assign({},r,{n:Math.max(2,r.n-1),prog:'down week — one rep back'});
+    if(taper) return Object.assign({},r,{n:Math.max(2,Math.round(r.n*0.6)),prog:'fewer reps so you are fresh'});
+    if(down)  return Object.assign({},r,{n:Math.max(2,r.n-1),prog:'easier week, one rep fewer'});
     const addN=r.n>=6?Math.floor(s/2):(s>=2?1:0);
     const n=Math.min(Math.ceil(r.n*1.4), r.n+addN);
     const rest=Math.max(Math.round(r.rest*0.55), Math.round(r.rest*(1-0.06*s)));
     const changed=[]; if(n>r.n)changed.push('+'+(n-r.n)+' rep'+(n-r.n>1?'s':''));
-    if(rest<r.rest&&r.rest>0)changed.push('−'+(r.rest-rest)+'s rest');
+    if(rest<r.rest&&r.rest>0)changed.push((r.rest-rest)+'s less rest');
     return Object.assign({},r,{n,rest,prog:changed.join(', ')||'baseline'});
   });
 }
@@ -941,7 +941,7 @@ function buildWeek(wi){
   for(let k=0;k<sess.length;k++){
     const cur=sess[k];
     if(cur.ampm==='AM' && sess[k+1] && sess[k+1].ampm==='PM'){
-      merged.push({name:'Double threshold',tag:'t',double:true,am:cur,pm:sess[k+1],
+      merged.push({name:'Two threshold workouts',tag:'t',double:true,am:cur,pm:sess[k+1],
         note:'Two sessions, same day, several hours apart. If the evening one feels harder than the morning one, the morning was run too fast.'});
       k++;
     } else merged.push(cur);
@@ -964,7 +964,7 @@ function buildWeek(wi){
     running=[...new Set(running)].sort((a,b)=>a-b);
     while(running.length>dpw){const drop=running.find(x=>x!==meetDay);running=running.filter(x=>x!==drop);}
     days[meetDay]={d:'Sat',type:'race',title:`${w.meet.nm||'Meet'} — ${ev}m`,
-      sub:`${w.meet.ty==='A'?'Championship':w.meet.ty==='B'?'B race · mini-taper':'C race · train through'}`,
+      sub:`${w.meet.ty==='A'?'Championship':w.meet.ty==='B'?'B race · a few lighter days first':'C race · part of normal training'}`,
       detail:`Goal ${fmt(weekGoal(ev,wi).t)}`};
   }
 
@@ -980,17 +980,17 @@ function buildWeek(wi){
     if(si<sess.length){
       const s=sess[si++];
       if(s.double){
-        days[i]={d:names[i],type:'q',tag:'t',title:'Double threshold',sess:s,
-          sub:`AM ${summarize(s.am)} + PM ${summarize(s.pm)}`,
-          detail:`${fmt1(s.am.sets[0].tgt/(s.am.sets[0].dist/400))}/400 → ${fmt1(s.pm.sets[0].tgt/(s.pm.sets[0].dist/400))}/400`};
+        days[i]={d:names[i],type:'q',tag:'t',title:'Two threshold workouts',sess:s,
+          sub:`Morning ${summarize(s.am)}, evening ${summarize(s.pm)}`,
+          detail:`${fmt1(s.am.sets[0].tgt/(s.am.sets[0].dist/400))} then ${fmt1(s.pm.sets[0].tgt/(s.pm.sets[0].dist/400))} per 400`};
       } else {
         days[i]={d:names[i],type:'q',tag:s.tag,title:s.name,sess:s,
           sub:summarize(s),
-          detail:s.sets.map(r=>`@ ${fmt1(r.tgt/(r.dist/400))}/400`)[0]};
+          detail:s.sets.map(r=>`${fmt1(r.tgt/(r.dist/400))} per 400`)[0]};
       }
     } else days[i]={d:names[i],type:'easy',title:'Easy run',
         sub:hr?`${perMi(hr.vFast)}–${perMi(hr.vSlow)}/mi`:`${perMi(P.E)}/mi`,
-        detail:hr?`${hr.floor}–${hr.cap} bpm`:'Conversational effort'};
+        detail:hr?`${hr.floor}–${hr.cap} bpm`:'Easy enough to talk'};
   });
   // long run — promoted from an existing easy day, never added as an extra day
   const easyIdx=days.map((d,i)=>d.type==='easy'?i:-1).filter(i=>i>=0);
@@ -999,8 +999,8 @@ function buildWeek(wi){
     // long runs: hold the HR cap and let pace decay — cardiac drift is expected, not a failure
     const lrMiles=Math.max(3,Math.round(mi*0.22));
     days[lr]={d:names[lr],type:'long',title:'Long run',
-      sub:hr?`${lrMiles} mi · open ${perMi(hr.vMid)}, close ${perMi(hr.vSlow*0.97)}`:`${lrMiles} mi @ ${perMi(P.E)}/mi`,
-      detail:hr?`Hold ≤ ${hr.cap} bpm — pace decays, that's the point`:'Steady aerobic effort'};
+      sub:hr?`${lrMiles} mi · start ${perMi(hr.vMid)}, finish ${perMi(hr.vSlow*0.97)}`:`${lrMiles} mi at ${perMi(P.E)}/mi`,
+      detail:hr?`Stay under ${hr.cap} bpm. Slowing down is fine`:'Easy enough to talk'};
   }
   // distribute mileage, then reconcile rounding drift against the weekly target
   const qMi=Math.round(mi*0.16), lrMi=Math.max(3,Math.round(mi*0.22));
@@ -1118,32 +1118,32 @@ function build(opts){
 
 /* ============ RENDER ============ */
 function renderSeason(){
-  seasonHead('VDOT','Goal');
+  seasonHead('Fitness score','Race time');
   const V=PLAN.V, ev=S.ev;
   document.getElementById('s2h').textContent=`${PLAN.nw}-week season → ${PLAN.champ.nm||'Championship'}`;
-  document.getElementById('s2sub').textContent=`${METHODS[S.method].n} · ${S.ev}m primary${S.ev2?' / '+S.ev2+'m secondary':''} · ${S.dpw} days/week · peak ${S.peak} mi`;
+  document.getElementById('s2sub').textContent=`${METHODS[S.method].n} · main event ${S.ev}m${S.ev2?', then '+S.ev2+'m':''} · ${S.dpw} days a week · up to ${S.peak} miles a week`;
 
   const g0=weekGoal(ev,0), gN=weekGoal(ev,PLAN.nw-1);
   document.getElementById('kpis').innerHTML=[
-    ['VDOT',`${PLAN.V0.toFixed(1)}→${PLAN.Vend.toFixed(1)}`],['Weeks',PLAN.nw],
-    [`${ev}m wk 1`,fmt(g0.t)],
+    ['Fitness score',`${PLAN.V0.toFixed(1)}→${PLAN.Vend.toFixed(1)}`],['Weeks',PLAN.nw],
+    [`${ev}m now`,fmt(g0.t)],
     [`${ev}m target`,fmt(gN.t)],
-    ['Projected gain','−'+fmt(Math.max(0,g0.t-gN.t))],
-    ['Peak volume',Math.max(...PLAN.weeks.map(w=>w.vol.mi))+' mi']
+    ['Time to drop','−'+fmt(Math.max(0,g0.t-gN.t))],
+    ['Biggest week',Math.max(...PLAN.weeks.map(w=>w.vol.mi))+' mi']
   ].map(([l,v])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div></div>`).join('');
 
   const stale=['800','1600','3200','5000'].filter(e=>S.prs[e]>0&&S.prs[e]<(e==='800'?PLAN.est800:equiv(+e,PLAN.V0))-1);
   document.getElementById('vdotline').innerHTML=
-    `VDOT ${PLAN.V0.toFixed(1)} → <b>${PLAN.Vend.toFixed(1)}</b> projected by championship (+${PLAN.gain.toFixed(1)}), seeded from ${PLAN.seedD+'m'} in ${fmt(PLAN.seedT)}.
-     Week-1 equivalents: 800 ${fmt(PLAN.est800)} · 1600 ${fmt(equiv(1600,PLAN.V0))} · 3200 ${fmt(equiv(3200,PLAN.V0))} · 5K ${fmt(equiv(5000,PLAN.V0))}.
-     ${stale.length?`<b style="color:var(--accent2)">Seed looks stale:</b> the ${stale.join(', ')} PR${stale.length>1?'s are':' is'} faster than this seed implies. Paces are anchored low — re-seed from the best recent race.`:''}`;
+    `Your fitness score is ${PLAN.V0.toFixed(1)}, heading for <b>${PLAN.Vend.toFixed(1)}</b> by your championship. It comes from your ${PLAN.seedD+'m'} in ${fmt(PLAN.seedT)}.
+     That is worth about: 800 ${fmt(PLAN.est800)} · 1600 ${fmt(equiv(1600,PLAN.V0))} · 3200 ${fmt(equiv(3200,PLAN.V0))} · 5K ${fmt(equiv(5000,PLAN.V0))}.
+     ${stale.length?`<b style="color:var(--accent2)">Your race time looks old:</b> the ${stale.join(', ')} PR${stale.length>1?'s are':' is'} faster than it suggests, so your paces may be too slow. Enter your best recent race.`:''}`;
 
-  const defs=[['E','Easy','var(--e)','Aerobic base. 70–80% of weekly volume.'],
-    ['SUB','Sub-T','var(--sub)','LT1, ~2.0–2.5 mmol/L. Norwegian workhorse.'],
-    ['T','Threshold','var(--t)','~60-min race effort. Comfortably hard.'],
-    ['CV','Critical Vel','var(--cv)','~92–93% vVO₂max. Between T and I.'],
-    ['I','Interval','var(--i)','~3K–5K pace. Reps of 3–5 min.'],
-    ['R','Repetition','var(--r)','Mile-to-1500 pace. Economy and speed.']];
+  const defs=[['E','Easy','var(--e)','You can talk the whole way. Most of your miles.'],
+    ['SUB','Steady','var(--sub)','A bit easier than threshold. You can say a few words.'],
+    ['T','Threshold','var(--t)','Comfortably hard. You could race it for an hour.'],
+    ['CV','Fast steady','var(--cv)','Between threshold and hard intervals.'],
+    ['I','Hard interval','var(--i)','About 3200 to 5K race effort.'],
+    ['R','Speed','var(--r)','About mile race pace. Fast but relaxed.']];
   const W0=PLAN.weeks[0], WN=PLAN.weeks[PLAN.nw-1];
   document.getElementById('paces').innerHTML=defs.map(([k,n,c,d])=>{
     const isE=k==='E';
@@ -1151,9 +1151,9 @@ function renderSeason(){
     const vN=isE?easyV(WN.V,WN.hr):zoneV(WN.V,k,S.adj);
     const user=PLAN.userPace[k]>0;
     const drop=Math.round(secFor(v0,1609.344)-secFor(vN,1609.344));
-    return `<div class="p" style="border-left-color:${c}"><div class="k" style="color:${c}">${n}${user?' <span style="color:var(--accent2)">· yours</span>':''}${isE?' <span style="color:var(--e)">· HR</span>':''}</div>
-      <div class="v">${perMi(v0)}<span style="font-size:11px;color:var(--faint)">/mi</span></div>
-      <div class="s">→ ${perMi(vN)} by champs${drop>0?` (−${drop}s)`:''}</div><div class="d">${d}</div></div>`;}).join('');
+    return `<div class="p" style="border-left-color:${c}"><div class="k" style="color:${c}">${n}${user?' <span style="color:var(--accent2)">· yours</span>':''}${isE?' <span style="color:var(--e)">· heart rate</span>':''}</div>
+      <div class="v">${perMi(v0)}<span style="font-size:12px;color:var(--faint)">/mi</span></div>
+      <div class="s">→ ${perMi(vN)} by your championship${drop>0?` (${drop}s faster)`:''}</div><div class="d">${d}</div></div>`;}).join('');
   const nUser=Object.keys(PLAN.userPace).length;
   document.getElementById('paceadj').innerHTML='';
 
@@ -1161,46 +1161,44 @@ function renderSeason(){
   const h=W0.hr, rawE=vAt(PLAN.V0,PCT.E);
   const gap=h?Math.round(secFor(h.vFast,1609.344)-secFor(rawE,1609.344)):0;
   document.getElementById('hrbox').innerHTML = !h
-    ? `<div class="warn"><b>No heart rate set.</b> Easy pace is just an estimate with nothing checking it. Add your threshold HR in Setup.</div>`
+    ? `<div class="warn"><b>No heart rate set.</b> Easy pace is just an estimate with nothing checking it. Add your threshold heart rate in Setup.</div>`
     : `<div class="note" style="border-left-color:var(--e)">
       <b>Easy band <span class="mono">${perMi(h.vFast)} – ${perMi(h.vSlow)}/mi</span> at <span class="mono">${h.floor}–${h.cap} bpm</span></b>
-      &nbsp;<span style="color:var(--faint)">(cap from ${h.source})</span>
-      <br><br><b>Pace model:</b> ${h.model}.
-      ${h.full?`Pace is worked out from oxygen cost rather than a heart-rate ratio, and the curve is bent to pass through your own measured threshold instead of an average runner's. Full explanation in the How it works tab.`
-        :`<b style="color:var(--accent2)">Rougher estimate.</b> Without max HR and resting HR this uses a cruder method. Add both and it switches to the accurate model — resting HR alone shifts easy pace by 20+ s/mi.`}
-      <br><br><b>Cross-check:</b> the cap works out to <b>${(h.pct*100).toFixed(1)}% VO₂max</b>.
+      &nbsp;<span style="color:var(--faint)">(limit from ${h.source})</span>
+      <br><br><b>How it is worked out:</b> this ${h.model}.
+      ${h.full?`That fits it to you, not to an average runner. The How it works tab has the math.`
+        :`<b style="color:var(--accent2)">Rougher estimate.</b> Add your highest and resting heart rate for a better one. Resting heart rate alone can move easy pace by 20 seconds a mile.`}
+      <br><br><b>Cross-check:</b> the limit is <b>${(h.pct*100).toFixed(1)}%</b> of your top aerobic effort.
       ${h.flag==='ok'?`That sits inside Daniels' easy range of ${(E_LO*100)|0}–${(E_HI*100)|0}%, so the pace math and the heart-rate math agree with each other. That is a good sign.`
-        :h.flag==='low'?`<b style="color:var(--accent2)">That is below Daniels' ${(E_LO*100)|0}–${(E_HI*100)|0}% easy range</b> — the cap may be too conservative to drive adaptation. Worth re-testing LTHR.`
-        :`<b style="color:var(--r)">That is above Daniels' ${(E_LO*100)|0}–${(E_HI*100)|0}% easy range</b> — this cap is not producing easy running. Re-check LTHR.`}
-      ${gap>0?` VDOT alone would have prescribed <span class="mono">${perMi(rawE)}/mi</span>, ${gap} s/mi faster.`:''}
-      <br><br><span style="color:var(--faint)">Workouts still go by pace. On reps under about two minutes your HR lags too far behind effort to chase.</span></div>`;
+        :h.flag==='low'?`<b style="color:var(--accent2)">That is below Daniels' ${(E_LO*100)|0}–${(E_HI*100)|0}% easy range</b> — the limit may be too low to help you improve. Test your threshold heart rate again.`
+        :`<b style="color:var(--r)">That is above Daniels' ${(E_LO*100)|0}–${(E_HI*100)|0}% easy range</b> — this is not easy running. Check your threshold heart rate.`}
+      ${gap>0?` Your race time alone would have said <span class="mono">${perMi(rawE)}/mi</span>, ${gap} seconds a mile faster.`:''}
+      <br><br><span style="color:var(--faint)">Workouts still go by pace. On short reps your heart rate cannot catch up in time to be useful.</span></div>`;
 
-  const asrPct=(PLAN.ASR/PLAN.vMax*100);
   document.getElementById('asrbox').innerHTML= PLAN.ASR>0 ? `<div class="note">
-    <b>Anaerobic speed reserve: ${PLAN.ASR.toFixed(2)} m/s</b> (vVO₂max ${PLAN.vVO2.toFixed(2)} → max ${PLAN.vMax.toFixed(2)} m/s, ${asrPct.toFixed(0)}% reserve).
-    Plain aerobic math predicts your 800 at <span class="mono">${fmt(equiv(800,PLAN.V0))}</span>; adjusted for your speed it is <span class="mono">${fmt(PLAN.est800)}</span>.
-    ${PLAN.est800<equiv(800,PLAN.V0)-4?'You are speed-dominant. Your 800 is closer than the aerobic math suggests, so the plan leans toward aerobic support.'
-      :PLAN.est800>equiv(800,PLAN.V0)+4?'You are endurance-dominant. The plan leans toward speed and lactate tolerance to turn that aerobic fitness into 800 speed.'
-      :'Balanced profile — no adjustment needed.'}</div>`:'';
+    <b>Your speed and your 800.</b> Your distance race alone points to an 800 of <span class="mono">${fmt(equiv(800,PLAN.V0))}</span>. Adding your sprint speed makes it <span class="mono">${fmt(PLAN.est800)}</span>.
+    ${PLAN.est800<equiv(800,PLAN.V0)-4?'Speed is your strength.'
+      :PLAN.est800>equiv(800,PLAN.V0)+4?'Endurance is your strength.'
+      :'Your speed and endurance are balanced.'}</div>`:'';
 
   const pb=document.getElementById('phasebar'); const groups=[];
   PLAN.weeks.forEach(w=>{const g=groups[groups.length-1]; if(g&&g.ph===w.phase.ph)g.n++;else groups.push({ph:w.phase.ph,name:w.phase.name,c:w.phase.c,n:1});});
   pb.innerHTML=groups.map(g=>`<div style="flex:${g.n};background:${g.c}" title="${g.name}">${g.n>2?g.name.split(' · ')[0]:g.n}</div>`).join('');
 
-  const foci={0:'Aerobic volume, strides, durability',1:'Support system — strength / sub-T / CV',2:'Event-specific intensity',3:'Sharpen, taper, race'};
+  const foci={0:'Easy miles to build your base',1:'Strength and longer, steady workouts',2:'Hard workouts for your event',3:'Less running, fresh legs, race'};
   const mx=Math.max(...PLAN.weeks.map(x=>x.vol.mi));
   document.getElementById('weeks').innerHTML=PLAN.weeks.map((w,i)=>{
     const gl=weekGoal(ev,i), tv=zoneV(w.V,'T',S.adj);
-    const prog=w.vol.taper?'<span style="color:var(--r)">taper</span>':w.vol.down?'<span style="color:var(--accent2)">deload</span>':(w.step===0?'phase reset':'step '+(w.step+1));
+    const prog=w.vol.taper?'<span style="color:var(--r)">fewer miles, race ready</span>':w.vol.down?'<span style="color:var(--accent2)">easier week</span>':(w.step===0?'new phase':'week '+(w.step+1)+' of this phase');
     return `<tr class="wk ${w.meet?'meetwk':''}" onclick="openWeek(${i})">
       <td class="mono">${i+1}</td>
-      <td class="mono" style="color:var(--dim);font-size:12px">${w.ws.toLocaleDateString('en-US',{month:'short',day:'numeric'})}</td>
+      <td class="mono" style="color:var(--dim);font-size:12.5px">${w.ws.toLocaleDateString('en-US',{month:'short',day:'numeric'})}</td>
       <td><span class="chip" style="background:${w.phase.c};color:#0c0a10">${w.phase.name.split(' · ')[0]}</span></td>
-      <td style="color:var(--dim);font-size:12.5px">${foci[w.phase.ph]}<br><span style="font-size:11px;color:var(--faint)">${prog}</span></td>
-      <td class="mono" style="font-size:12px">${w.V.toFixed(1)}<br><span style="color:var(--faint);font-size:11px">T ${perMi(tv)}</span></td>
-      <td class="mono" style="font-size:12px">${fmt(gl.t)}${gl.src==='PR floor'?'<br><span style="color:var(--accent2);font-size:10px">PR floor</span>':''}</td>
+      <td style="color:var(--dim);font-size:12.5px">${foci[w.phase.ph]}<br><span style="font-size:12px;color:var(--faint)">${prog}</span></td>
+      <td class="mono" style="font-size:12px">${w.V.toFixed(1)}<br><span style="color:var(--faint);font-size:12px">threshold&nbsp;${perMi(tv)}</span></td>
+      <td class="mono" style="font-size:12px">${fmt(gl.t)}${gl.src==='PR floor'?'<br><span style="color:var(--accent2);font-size:12px">your PR</span>':''}</td>
       <td><div style="display:flex;align-items:center;gap:8px"><div class="bar" style="width:${w.vol.mi/mx*60}px"></div><span class="mono" style="font-size:12px">${w.vol.mi}</span></div></td>
-      <td>${w.meet?`<span class="chip" style="background:${w.meet.ty=='A'?'var(--r)':w.meet.ty=='B'?'var(--cv)':'var(--line)'};color:${w.meet.ty=='C'?'var(--dim)':'#0c0a10'}">${w.meet.ty}</span> <span style="font-size:11.5px;color:var(--dim)">${esc(w.meet.nm||'Meet')}</span>`:''}</td>
+      <td>${w.meet?`<span class="chip" style="background:${w.meet.ty=='A'?'var(--r)':w.meet.ty=='B'?'var(--cv)':'var(--line)'};color:${w.meet.ty=='C'?'var(--dim)':'#0c0a10'}">${w.meet.ty}</span> <span style="font-size:12.5px;color:var(--dim)">${esc(w.meet.nm||'Meet')}</span>`:''}</td>
     </tr>`;}).join('');
   ['n2','n3','n4'].forEach(id=>document.getElementById(id).disabled=false);
 }
@@ -1214,8 +1212,8 @@ function openWeek(i){
   if(w.warn){} else {
   if(w.vol.down)warn.push('<b>Down week.</b> Mileage cut about 22% and one workout removed. You get fitter during these weeks, not during the hard ones. Do not add anything back.');
   if(w.meet&&w.meet.ty==='A')warn.push('<b>Championship week.</b> About 55% of peak mileage and one sharpener. Fresh legs beat fit legs. Do not add work.');
-  if(w.meet&&w.meet.ty==='C')warn.push('<b>Train-through meet.</b> The race counts as this week\'s workout — one session was already removed rather than stacking both.');
-  if(S.method==='double'&&w.phase.ph===2)warn.push('<b>Double threshold week.</b> Two sessions the same day. If the evening one feels harder than the morning one, you ran the morning too fast.');
+  if(w.meet&&w.meet.ty==='C')warn.push('<b>Practice meet.</b> The race counts as this week\'s workout — one session was already removed rather than stacking both.');
+  if(S.method==='double'&&w.phase.ph===2)warn.push('<b>Two-workout days this week.</b> Two sessions the same day. If the evening one feels harder than the morning one, you ran the morning too fast.');
   }
   document.getElementById('weekwarn').innerHTML=warn.length?`<div class="warn">${warn.join('<br><br>')}</div>`:'';
 
@@ -1237,7 +1235,7 @@ function openWorkout(j){
   const d=WEEK[j], w=PLAN.weeks[curWeek], V=w.V, hr=w.hr; curDay=j;
   document.getElementById('s4h').textContent=d.title;
   if(d.steps){openSteps(d,w);return;}
-  document.getElementById('s4sub').textContent=`Week ${curWeek+1} · ${d.d} · ${w.phase.name} · VDOT ${V.toFixed(1)}`;
+  document.getElementById('s4sub').textContent=`Week ${curWeek+1} · ${d.d} · ${w.phase.name}`;
   const P={}; for(const k in PCT) P[k]=zoneV(V,k,S.adj);
   P.E=easyV(V,hr);                                     // warm-up / cool-down jog is an aerobic day too
 
@@ -1263,7 +1261,7 @@ function openWorkout(j){
       <div class="note" style="margin-top:11px;border-left-color:var(--e)"><b>Where this goal came from.</b>
       ${gl.src==='PR floor'
         ? `Your projected fitness this week would suggest something slower than you have already run, so the goal is held at your <b>${fmt(gl.pr)}</b> PR. You will never be shown a goal slower than your own PR.`
-        : `Projected from your week ${curWeek+1} fitness (VDOT ${V.toFixed(1)}), not from where you started. It gets faster each week as your projected fitness rises${gl.pr?`, and is floored at the ${fmt(gl.pr)} PR`:''}.`}
+        : `Projected from your week ${curWeek+1} fitness, not from where you started. It gets faster each week as your projected fitness rises${gl.pr?`, and is floored at the ${fmt(gl.pr)} PR`:''}.`}
       </div>`;
     decorateWorkout(); go(4); return;
   }
@@ -1271,12 +1269,12 @@ function openWorkout(j){
   const wu=wuMiles(w.vol.mi);
 
   if(d.sess && d.sess.double){
-    const am=sessionBlock(d.sess.am,wu,P,hr,'Morning session · AM');
-    const pm=sessionBlock(d.sess.pm,wu,P,hr,'Evening session · PM');
+    const am=sessionBlock(d.sess.am,wu,P,hr,'Morning workout');
+    const pm=sessionBlock(d.sess.pm,wu,P,hr,'Evening workout');
     document.getElementById('wkpis').innerHTML=`
-      <div class="kpi"><div class="l">Sessions</div><div class="v" style="font-size:14px">AM + PM</div></div>
-      <div class="kpi"><div class="l">Day quality vol</div><div class="v">${(am.mi+pm.mi).toFixed(1)}mi</div></div>
-      <div class="kpi"><div class="l">Day total time</div><div class="v">${fmt(am.sec+pm.sec)}</div></div>
+      <div class="kpi"><div class="l">Sessions</div><div class="v" style="font-size:14px">Two</div></div>
+      <div class="kpi"><div class="l">Fast running</div><div class="v">${(am.mi+pm.mi).toFixed(1)}mi</div></div>
+      <div class="kpi"><div class="l">Total time</div><div class="v">${fmt(am.sec+pm.sec)}</div></div>
       <div class="kpi"><div class="l">Gap between</div><div class="v" style="font-size:13px">6+ hrs</div></div>`;
     document.getElementById('wbody').innerHTML=am.html+pm.html+
       `<div class="note" style="margin-top:11px">${d.sess.note}</div>`;
@@ -1284,13 +1282,13 @@ function openWorkout(j){
   }
 
   const s=d.sess, blk=sessionBlock(s,wu,P,hr,'');
-  const zone={t:'Threshold',i:'VO₂max',r:'Repetition',cv:'Critical velocity',sub:'Sub-threshold (LT1)'}[s.tag];
-  const lac={t:'3.0–4.0 mmol/L',i:'>5 mmol/L',r:'n/a — neural',cv:'2.5–3.5 mmol/L',sub:'2.0–2.5 mmol/L'}[s.tag];
+  const zone={t:'Threshold',i:'Hard interval',r:'Speed',cv:'Fast steady',sub:'Steady'}[s.tag];
+  const lac={t:'Comfortably hard',i:'Hard',r:'Fast but loose',cv:'Hard but even',sub:'Can say a few words'}[s.tag];
   document.getElementById('wkpis').innerHTML=`
-    <div class="kpi"><div class="l">Zone</div><div class="v" style="font-size:14px">${zone}</div></div>
-    <div class="kpi"><div class="l">Quality vol</div><div class="v">${blk.mi.toFixed(1)}mi</div></div>
+    <div class="kpi"><div class="l">Pace type</div><div class="v" style="font-size:14px">${zone}</div></div>
+    <div class="kpi"><div class="l">Fast running</div><div class="v">${blk.mi.toFixed(1)}mi</div></div>
     <div class="kpi"><div class="l">Session time</div><div class="v">${fmt(blk.sec)}</div></div>
-    <div class="kpi"><div class="l">Blood lactate</div><div class="v" style="font-size:13px">${lac}</div></div>`;
+    <div class="kpi"><div class="l">How it feels</div><div class="v" style="font-size:13px">${lac}</div></div>`;
   document.getElementById('wbody').innerHTML=blk.html;
   decorateWorkout(); go(4);
 }
@@ -1310,11 +1308,11 @@ function sessionBlock(s,wu,P,hr,laneLabel){
       <div class="rep"><span class="n">3</span><span>4 × 100m strides, building</span><span class="tgt">${fmt1(secFor(P.R,100))}</span><span class="rst">walk back</span></div>
     </div>
     ${s.sets.map((r,k)=>`<div class="seg">
-      <h5>Main set ${s.sets.length>1?k+1:''} — ${r.n>1?r.n+' × ':''}${label(r)} @ ${r.label}
-        ${r.prog&&r.prog!=='baseline'?`<span style="float:right;color:var(--accent2);text-transform:none;letter-spacing:0">${r.prog} vs. phase start</span>`:''}</h5>
+      <h5>Main set ${s.sets.length>1?k+1:''} — ${r.n>1?r.n+' × ':''}${label(r)} at ${r.label}
+        ${r.prog&&r.prog!=='baseline'?`<span style="float:right;color:var(--accent2);text-transform:none;letter-spacing:0">${r.prog} </span>`:''}</h5>
       ${Array.from({length:Math.min(r.n,30)},(_,i)=>`<div class="rep">
         <span class="n">${i+1}</span>
-        <span>${label(r)}${r.dist>=800?` <span style="color:var(--faint);font-size:11.5px">(${fmt1(r.tgt/(r.dist/400))}/400 pace)</span>`:''}</span>
+        <span>${label(r)}${r.dist>=800?` <span style="color:var(--faint);font-size:12.5px">(${fmt1(r.tgt/(r.dist/400))} per 400)</span>`:''}</span>
         <span class="tgt">${fmt1(r.tgt)}</span>
         <span class="rst">${r.rest?(r.rest>=60?fmt(r.rest):r.rest+'s')+' rest':'—'}</span></div>`).join('')}
     </div>`).join('')}
@@ -1344,7 +1342,7 @@ function go(n){[1,2,3,4,5].forEach(i=>{document.getElementById('s'+i).classList.
     document.getElementById('evHint').textContent={
       '800':'Weighted toward your speed. Aerobic math alone gets the 800 wrong.',
       '1600':'Balanced — your distance race and your sprint both matter here.',
-      '3200':'Mostly aerobic, with speed kept in for economy.',
+      '3200':'Mostly aerobic, with some speed kept in.',
       '5000':'Mostly aerobic. The most straightforward one to plan for.'}[e.target.value];});
   document.getElementById('ev').dispatchEvent(new Event('change'));
   drawMethods();

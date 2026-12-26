@@ -76,20 +76,20 @@ function raceTimes(km,V,seedKm){
 function endurancePhases(nw,race){
   const taper=Math.min(race.taper,Math.max(1,Math.floor(nw/3))), rem=nw-taper;
   const spec=Math.max(1,Math.min(8,Math.round(rem*.35))), bld=Math.max(0,Math.min(6,Math.round(rem*.3),rem-spec)), base=Math.max(0,rem-spec-bld);
-  const L=[['Base','#4ba3f5'],['Build','#2ec27e'],['Race specific','#ff8a3d'],['Taper','#ff4d6d']], out=[];
+  const L=[['Base','#4ba3f5'],['Build','#2ec27e'],['Race specific','#ff8a3d'],['Taper · rest up','#ff4d6d']], out=[];
   [base,bld,spec,taper].forEach((n,ph)=>{for(let j=0;j<n;j++) out.push({ph,name:L[ph][0],c:L[ph][1],step:j,of:n});});
   return out;
 }
 /* Quality sessions for a week, most important first. */
 function enduranceSessions(ph,race,V,gp,mi){
   const v=k=>vAt(V,PCT[k]), km=race.km;
-  const strides=mk('Easy + strides','r',[reps(6,100,v('R'),60,'strides','r')],'Form work, not a workout. Fast and relaxed.');
-  const thr=(n,d,rest)=>mk('Threshold','t',[reps(n,d,v('T'),rest,'threshold','t')],'Comfortably hard. You should finish feeling you could do one more.');
-  const cv=mk('Critical velocity','cv',[reps(5,1000,v('CV'),90,'critical velocity','cv')],'Lifts aerobic power without the cost of all-out intervals.');
+  const strides=mk('Easy run with strides','r',[reps(6,100,v('R'),60,'a fast, relaxed pace','r')],'Strides are short runs that build to fast, then ease off. Think smooth, not all-out.');
+  const thr=(n,d,rest)=>mk('Threshold','t',[reps(n,d,v('T'),rest,'threshold pace','t')],'Comfortably hard. You should finish feeling you could do one more.');
+  const cv=mk('Fast steady 1000s','cv',[reps(5,1000,v('CV'),90,'fast steady pace','cv')],'Builds fitness without the strain of all-out intervals.');
   const rp=(n,d,rest)=>mk('Race pace','i',[reps(n,d,gp,rest,'race pace','t')],'Learn exactly what goal pace feels like.');
   let list, cap={r:9,t:Math.max(3,mi*.1),cv:Math.max(2.5,mi*.08),i:Math.max(2.5,mi*.1)};
-  if(ph===0) list=[mk('Threshold intro','t',[reps(3,1600,v('T'),60,'threshold','t')],'Controlled. This is the start of the ladder.'),strides];
-  else if(ph===1) list=[thr(4,1600,60),km<22?mk('VO₂ intervals','i',[reps(5,1000,v('I'),150,'@ VO₂max','i')],'Hard but even. The last rep should match the first.'):cv];
+  if(ph===0) list=[mk('Threshold miles','t',[reps(3,1600,v('T'),60,'threshold pace','t')],'Controlled. This is the start of the ladder.'),strides];
+  else if(ph===1) list=[thr(4,1600,60),km<22?mk('Hard intervals','i',[reps(5,1000,v('I'),150,'hard interval pace','i')],'Hard but even. The last rep should match the first.'):cv];
   else if(ph===2) list=km<=15?[rp(6,1000,90),thr(4,1600,60)]:km<22?[rp(3,3200,120),cv]:km<43?[thr(3,3200,120),cv]:[thr(4,1600,60)];
   else list=km>43?[strides]:[rp(km<=15?4:3,km<=15?800:1600,90)];
   // keep hard running to a sensible slice of the week
@@ -197,10 +197,10 @@ function buildEndurance(opts){
     }
 
     // words for the cards, print view, calendar and workout page
-    const hrTxt=hr?`${hr.floor}–${hr.cap} bpm`:'You can talk in full sentences';
+    const hrTxt=hr?`${hr.floor}–${hr.cap} bpm`:'Easy enough to talk';
     days.forEach((d,k)=>{
       if(d.type==='easy'){ const ml=b2b&&k===at(6)&&d.mi>=4; Object.assign(d,{title:ml?'Medium-long run':'Easy run',sub:band,detail:hrTxt}); }
-      if(d.type==='q'){ Object.assign(d,{sub:d.sess.sets.map(r=>`${r.n}×${r.dist%1600===0?r.dist/1600+'mi':r.dist+'m'}`).join(' + '),detail:`@ ${perMi(d.sess.sets[0].dist/(d.sess.sets[0].tgt/60))}/mi`}); }
+      if(d.type==='q'){ Object.assign(d,{sub:d.sess.sets.map(r=>`${r.n}×${r.dist%1600===0?r.dist/1600+'mi':r.dist+'m'}`).join(' + '),detail:`${perMi(d.sess.sets[0].dist/(d.sess.sets[0].tgt/60))}/mi`}); }
       if(d.type==='long') describeLong(d,{hard,race,mp,easy,eMid,band,hrTxt,step:p.step,of:p.of});
       if(d.type==='race') describeRace(d,{V,seed,mp,target,easy,hr,race});
     });
@@ -255,16 +255,16 @@ function renderEndurance(){
   id('s2h').textContent=`${P.nw}-week plan → ${P.champ.nm||P.race.n}`;
   id('s2sub').textContent=`Endurance Mode · ${P.race.n} · ${S.dpw} days/week · peak ${P.peakMi} mi`;
   id('kpis').innerHTML=[['Race',P.race.n],[P.goalT?'Your goal':'Planned time',fmt(P.target)],['Goal pace',fmt(P.target/(P.race.km/1.609344))+'/mi'],['Weeks',P.nw],['Peak week',P.peakMi+' mi'],['Longest run',P.longest+' mi']].map(x=>kpi(...x)).join('');
-  id('vdotline').innerHTML=`From your ${P.seed.n} in ${fmt(P.seedT)} (VDOT ${P.V.toFixed(1)}). ${P.est.plan>P.est.best*1.001?`Calculators would say ${fmt(P.est.best)} for this race. Most runners end up slower, so the plan uses ${fmt(P.est.plan)}${P.race.km>43?', which is a loose guess for a flat course':''}.`:`That points to about ${fmt(P.est.plan)}.`} Paces stay at today's fitness. Race again, update the time and rebuild.`;
+  id('vdotline').innerHTML=`From your ${P.seed.n} in ${fmt(P.seedT)}. ${P.est.plan>P.est.best*1.001?`Calculators would say ${fmt(P.est.best)} for this race. Most runners end up slower, so the plan uses ${fmt(P.est.plan)}${P.race.km>43?', which is a loose guess for a flat course':''}.`:`That points to about ${fmt(P.est.plan)}.`} Paces stay at today's fitness. Race again, update the time and rebuild.`;
   const card=(c,n,v,d)=>`<div class="p" style="border-left-color:${c}"><div class="k" style="color:${c}">${n}</div><div class="v" style="font-size:15px">${v}</div><div class="d">${d}</div></div>`;
   id('paces').innerHTML=[['var(--e)','Easy',P.band,'Most of your miles, and every long run.'],['var(--accent2)',P.race.km>43?'Marathon pace':'Race-pace work',perMi(P.mp)+'/mi',P.race.km>43?'Used for tune-up races run at training effort.':'Used in fast-finish long runs and race-pace work.'],
-    ['var(--t)','Threshold',perMi(vAt(P.V,PCT.T))+'/mi','About one-hour race effort.'],['var(--cv)','Critical Vel',perMi(vAt(P.V,PCT.CV))+'/mi','Between threshold and interval.'],['var(--i)','Interval',perMi(vAt(P.V,PCT.I))+'/mi','About 3K to 5K effort.']].map(x=>card(...x)).join('');
+    ['var(--t)','Threshold',perMi(vAt(P.V,PCT.T))+'/mi','Comfortably hard. You could race it for an hour.'],['var(--cv)','Fast steady',perMi(vAt(P.V,PCT.CV))+'/mi','Between threshold and hard intervals.'],['var(--i)','Hard interval',perMi(vAt(P.V,PCT.I))+'/mi','About 3K to 5K effort.']].map(x=>card(...x)).join('');
   id('hrbox').innerHTML=(P.hr?`<div class="note" style="border-left-color:var(--e)"><b>Easy band ${P.band} at <span class="mono">${P.hr.floor}–${P.hr.cap} bpm</span></b> (cap from ${P.hr.source}). If you know your own easy ceiling, enter it in Setup and it wins.</div>`
-    :`<div class="warn"><b>No heart rate set.</b> Easy pace is an estimate with nothing checking it. Add your threshold HR in Setup.</div>`)+P.notes.map(n=>`<div class="warn" style="margin-top:9px">${n}</div>`).join('');
+    :`<div class="warn"><b>No heart rate set.</b> Easy pace is an estimate with nothing checking it. Add your threshold heart rate in Setup.</div>`)+P.notes.map(n=>`<div class="warn" style="margin-top:9px">${n}</div>`).join('');
   id('asrbox').innerHTML=''; id('paceadj').innerHTML='';
   const groups=[]; P.weeks.forEach(w=>{const g=groups[groups.length-1]; if(g&&g.ph===w.phase.ph)g.n++; else groups.push({ph:w.phase.ph,name:w.phase.name,c:w.phase.c,n:1});});
   id('phasebar').innerHTML=groups.map(g=>`<div style="flex:${g.n};background:${g.c}" title="${g.name}">${g.n>2?g.name:g.n}</div>`).join('');
-  const foci=['Aerobic miles and easy threshold','Threshold and aerobic power','Race pace and the longest runs','Fresh legs, same pace'], mx=Math.max(...P.weeks.map(w=>w.vol.mi));
+  const foci=['Easy miles and gentle threshold','Threshold and harder workouts','Race pace and the longest runs','Fresh legs, same pace'], mx=Math.max(...P.weeks.map(w=>w.vol.mi));
   seasonHead('Key work','Long run');
   id('weeks').innerHTML=P.weeks.map((w,i)=>{
     const lr=w.days.find(d=>d.type==='long'), rc=w.days.filter(d=>d.type==='race'), q=w.days.filter(d=>d.type==='q').map(d=>esc(d.title)).join('<br>');

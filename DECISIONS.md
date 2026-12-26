@@ -66,6 +66,7 @@ Sources, read 26 Dec 2026: [Firebase plans](https://firebase.google.com/docs/pro
 - **Marathon predictions from a shorter race are slowed 5%.** One study found the usual formula 10 minutes too fast for the median recreational runner.
 - **Endurance Mode is labelled for adults.** Marathon and ultra plans are not aimed at high school runners.
 - **Goals in Standard mode compare, they do not steer.** A goal is checked against today's fitness and the plan's projection. Within 2% of the projection counts as a stretch. Workouts and paces ignore it, so an ambitious goal cannot make training too hard.
+- **Plain words on every training screen.** Coaching shorthand such as "E", "CV", "VO₂max" and "VDOT" is spelled out, and small text is larger. Coaching terms stay in How it works. The original plan files changed in wording only: `tests/golden/numbers.json` holds the original dates, miles, reps, paces and rests, and every plan still matches it.
 - **Small extras:** Today card, share a week as text, home screen icon, user guide.
 - **No offline mode.** It needs a service worker, which can leave people on an old version.
 

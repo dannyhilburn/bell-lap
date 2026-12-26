@@ -25,6 +25,7 @@ Endurance Mode has its own planner, `buildEndurance()` in `js/endurance.js`. It 
 | `js/config.js` | Feature flags. Public, never holds a secret |
 | `js/progress-data.js` | Shape of saved progress, cleaning and merging. No page code |
 | `js/season.js` | Browser storage, dates, check-off, progress, Today card |
+| `js/goals.js` | Goal times and how they compare with the plan. Never changes a workout |
 | `js/export.js` | Print, calendar file, backup and restore, week as text |
 | `js/endurance.js` | Endurance Mode |
 | `js/strava.js` | Strava connect and matching. Idle while its flag is off |

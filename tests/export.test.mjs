@@ -102,6 +102,6 @@ test('share a week as text', async () => {
   await page.waitForSelector('#toast:not(.hide)');
   const t = await page.evaluate(() => navigator.clipboard.readText());
   assert.equal(t.split('\n').length, 8);
-  assert.match(t, /✓ Wed, Jan 6: Easy run/); assert.match(t, /Thu, Jan 7: Threshold intro, \d+ mi\. 3 x 1 mi in/); assert.match(t, /Fri, Jan 8: Rest/);
+  assert.match(t, /✓ Wed, Jan 6: Easy run/); assert.match(t, /Thu, Jan 7: Threshold miles, \d+ mi\. 3 x 1 mi in/); assert.match(t, /Fri, Jan 8: Rest/);
   await page.context().close();
 });

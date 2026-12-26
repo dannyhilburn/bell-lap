@@ -1,10 +1,14 @@
-// Locks today's plan output. The golden files were captured from the app as it
-// was BEFORE any feature work (commit b0a9a61). A difference here means the
-// training plan itself changed, which feature work must never do.
-// Regenerate only for a deliberate training change: UPDATE_GOLDEN=1 npm run test:plan
+// Locks the plan output in two layers.
+// 1. golden/numbers.json: every date, workout type, mileage, rep count, distance,
+//    pace and rest, hashed week by week. Made from the app as it was BEFORE any
+//    feature work (commit b0a9a61). Nothing regenerates it: a difference means the
+//    training itself changed, which feature or wording work must never do.
+// 2. golden/<scenario>.json: the full output with its wording. After a deliberate
+//    wording change: UPDATE_GOLDEN=1 npm run test:plan
 import test, { before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { serve, launch, open } from './helpers.mjs';
 
 const BASE = { ev: '1600', ev2: '', dpw: '6', seedD: '3200', seedT: '11:20', spD: '400', spT: '57.5', vol: '32', peak: '45',
@@ -74,9 +78,20 @@ async function capture({ method: m, fields, meets: ms = MEETS }) {
   }, { m, fields, ms });
 }
 
+// Everything in a plan except its wording: one short hash per week.
+export function numbersOnly(plan) {
+  const digits = s => (s.match(/\d+(?:[:.]\d+)*/g) || []).join(' ');
+  const sess = s => s.am ? [sess(s.am), sess(s.pm)] : [s.tag, s.sets.map(x => { const [n, dist, tgt, rest, , tag] = x.split('|'); return [n, dist, tgt, rest, tag]; })];
+  const hash = v => createHash('sha256').update(JSON.stringify(v)).digest('hex').slice(0, 12);
+  return { season: plan.season, weeks: plan.weeks.map(w => hash([w.from, w.to, w.step, w.V, w.mi, w.down, w.taper, w.meet, w.goal,
+    w.days.map(d => { const [day, type, , sub, detail, mi] = d.row.split(' | '); return [day, type, digits(sub), digits(detail.replace(/(\/| per )400/g, '')), mi, d.sess ? sess(d.sess) : 0]; })])) };
+}
+const NUMBERS = JSON.parse(await readFile(new URL('./golden/numbers.json', import.meta.url), 'utf8'));
+
 for (const [name, sc] of Object.entries(scenarios)) test(`plan output unchanged: ${name}`, async () => {
   const file = new URL(`./golden/${name}.json`, import.meta.url);
   const got = await capture(sc);
+  assert.deepEqual(numbersOnly(got), NUMBERS[name], 'the training itself changed');
   if (process.env.UPDATE_GOLDEN) return writeFile(file, JSON.stringify(got, null, 1) + '\n');
   assert.deepEqual(got, JSON.parse(await readFile(file, 'utf8')));
 });

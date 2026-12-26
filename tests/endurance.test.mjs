@@ -82,7 +82,7 @@ test('switching modes keeps both plans, their ticks and the track output', async
   await page.locator('#n1').click(); await page.locator('#mode-track').click(); await press(page);
   assert.match(await page.textContent('#progress'), /1 of/);
   assert.equal((await page.evaluate(() => weekText(0))).replace('✓ ', ''), before);
-  assert.equal(await page.textContent('#thA'), 'VDOT'); await page.context().close();
+  assert.equal(await page.textContent('#thA'), 'Fitness score'); await page.context().close();
 });
 
 test('a track season saves exactly the fields it did before Endurance Mode', async () => {
