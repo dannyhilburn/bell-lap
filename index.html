@@ -222,6 +222,42 @@ body.endurance .end{display:block}
   <p class="hint" style="margin:0 0 14px">New here? <a class="link" href="guide.html">Read the user guide</a>.</p>
 
   <div class="card trk" style="margin-bottom:14px">
+    <h4 style="margin:0 0 3px;font-size:14px">Your fitness</h4>
+    <p class="hint" style="margin:0 0 14px">Two numbers, not one. A distance race tells us your aerobic fitness. A flat sprint tells us your speed. Most training apps only ask for the first one, which is why they're bad at the 800.</p>
+    <div class="three">
+      <div><label>Best recent distance race</label>
+        <select id="seedD"><option value="1600">1600m</option><option value="3200" selected>3200m</option><option value="5000">5000m / 5K XC</option><option value="8000">8000m / 8K XC</option></select>
+      </div>
+      <div><label>Time (mm:ss)</label><input id="seedT" value="11:20" placeholder="11:20">
+        <div class="hint">Recent and honest beats old and flattering.</div></div>
+      <div><label>Flat 200m or 400m PR</label>
+        <div style="display:flex;gap:8px">
+          <select id="spD" style="width:88px"><option value="200">200m</option><option value="400" selected>400m</option></select>
+          <input id="spT" value="57.5" placeholder="57.5">
+        </div>
+        <div class="hint">A rough estimate is fine.</div>
+      </div>
+    </div>
+    <div class="three" style="margin-top:14px">
+      <div><label>Miles per week right now</label><input id="vol" type="number" value="32"></div>
+      <div><label>Most you want to run in a week</label><input id="peak" type="number" value="45">
+        <div class="hint">A hard ceiling, not a target — the plan won't cross it, and won't camp on it either.</div></div>
+      <div><label>Season starts</label><input id="start" type="date"></div>
+    </div>
+    <div style="margin-top:14px;max-width:340px">
+      <label>Longest you want a single session to take</label>
+      <select id="maxSess">
+        <option value="0" selected>No limit</option>
+        <option value="45">45 min</option>
+        <option value="60">60 min</option>
+        <option value="75">75 min</option>
+        <option value="90">90 min</option>
+      </select>
+      <div class="hint">Trims reps — never rest or pace — so a session fits the time you actually have. Warm-up, drills and cool-down are counted in the estimate.</div>
+    </div>
+  </div>
+
+  <div class="card trk" style="margin-bottom:14px">
     <div class="three">
       <div><label>Your main event</label>
         <select id="ev">
@@ -258,55 +294,6 @@ body.endurance .end{display:block}
     </div>
   </div>
 
-  <div class="card trk" style="margin-bottom:14px">
-    <h4 style="margin:0 0 3px;font-size:14px">Your fitness</h4>
-    <p class="hint" style="margin:0 0 14px">Two numbers, not one. A distance race tells us your aerobic fitness. A flat sprint tells us your speed. Most training apps only ask for the first one, which is why they're bad at the 800.</p>
-    <div class="three">
-      <div><label>Best recent distance race</label>
-        <select id="seedD"><option value="1600">1600m</option><option value="3200" selected>3200m</option><option value="5000">5000m / 5K XC</option><option value="8000">8000m / 8K XC</option></select>
-      </div>
-      <div><label>Time (mm:ss)</label><input id="seedT" value="11:20" placeholder="11:20">
-        <div class="hint">Recent and honest beats old and flattering.</div></div>
-      <div><label>Flat 200m or 400m PR</label>
-        <div style="display:flex;gap:8px">
-          <select id="spD" style="width:88px"><option value="200">200m</option><option value="400" selected>400m</option></select>
-          <input id="spT" value="57.5" placeholder="57.5">
-        </div>
-        <div class="hint">A rough estimate is fine.</div>
-      </div>
-    </div>
-    <div class="three" style="margin-top:14px">
-      <div><label>Miles per week right now</label><input id="vol" type="number" value="32"></div>
-      <div><label>Most you want to run in a week</label><input id="peak" type="number" value="45">
-        <div class="hint">A hard ceiling, not a target — the plan won't cross it, and won't camp on it either.</div></div>
-      <div><label>Season starts</label><input id="start" type="date"></div>
-    </div>
-    <div style="margin-top:14px;max-width:340px">
-      <label>Longest you want a single session to take</label>
-      <select id="maxSess">
-        <option value="0" selected>No limit</option>
-        <option value="45">45 min</option>
-        <option value="60">60 min</option>
-        <option value="75">75 min</option>
-        <option value="90">90 min</option>
-      </select>
-      <div class="hint">Trims reps — never rest or pace — so a session fits the time you actually have. Warm-up, drills and cool-down are counted in the estimate.</div>
-    </div>
-  </div>
-
-  <div class="card end" style="margin-bottom:14px">
-    <h4 style="margin:0 0 3px;font-size:14px">Your goal race</h4>
-    <p class="hint" style="margin:0 0 14px">Built for adults with a running base. High school runners should use Standard.</p>
-    <div class="three">
-      <div><label for="eRace">Distance</label><select id="eRace"><option value="10k">10K</option><option value="15k">15K</option><option value="half">Half marathon</option><option value="marathon" selected>Marathon</option><option value="50k">50K</option><option value="50mi">50 mile</option></select></div>
-      <div><label for="eGoal">Goal time (optional)</label><input id="eGoal" placeholder="h:mm:ss">
-        <div class="hint" id="eGoalHint">Blank uses what your recent race supports.</div></div>
-      <div><label for="eStart">Plan starts</label><input id="eStart" type="date"></div>
-    </div>
-    <div id="races" style="margin-top:14px"></div>
-    <button type="button" class="btn ghost" onclick="addRace()">+ Add tune-up race</button>
-  </div>
-
   <div class="card end" style="margin-bottom:14px">
     <h4 style="margin:0 0 14px;font-size:14px">Where you are now</h4>
     <div class="three">
@@ -325,6 +312,19 @@ body.endurance .end{display:block}
       <div><label for="eDay">Long run day</label><select id="eDay"><option value="6" selected>Sunday</option><option value="5">Saturday</option></select>
         <div class="hint">With 5 days, you rest the day after it and two days before it.</div></div>
     </div>
+  </div>
+
+  <div class="card end" style="margin-bottom:14px">
+    <h4 style="margin:0 0 3px;font-size:14px">Your goal race</h4>
+    <p class="hint" style="margin:0 0 14px">Built for adults with a running base. High school runners should use Standard.</p>
+    <div class="three">
+      <div><label for="eRace">Distance</label><select id="eRace"><option value="10k">10K</option><option value="15k">15K</option><option value="half">Half marathon</option><option value="marathon" selected>Marathon</option><option value="50k">50K</option><option value="50mi">50 mile</option></select></div>
+      <div><label for="eGoal">Goal time (optional)</label><input id="eGoal" placeholder="h:mm:ss">
+        <div class="hint" id="eGoalHint">Blank uses what your recent race supports.</div></div>
+      <div><label for="eStart">Plan starts</label><input id="eStart" type="date"></div>
+    </div>
+    <div id="races" style="margin-top:14px"></div>
+    <button type="button" class="btn ghost" onclick="addRace()">+ Add tune-up race</button>
   </div>
 
   <div class="card" style="margin-bottom:14px">
