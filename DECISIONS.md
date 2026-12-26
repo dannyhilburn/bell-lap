@@ -70,6 +70,9 @@ Sources, read 26 Dec 2026: [Firebase plans](https://firebase.google.com/docs/pro
 - **Easy pace now respects a typed threshold pace.** Before, easy came only from the race time and heart rate, so a slower typed threshold left easy pace too fast. Now easy slows by the same percentage. A faster typed threshold never speeds easy up.
 - **Steady pace is no longer typed in.** Only the Norwegian and Double Threshold methods use it. It follows threshold, and its card shows only for those methods. Fast steady sits between threshold and hard interval, and shows only for Lydiard and Tinman.
 - **The easy card shows the middle of the range,** with the range under it. It used to show the fast end. Cool-down jogs show the middle too.
+- **New look, December 2026.** The dark purple theme with neon colors, boxed cards, tiny capital labels and system fonts read as AI-made. It is now white with flat school purple, ruled rows and the Barlow typeface, which is stored in `fonts/` so no visitor data goes to a font service. Barlow is free under the SIL Open Font License.
+- **Effort and phase colors run light to dark:** the darker, the harder. Red-orange is kept for races and race pace, green for done. This replaces six unrelated bright colors.
+- **One light theme.** There is no dark version. It is easier to read outdoors.
 - **Small extras:** Today card, share a week as text, home screen icon, user guide.
 - **No offline mode.** It needs a service worker, which can leave people on an old version.
 

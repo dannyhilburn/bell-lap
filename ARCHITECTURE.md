@@ -31,6 +31,7 @@ Endurance Mode has its own planner, `buildEndurance()` in `js/endurance.js`. It 
 | `js/strava.js` | Strava connect and matching. Idle while its flag is off |
 | `strava-worker/worker.js` | Server function for Strava. Not deployed |
 | `firestore.rules`, `firebase.json` | Security rules and emulator settings |
+| `fonts/` | Barlow typeface and its license |
 | `guide.html`, `guide/` | User guide |
 
 ## What is stored where

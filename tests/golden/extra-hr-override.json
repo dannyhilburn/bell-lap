@@ -1,6 +1,6 @@
 {
  "headline": [
-  "15-week season → State",
+  "15 weeks to State",
   "Daniels · main event 1600m · 6 days a week · up to 45 miles a week",
   "Fitness score55.3→57.8Weeks151600m now5:181600m target5:06Time to drop−0:12Biggest week45 mi",
   "Your fitness score is 55.3, heading for 57.8 by your championship. It comes from your 3200m in 11:20. That is worth about: 800 2:26 · 1600 5:18 · 3200 11:20 · 5K 18:17."
@@ -14,10 +14,10 @@
   "ASR": 2.240499
  },
  "html": {
-  "paces": "e04efbf3fc9c4254",
-  "hrbox": "40b940f3f94de014",
+  "paces": "a1ceb152b443c5b3",
+  "hrbox": "a98626fdc13a6871",
   "asrbox": "68aac66ac0c35b11",
-  "phasebar": "ed71fd540fcf89cf"
+  "phasebar": "70a2de233919040a"
  },
  "weekRows": [
   "1 Jan 4 Base Easy miles to build your basenew phase 55.3threshold 6:19 5:18 32",
@@ -56,9 +56,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:33–8:42/mi / 132–150 bpm / 5 mi",
-    "Easy run with strides / 8×100m / 1:20 per 400 / 4 mi · tap for splits →",
+    "Easy run with strides / 8×100m / 1:20 per 400 / 4 mi See splits",
     "Easy run / 7:33–8:42/mi / 132–150 bpm / 5 mi",
-    "Threshold miles / 3×1mi / 1:34 per 400 / 6 mi · tap for splits →",
+    "Threshold miles / 3×1mi / 1:34 per 400 / 6 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:33–8:42/mi / 132–150 bpm / 5 mi",
     "Long run / 7 mi · start 8:05, finish 8:58 / Stay under 150 bpm. Slowing down is fine / 7 mi"
@@ -77,7 +77,7 @@
        "8|100|20.073195|60|a fast, relaxed pace|r|baseline"
       ]
      },
-     "page": "e32297390ca17ed6"
+     "page": "42a8d8ff1c9ec68f"
     },
     {
      "row": "Wed | easy | Easy run | 7:33–8:42/mi | 132–150 bpm | 5"
@@ -92,7 +92,7 @@
        "3|1600|376.315716|60|threshold pace|t|baseline"
       ]
      },
-     "page": "8861f22d403c435e"
+     "page": "dbd0cdee883cd53c"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -124,9 +124,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:33–8:42/mi / 132–150 bpm / 6 mi",
-    "Easy run with strides / 8×100m / 1:20 per 400 / 4 mi · tap for splits →",
+    "Easy run with strides / 8×100m / 1:20 per 400 / 4 mi See splits",
     "Easy run / 7:33–8:42/mi / 132–150 bpm / 5 mi",
-    "Threshold miles / 3×1mi / 1:34 per 400 / 7 mi · tap for splits →",
+    "Threshold miles / 3×1mi / 1:34 per 400 / 7 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:33–8:42/mi / 132–150 bpm / 5 mi",
     "Long run / 8 mi · start 8:05, finish 8:58 / Stay under 150 bpm. Slowing down is fine / 8 mi"
@@ -145,7 +145,7 @@
        "8|100|20.06415|56|a fast, relaxed pace|r|4s less rest"
       ]
      },
-     "page": "f72d8000dab06e1b"
+     "page": "99dd6ecd57fb21ad"
     },
     {
      "row": "Wed | easy | Easy run | 7:33–8:42/mi | 132–150 bpm | 5"
@@ -160,7 +160,7 @@
        "3|1600|376.145975|56|threshold pace|t|4s less rest"
       ]
      },
-     "page": "7fbeb79bc4d17603"
+     "page": "0dcfd24ce88717c7"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -192,9 +192,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:33–8:41/mi / 132–150 bpm / 5 mi",
-    "Easy run with strides / 9×100m / 1:20 per 400 / 4 mi · tap for splits →",
+    "Easy run with strides / 9×100m / 1:20 per 400 / 4 mi See splits",
     "Easy run / 7:33–8:41/mi / 132–150 bpm / 6 mi",
-    "Threshold miles / 4×1mi / 1:34 per 400 / 8 mi · tap for splits →",
+    "Threshold miles / 4×1mi / 1:34 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:33–8:41/mi / 132–150 bpm / 6 mi",
     "Long run / 8 mi · start 8:04, finish 8:57 / Stay under 150 bpm. Slowing down is fine / 8 mi"
@@ -213,7 +213,7 @@
        "9|100|20.03752|53|a fast, relaxed pace|r|+1 rep, 7s less rest"
       ]
      },
-     "page": "09866396ca5dad75"
+     "page": "eb636d2eadf94505"
     },
     {
      "row": "Wed | easy | Easy run | 7:33–8:41/mi | 132–150 bpm | 6"
@@ -228,7 +228,7 @@
        "4|1600|375.646256|53|threshold pace|t|+1 rep, 7s less rest"
       ]
      },
-     "page": "e50548002534a532"
+     "page": "20f610edf26dc850"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -257,14 +257,14 @@
     "3200": 677.114373,
     "5000": 1092.551965
    },
-   "warn": "6bb492c9deaae651",
+   "warn": "4dfd53184b7538cf",
    "cards": [
     "Easy run / 7:32–8:40/mi / 132–150 bpm / 5 mi",
-    "Easy run with strides / 7×100m / 1:20 per 400 / 4 mi · tap for splits →",
+    "Easy run with strides / 7×100m / 1:20 per 400 / 4 mi See splits",
     "Easy run / 7:32–8:40/mi / 132–150 bpm / 5 mi",
     "Easy run / 7:32–8:40/mi / 132–150 bpm / 5 mi",
     "Rest / Full day off",
-    "Opener — 1600m / C race · part of normal training / Goal 5:16 / 5 mi · tap for splits →",
+    "Opener, 1600m / C race · part of normal training / Goal 5:16 / 5 mi See splits",
     "Long run / 7 mi · start 8:03, finish 8:56 / Stay under 150 bpm. Slowing down is fine / 7 mi"
    ],
    "days": [
@@ -281,7 +281,7 @@
        "7|100|19.994791|60|a fast, relaxed pace|r|easier week, one rep fewer"
       ]
      },
-     "page": "8b5ce9b7b4f583ee"
+     "page": "7852fc6ed04823e7"
     },
     {
      "row": "Wed | easy | Easy run | 7:32–8:40/mi | 132–150 bpm | 5"
@@ -293,8 +293,8 @@
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | Opener — 1600m | C race · part of normal training | Goal 5:16 | 5",
-     "page": "5fe0bc73c6fde282"
+     "row": "Sat | race | Opener, 1600m | C race · part of normal training | Goal 5:16 | 5",
+     "page": "fa31166cde7af5c7"
     },
     {
      "row": "Sun | long | Long run | 7 mi · start 8:03, finish 8:56 | Stay under 150 bpm. Slowing down is fine | 7"
@@ -320,9 +320,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:30–8:39/mi / 132–150 bpm / 6 mi",
-    "Speed reps / 8×400m / 1:20 per 400 / 6 mi · tap for splits →",
+    "Speed reps / 8×400m / 1:20 per 400 / 6 mi See splits",
     "Easy run / 7:30–8:39/mi / 132–150 bpm / 7 mi",
-    "Threshold miles / 4×1mi / 1:33 per 400 / 8 mi · tap for splits →",
+    "Threshold miles / 4×1mi / 1:33 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:30–8:39/mi / 132–150 bpm / 7 mi",
     "Long run / 9 mi · start 8:02, finish 8:55 / Stay under 150 bpm. Slowing down is fine / 9 mi"
@@ -341,7 +341,7 @@
        "8|400|79.753269|180|speed pace|r|baseline"
       ]
      },
-     "page": "09b9fdfa229e4013"
+     "page": "31f60e3fdfc03c06"
     },
     {
      "row": "Wed | easy | Easy run | 7:30–8:39/mi | 132–150 bpm | 7"
@@ -356,7 +356,7 @@
        "4|1600|373.784511|60|threshold pace|t|baseline"
       ]
      },
-     "page": "0f60e5ec9987348b"
+     "page": "e8d6bbcca7fdc28f"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -388,9 +388,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:29–8:37/mi / 132–150 bpm / 7 mi",
-    "Speed reps / 8×400m / 1:19 per 400 / 6 mi · tap for splits →",
+    "Speed reps / 8×400m / 1:19 per 400 / 6 mi See splits",
     "Easy run / 7:29–8:37/mi / 132–150 bpm / 7 mi",
-    "Threshold miles / 4×1mi / 1:33 per 400 / 8 mi · tap for splits →",
+    "Threshold miles / 4×1mi / 1:33 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:29–8:37/mi / 132–150 bpm / 7 mi",
     "Long run / 10 mi · start 8:01, finish 8:53 / Stay under 150 bpm. Slowing down is fine / 10 mi"
@@ -409,7 +409,7 @@
        "8|400|79.484659|169|speed pace|r|11s less rest"
       ]
      },
-     "page": "2053afde3a4f7526"
+     "page": "8ab8447ddd02bde4"
     },
     {
      "row": "Wed | easy | Easy run | 7:29–8:37/mi | 132–150 bpm | 7"
@@ -424,7 +424,7 @@
        "4|1600|372.524114|56|threshold pace|t|4s less rest"
       ]
      },
-     "page": "26a788e70eb92791"
+     "page": "e601c816e0810311"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -453,14 +453,14 @@
     "3200": 669.832586,
     "5000": 1081.086294
    },
-   "warn": "4d07a2e1e17d8294",
+   "warn": "d57a7301177ff88b",
    "cards": [
     "Easy run / 7:27–8:35/mi / 132–150 bpm / 6 mi",
-    "Speed reps / 9×400m / 1:19 per 400 / 7 mi · tap for splits →",
+    "Speed reps / 9×400m / 1:19 per 400 / 7 mi See splits",
     "Easy run / 7:27–8:35/mi / 132–150 bpm / 6 mi",
-    "Threshold miles / 5×1mi / 1:33 per 400 / 9 mi · tap for splits →",
+    "Threshold miles / 5×1mi / 1:33 per 400 / 9 mi See splits",
     "Rest / Full day off",
-    "Invite — 1600m / C race · part of normal training / Goal 5:13 / 7 mi · tap for splits →",
+    "Invite, 1600m / C race · part of normal training / Goal 5:13 / 7 mi See splits",
     "Long run / 10 mi · start 7:59, finish 8:51 / Stay under 150 bpm. Slowing down is fine / 10 mi"
    ],
    "days": [
@@ -477,7 +477,7 @@
        "9|400|79.187621|158|speed pace|r|+1 rep, 22s less rest"
       ]
      },
-     "page": "727a0c64d47bb981"
+     "page": "c4bb35f3018fb67c"
     },
     {
      "row": "Wed | easy | Easy run | 7:27–8:35/mi | 132–150 bpm | 6"
@@ -492,14 +492,14 @@
        "5|1600|371.130198|53|threshold pace|t|+1 rep, 7s less rest"
       ]
      },
-     "page": "63176787b243baf5"
+     "page": "14e2a5a4f6f8c9c7"
     },
     {
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | Invite — 1600m | C race · part of normal training | Goal 5:13 | 7",
-     "page": "f544aa156fbaaaa4"
+     "row": "Sat | race | Invite, 1600m | C race · part of normal training | Goal 5:13 | 7",
+     "page": "f8d6a2e22e9aa407"
     },
     {
      "row": "Sun | long | Long run | 10 mi · start 7:59, finish 8:51 | Stay under 150 bpm. Slowing down is fine | 10"
@@ -525,7 +525,7 @@
    "warn": "518539d244548a15",
    "cards": [
     "Easy run / 7:26–8:33/mi / 132–150 bpm / 5 mi",
-    "Speed reps / 7×400m / 1:19 per 400 / 5 mi · tap for splits →",
+    "Speed reps / 7×400m / 1:19 per 400 / 5 mi See splits",
     "Easy run / 7:26–8:33/mi / 132–150 bpm / 5 mi",
     "Easy run / 7:26–8:33/mi / 132–150 bpm / 6 mi",
     "Rest / Full day off",
@@ -546,7 +546,7 @@
        "7|400|78.877597|180|speed pace|r|easier week, one rep fewer"
       ]
      },
-     "page": "107bfc4fa00b8e83"
+     "page": "ea55867e19c58508"
     },
     {
      "row": "Wed | easy | Easy run | 7:26–8:33/mi | 132–150 bpm | 5"
@@ -584,11 +584,11 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:24–8:31/mi / 132–150 bpm / 5 mi",
-    "Hard intervals / 5×800m / 1:24 per 400 / 7 mi · tap for splits →",
+    "Hard intervals / 5×800m / 1:24 per 400 / 7 mi See splits",
     "Easy run / 7:24–8:31/mi / 132–150 bpm / 6 mi",
-    "Threshold miles / 5×1mi / 1:32 per 400 / 9 mi · tap for splits →",
+    "Threshold miles / 5×1mi / 1:32 per 400 / 9 mi See splits",
     "Rest / Full day off",
-    "Speed reps / 8×400m / 1:19 per 400 / 6 mi · tap for splits →",
+    "Speed reps / 8×400m / 1:19 per 400 / 6 mi See splits",
     "Long run / 9 mi · start 7:55, finish 8:47 / Stay under 150 bpm. Slowing down is fine / 9 mi"
    ],
    "days": [
@@ -605,7 +605,7 @@
        "5|800|167.349469|180|hard interval pace|i|baseline"
       ]
      },
-     "page": "166332243d6b552c"
+     "page": "01b5e97a566d4840"
     },
     {
      "row": "Wed | easy | Easy run | 7:24–8:31/mi | 132–150 bpm | 6"
@@ -620,7 +620,7 @@
        "5|1600|368.232836|60|threshold pace|t|baseline"
       ]
      },
-     "page": "bde26843ad20b053"
+     "page": "3df921357dff6f19"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -635,7 +635,7 @@
        "8|400|78.570299|180|speed pace|r|baseline"
       ]
      },
-     "page": "91381acc45a323c3"
+     "page": "820b8ec8f930da43"
     },
     {
      "row": "Sun | long | Long run | 9 mi · start 7:55, finish 8:47 | Stay under 150 bpm. Slowing down is fine | 9"
@@ -661,11 +661,11 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:22–8:29/mi / 132–150 bpm / 5 mi",
-    "Hard intervals / 5×800m / 1:23 per 400 / 7 mi · tap for splits →",
+    "Hard intervals / 5×800m / 1:23 per 400 / 7 mi See splits",
     "Easy run / 7:22–8:29/mi / 132–150 bpm / 6 mi",
-    "Threshold miles / 5×1mi / 1:32 per 400 / 9 mi · tap for splits →",
+    "Threshold miles / 5×1mi / 1:32 per 400 / 9 mi See splits",
     "Rest / Full day off",
-    "Speed reps / 8×400m / 1:18 per 400 / 6 mi · tap for splits →",
+    "Speed reps / 8×400m / 1:18 per 400 / 6 mi See splits",
     "Long run / 9 mi · start 7:53, finish 8:45 / Stay under 150 bpm. Slowing down is fine / 9 mi"
    ],
    "days": [
@@ -682,7 +682,7 @@
        "5|800|166.732368|169|hard interval pace|i|11s less rest"
       ]
      },
-     "page": "976a2deb4ef4da58"
+     "page": "09c62807aa38c648"
     },
     {
      "row": "Wed | easy | Easy run | 7:22–8:29/mi | 132–150 bpm | 6"
@@ -697,7 +697,7 @@
        "5|1600|366.874371|56|threshold pace|t|4s less rest"
       ]
      },
-     "page": "16a0a4b2ac41b737"
+     "page": "90b27e6ee1c1dd5a"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -712,7 +712,7 @@
        "8|400|78.280903|169|speed pace|r|11s less rest"
       ]
      },
-     "page": "9866d4c81f26de4a"
+     "page": "1c653f0ce8d24552"
     },
     {
      "row": "Sun | long | Long run | 9 mi · start 7:53, finish 8:45 | Stay under 150 bpm. Slowing down is fine | 9"
@@ -738,11 +738,11 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:21–8:28/mi / 132–150 bpm / 7 mi",
-    "Hard intervals / 6×800m / 1:23 per 400 / 7 mi · tap for splits →",
+    "Hard intervals / 6×800m / 1:23 per 400 / 7 mi See splits",
     "Easy run / 7:21–8:28/mi / 132–150 bpm / 6 mi",
     "Easy run / 7:21–8:28/mi / 132–150 bpm / 6 mi",
     "Rest / Full day off",
-    "Conference — 1600m / B race · a few lighter days first / Goal 5:08 / 7 mi · tap for splits →",
+    "Conference, 1600m / B race · a few lighter days first / Goal 5:08 / 7 mi See splits",
     "Long run / 9 mi · start 7:52, finish 8:44 / Stay under 150 bpm. Slowing down is fine / 9 mi"
    ],
    "days": [
@@ -759,7 +759,7 @@
        "6|800|166.183121|158|hard interval pace|i|+1 rep, 22s less rest"
       ]
      },
-     "page": "4211ba9336322948"
+     "page": "9a55c0dda4df938b"
     },
     {
      "row": "Wed | easy | Easy run | 7:21–8:28/mi | 132–150 bpm | 6"
@@ -771,8 +771,8 @@
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | Conference — 1600m | B race · a few lighter days first | Goal 5:08 | 7",
-     "page": "a1bea89f9b5f0cd7"
+     "row": "Sat | race | Conference, 1600m | B race · a few lighter days first | Goal 5:08 | 7",
+     "page": "eb05df5512e88873"
     },
     {
      "row": "Sun | long | Long run | 9 mi · start 7:52, finish 8:44 | Stay under 150 bpm. Slowing down is fine | 9"
@@ -798,9 +798,9 @@
    "warn": "518539d244548a15",
    "cards": [
     "Easy run / 7:20–8:26/mi / 132–150 bpm / 4 mi",
-    "Hard intervals / 4×800m / 1:23 per 400 / 5 mi · tap for splits →",
+    "Hard intervals / 4×800m / 1:23 per 400 / 5 mi See splits",
     "Easy run / 7:20–8:26/mi / 132–150 bpm / 5 mi",
-    "Threshold miles / 4×1mi / 1:31 per 400 / 7 mi · tap for splits →",
+    "Threshold miles / 4×1mi / 1:31 per 400 / 7 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:20–8:26/mi / 132–150 bpm / 5 mi",
     "Long run / 7 mi · start 7:51, finish 8:42 / Stay under 150 bpm. Slowing down is fine / 7 mi"
@@ -819,7 +819,7 @@
        "4|800|165.727546|180|hard interval pace|i|easier week, one rep fewer"
       ]
      },
-     "page": "6507922cff979289"
+     "page": "e21600157d8bc738"
     },
     {
      "row": "Wed | easy | Easy run | 7:20–8:26/mi | 132–150 bpm | 5"
@@ -834,7 +834,7 @@
        "4|1600|364.66222|60|threshold pace|t|easier week, one rep fewer"
       ]
      },
-     "page": "374a49d1fa629652"
+     "page": "3997869a6c77a1db"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -866,11 +866,11 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:19–8:26/mi / 132–150 bpm / 4 mi",
-    "Hard intervals / 6×800m / 1:23 per 400 / 7 mi · tap for splits →",
+    "Hard intervals / 6×800m / 1:23 per 400 / 7 mi See splits",
     "Easy run / 7:19–8:26/mi / 132–150 bpm / 5 mi",
-    "Threshold miles / 6×1mi / 1:31 per 400 / 10 mi · tap for splits →",
+    "Threshold miles / 6×1mi / 1:31 per 400 / 10 mi See splits",
     "Rest / Full day off",
-    "Speed reps / 10×400m / 1:18 per 400 / 7 mi · tap for splits →",
+    "Speed reps / 10×400m / 1:18 per 400 / 7 mi See splits",
     "Long run / 9 mi · start 7:50, finish 8:41 / Stay under 150 bpm. Slowing down is fine / 9 mi"
    ],
    "days": [
@@ -887,7 +887,7 @@
        "6|800|165.386615|137|hard interval pace|i|+1 rep, 43s less rest"
       ]
      },
-     "page": "5f5dd0bdd8b02460"
+     "page": "32c8cf5e8b593017"
     },
     {
      "row": "Wed | easy | Easy run | 7:19–8:26/mi | 132–150 bpm | 5"
@@ -902,7 +902,7 @@
        "6|1600|363.911597|46|threshold pace|t|+1 rep, 14s less rest"
       ]
      },
-     "page": "6786efba27752cee"
+     "page": "eb42cb35af9be7b9"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -917,7 +917,7 @@
        "10|400|77.649832|137|speed pace|r|+2 reps, 43s less rest"
       ]
      },
-     "page": "312c911895c137e8"
+     "page": "974b03ed05e0f17c"
     },
     {
      "row": "Sun | long | Long run | 9 mi · start 7:50, finish 8:41 | Stay under 150 bpm. Slowing down is fine | 9"
@@ -943,11 +943,11 @@
    "warn": "cce683d44a54555d",
    "cards": [
     "Easy run / 7:18–8:25/mi / 132–150 bpm / 5 mi",
-    "Short and fast / 2×300m / 1:18 per 400 / 4 mi · tap for splits →",
+    "Short and fast / 2×300m / 1:18 per 400 / 4 mi See splits",
     "Easy run / 7:18–8:25/mi / 132–150 bpm / 5 mi",
     "Easy run / 7:18–8:25/mi / 132–150 bpm / 5 mi",
     "Rest / Full day off",
-    "State — 1600m / Championship / Goal 5:06 / 5 mi · tap for splits →",
+    "State, 1600m / Championship / Goal 5:06 / 5 mi See splits",
     "Long run / 7 mi · start 7:49, finish 8:41 / Stay under 150 bpm. Slowing down is fine / 7 mi"
    ],
    "days": [
@@ -964,7 +964,7 @@
        "2|300|58.163219|240|race pace|r|fewer reps so you are fresh"
       ]
      },
-     "page": "46495dfeb4278108"
+     "page": "9ae51717d9946eea"
     },
     {
      "row": "Wed | easy | Easy run | 7:18–8:25/mi | 132–150 bpm | 5"
@@ -976,8 +976,8 @@
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | State — 1600m | Championship | Goal 5:06 | 5",
-     "page": "f1a98fe209e9c8da"
+     "row": "Sat | race | State, 1600m | Championship | Goal 5:06 | 5",
+     "page": "56ffc50b82c2d8d3"
     },
     {
      "row": "Sun | long | Long run | 7 mi · start 7:49, finish 8:41 | Stay under 150 bpm. Slowing down is fine | 7"
@@ -1003,7 +1003,7 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:18–8:25/mi / 132–150 bpm / 3 mi",
-    "Short and fast / 2×300m / 1:18 per 400 / 3 mi · tap for splits →",
+    "Short and fast / 2×300m / 1:18 per 400 / 3 mi See splits",
     "Easy run / 7:18–8:25/mi / 132–150 bpm / 4 mi",
     "Easy run / 7:18–8:25/mi / 132–150 bpm / 4 mi",
     "Rest / Full day off",
@@ -1024,7 +1024,7 @@
        "2|300|58.138129|240|race pace|r|fewer reps so you are fresh"
       ]
      },
-     "page": "7b4e20dd8bb0fea7"
+     "page": "d127f2523521fee3"
     },
     {
      "row": "Wed | easy | Easy run | 7:18–8:25/mi | 132–150 bpm | 4"
