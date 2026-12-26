@@ -353,6 +353,8 @@ a{color:var(--accent)}
   <div class="card">
     <h4>Heart rate</h4>
     <p class="hint" style="margin:0 0 14px">These keep your easy days easy. Pace from a race time alone is usually too fast. Skip any you don't know.</p>
+    <div style="max-width:350px;margin-bottom:18px"><label for="hrcap">Do you know your easy heart rate?</label><input id="hrcap" type="number" value="" placeholder="e.g. 140">
+      <div class="hint">The highest it should get on an easy run. Leave it blank and the plan works it out from the numbers below.</div></div>
     <div class="three">
       <div><label>Threshold heart rate</label><input id="lthr" type="number" value="" placeholder="e.g. 178">
         <div class="hint">Your average over the last 20 minutes of a hard 30-minute run. Ask your coach before you test this alone.</div></div>
@@ -361,10 +363,6 @@ a{color:var(--accent)}
       <div><label>Resting heart rate</label><input id="hrrest" type="number" value="" placeholder="e.g. 48">
         <div class="hint">Measure it lying down, before you get up.</div></div>
     </div>
-    <div class="three" style="margin-top:14px">
-      <div><label>Easy-run heart rate limit (optional)</label><input id="hrcap" type="number" value="" placeholder="worked out for you">
-        <div class="hint">Only fill this in if you already know yours.</div></div>
-    </div>
     <div id="hrpreview" style="margin-top:13px"></div>
   </div>
 
@@ -372,9 +370,12 @@ a{color:var(--accent)}
     <h4>Paces you already know</h4>
     <p class="hint" style="margin:0 0 14px">If you know the paces you hold in workouts, enter them. Leave the rest blank and the plan estimates them. Threshold matters most: steady pace follows it, and easy pace slows down with it. Enter per mile (<span class="mono">6:20</span>) or per 400 (<span class="mono">95</span>).</p>
     <div class="three">
-      <div><label>Threshold pace</label><input id="pT" placeholder="estimate"></div>
-      <div><label>Hard interval pace</label><input id="pI" placeholder="estimate"></div>
-      <div><label>Speed pace</label><input id="pR" placeholder="estimate"></div>
+      <div><label for="pT">Threshold pace</label><input id="pT" placeholder="estimate">
+        <div class="hint">Between your 10K and half marathon race pace.</div></div>
+      <div><label for="pI">Hard interval pace</label><input id="pI" placeholder="estimate">
+        <div class="hint">About your 3200 to 5K race pace.</div></div>
+      <div><label for="pR">Speed pace</label><input id="pR" placeholder="estimate">
+        <div class="hint">About your mile race pace.</div></div>
     </div>
     <div class="three" style="margin-top:14px">
       <div><label>Measured</label><select id="pUnit"><option value="mi">per mile</option><option value="400">per 400m</option></select></div>
@@ -548,11 +549,13 @@ base  = everything left over</pre>
   <pre>gain = 2.5 × trainingAge × √(weeks/12) × √(peak/40) × ceiling
 V(i) = V₀ + gain × ½(1 − cos(π · i/(n−1)))</pre>
   <p>Newer runners improve faster, longer seasons yield more, higher mileage yields more, and it gets harder the fitter you already are. Every pace and goal time in the plan is recalculated from that week's number.</p>
-  <p><b>The workouts themselves grow.</b> Within each phase: one rep added every second week (capped at +40%), rest shrinking 6% per step (floored at 55% of where it started), and pace tightening on its own as fitness rises. Down weeks and taper weeks step backward on purpose. Every set tells you what changed and why.</p>
+  <p><b>The workouts themselves grow.</b> Within each phase: about one rep's worth of running added every second week (capped at +40%), rest shrinking 6% per step (floored at 55% of where it started), and pace tightening on its own as fitness rises. Down weeks and taper weeks step backward on purpose. The example below is one workout before it is split a new way.</p>
   <pre>wk 9  5×1000m @ 3:28  rest 180s  [baseline]
 wk10  5×1000m @ 3:28  rest 169s  [−11s rest]
 wk11  6×1000m @ 3:27  rest 158s  [+1 rep, −22s rest]
 wk12  4×1000m @ 3:26  rest 180s  [down week]</pre>
+
+  <p><b>The workouts also change shape.</b> The same amount of running at the same pace is split a new way each week: mile reps, then 1000s, then a ladder, then one nonstop run. Rest grows or shrinks with the length of the rep. Fast running stays within 10% under and 8% over the original amount. Race week and taper workouts are not changed.</p>
 
   <h3>6. About goal times</h3>
   <p>Goal times come from your projected fitness that week, and they're <b>never set slower than a PR you've actually run</b>. If your projection hasn't caught up to your PR yet, the plan holds at your PR until it does.</p>
@@ -596,6 +599,7 @@ wk12  4×1000m @ 3:26  rest 180s  [down week]</pre>
 <div id="printView"></div>
 <div id="toast" class="toast hide" role="status"></div>
 <script src="js/config.js"></script>
+<script src="js/variety.js"></script>
 <script src="js/progress-data.js"></script>
 <script>
 /* meet names are typed by people and can arrive in a shared backup, so never let them act as HTML */
@@ -664,7 +668,7 @@ function hrModel(lthr,hrmax,hrrest,override,V,slow=1){
   const vFast=vAtHR(cap)*slow, vSlow=vAtHR(floor)*slow, vMid=(vFast+vSlow)/2;
   return {lthr,hrmax:hrmax||0,hrrest:hrrest||0,cap:Math.round(cap),floor:Math.round(floor),
     fromL:Math.round(fromL), fromM:isFinite(fromM)?Math.round(fromM):0,
-    source: override>0?'your override':(fromL<=fromM?'78% of your threshold heart rate':'71.5% of your highest heart rate'),
+    source: override>0?'your own easy heart rate':(fromL<=fromM?'78% of your threshold heart rate':'71.5% of your highest heart rate'),
     model: full?'uses all three of your heart rate numbers':'uses threshold heart rate only',
     full, vFast, vSlow, vMid, pct,
     flag: pct<E_LO?'low':(pct>E_HI?'high':'ok')};
@@ -740,11 +744,18 @@ function drawMeets(){
 }
 
 /* ---------- live HR preview ---------- */
+/* show each estimate in its empty box, so runners can tell if theirs is close */
+function drawPaceHints(){
+  const id=x=>document.getElementById(x), t=parseT(id('seedT').value), V=t?vdot(+id('seedD').value,t):0;
+  ['T','I','R'].forEach(k=>{id('p'+k).placeholder=V>0?`estimate ${id('pUnit').value==='mi'?perMi(vAt(V,PCT[k])):fmt1(400/vAt(V,PCT[k])*60)}`:'estimate';});
+}
 function drawHR(){
+  drawPaceHints();
   const end=planMode==='endurance';
   const g=id=>+document.getElementById(id).value;
   const box=document.getElementById('hrpreview'); if(!box)return;
   const lthr=g('lthr');
+  if(!lthr&&g('hrcap')>0){box.innerHTML=`<div class="note"><b>Easy days: stay under ${g('hrcap')} bpm.</b> Let the pace be whatever that takes. Add your threshold heart rate and the plan can also work out your easy pace from it.</div>`;return;}
   if(!lthr){box.innerHTML=`<div class="warn"><b>No heart rate set.</b> Without your threshold heart rate the plan falls back to a pace estimate that is usually too fast to be genuinely easy. Easy days are the most commonly botched sessions in any plan, and this one input is what prevents it.</div>`;return;}
   const seedD=end?TUNEUPS[document.getElementById('eSeedD').value].km*1000:+document.getElementById('seedD').value, seedT=parseT(document.getElementById(end?'eSeedT':'seedT').value);
   if(!seedT){box.innerHTML='';return;}
@@ -754,7 +765,7 @@ function drawHR(){
                  high:`<b>Above Daniels' easy range.</b> This is not actually easy running. Re-check your threshold heart rate.`,
                  ok:`Lands inside Daniels' easy range (${(E_LO*100)|0}–${(E_HI*100)|0}%), so your easy days are genuinely easy.`}[h.flag];
   box.innerHTML=`<div class="note"><b>Easy cap ${h.cap} bpm</b> (${h.source}) · band <span class="mono">${h.floor}–${h.cap} bpm</span>
-    ${h.fromM&&h.source!=='your override'?`<br><span>78% of threshold is ${h.fromL} and 71.5% of highest is ${h.fromM}. The lower one is used.</span>`:''}
+    ${h.fromM&&h.source!=='your own easy heart rate'?`<br><span>78% of threshold is ${h.fromL} and 71.5% of highest is ${h.fromM}. The lower one is used.</span>`:''}
     <br><br><b>Easy pace <span class="mono">${perMi(h.vFast)} – ${perMi(h.vSlow)}/mi</span></b>, middle <span class="mono">${perMi(h.vMid)}</span>
     &nbsp;<span>(your race time alone would say ${perMi(vd)}/mi)</span>
     <br><br>This ${h.model}. At that limit you use <b>${(h.pct*100).toFixed(1)}%</b> of your top aerobic effort. ${flagTxt}
@@ -952,18 +963,25 @@ function weekGoal(ev,wi){
   return proj<=pr?{t:proj,src:'projected',pr}:{t:pr,src:'PR floor',pr};
 }
 
+/* one week's hard sessions before variety: what the training method asks for */
+function baseSessions(w){
+  const wu=wuMiles(w.vol.mi), E=easyV(w.V,w.hr,S.adj);
+  const sess=sessionsFor(w.phase.ph,S.method,S.ev,w.V,w,w.vol.mi,S.adj)
+    .map(s=>Object.assign({},s,{sets:progressSets(s.sets,w.step,w.vol.down,w.vol.taper)}))
+    .map(s=>S.maxSess?Object.assign({},s,{sets:capToTime(s.sets,S.maxSess,wu,E)}):s);
+  return {sess,taper:w.vol.taper,down:w.vol.down,capSec:S.maxSess?S.maxSess*60-8*60-secFor(E,wu*1609.344)*2:0};
+}
+
 /* ---------- week builder ---------- */
 function buildWeek(wi){
   if(PLAN.weeks[wi].days) return PLAN.weeks[wi].days;   // Endurance Mode lays its weeks out up front
   const w=PLAN.weeks[wi], V=w.V, ev=S.ev;              // this week's projected fitness
   const dpw=S.dpw, mi=w.vol.mi;
-  const hr=w.hr;
+  const hr=w.hr, easyFeel=S.easyHR?`Stay under ${S.easyHR} bpm`:'Easy enough to talk';
   const P={}; for(const k in PCT) P[k]=zoneV(V,k,S.adj);
   P.E=easyV(V,hr,S.adj);                               // HR governor applies to aerobic days
   const wuMi=wuMiles(mi);
-  let sess=sessionsFor(w.phase.ph,S.method,ev,V,w,mi,S.adj)
-    .map(s=>Object.assign({},s,{sets:progressSets(s.sets,w.step,w.vol.down,w.vol.taper)}));
-  if(S.maxSess) sess=sess.map(s=>Object.assign({},s,{sets:capToTime(s.sets,S.maxSess,wuMi,P.E)}));
+  let sess=mixWorkouts?(PLAN.mixed=PLAN.mixed||mixWeeks(PLAN.weeks.map(baseSessions)))[wi]:baseSessions(w).sess;
 
   // double threshold: AM + PM are the same calendar day, several hours apart —
   // merge them into one day entry instead of letting them land on separate days
@@ -1004,7 +1022,7 @@ function buildWeek(wi){
   let qCount = w.meet&&w.meet.ty!=='C' ? Math.max(1,sess.length-2) : (w.vol.down?Math.max(1,sess.length-1):sess.length);
   sess=sess.slice(0,Math.min(qCount,maxQ));
 
-  const summarize=x=>x.sets.map(r=>`${r.n>1?r.n+'×':''}${r.dist>=1600&&r.dist%1600===0?(r.dist/1600)+'mi':r.dist+'m'}`).join(' + ');
+  const summarize=x=>x.ladder?x.sets.map(r=>r.dist).join('-')+'m':x.sets.map(r=>`${r.n>1?r.n+'×':''}${r.dist>=1600&&r.dist%1600===0?(r.dist/1600)+'mi':r.dist+'m'}`).join(' + ');
   let si=0;
   slots.forEach(i=>{
     if(si<sess.length){
@@ -1020,7 +1038,7 @@ function buildWeek(wi){
       }
     } else days[i]={d:names[i],type:'easy',title:'Easy run',
         sub:hr?`${perMi(hr.vFast)}–${perMi(hr.vSlow)}/mi`:`${perMi(P.E)}/mi`,
-        detail:hr?`${hr.floor}–${hr.cap} bpm`:'Easy enough to talk'};
+        detail:hr?`${hr.floor}–${hr.cap} bpm`:easyFeel};
   });
   // long run — promoted from an existing easy day, never added as an extra day
   const easyIdx=days.map((d,i)=>d.type==='easy'?i:-1).filter(i=>i>=0);
@@ -1030,7 +1048,7 @@ function buildWeek(wi){
     const lrMiles=Math.max(3,Math.round(mi*0.22));
     days[lr]={d:names[lr],type:'long',title:'Long run',
       sub:hr?`${lrMiles} mi · start ${perMi(hr.vMid)}, finish ${perMi(hr.vSlow*0.97)}`:`${lrMiles} mi at ${perMi(P.E)}/mi`,
-      detail:hr?`Stay under ${hr.cap} bpm. Slowing down is fine`:'Easy enough to talk'};
+      detail:hr?`Stay under ${hr.cap} bpm. Slowing down is fine`:easyFeel};
   }
   // distribute mileage, then reconcile rounding drift against the weekly target
   const qMi=Math.round(mi*0.16), lrMi=Math.max(3,Math.round(mi*0.22));
@@ -1092,7 +1110,7 @@ function build(opts){
   if(planMode==='endurance') return buildEndurance(opts);
   const quiet=!!(opts&&opts.quiet), stop=msg=>{if(!quiet)alert(msg);return false;};
   const g=id=>document.getElementById(id).value;
-  S={ev:g('ev'),ev2:g('ev2'),dpw:+g('dpw'),vol:+g('vol'),peak:+g('peak'),method,start:g('start'),maxSess:+g('maxSess')||0};
+  S={ev:g('ev'),ev2:g('ev2'),dpw:+g('dpw'),vol:+g('vol'),peak:+g('peak'),method,easyHR:+g('hrcap')||0,start:g('start'),maxSess:+g('maxSess')||0};
   const seedD=+g('seedD'), seedT=parseT(g('seedT'));
   if(!seedT)return stop('Enter a seed time like 11:20');
   S.goals=[];
@@ -1176,9 +1194,9 @@ function renderSeason(){
 
   const defs=[['E','Easy','var(--e)','You can talk the whole way. Most of your miles.'],
     ['SUB','Steady','var(--sub)','A bit easier than threshold. You can say a few words.'],
-    ['T','Threshold','var(--t)','Comfortably hard. You could race it for an hour.'],
+    ['T','Threshold','var(--t)','Between 10K and half marathon race pace. Comfortably hard.'],
     ['CV','Fast steady','var(--cv)','Between threshold and hard intervals.'],
-    ['I','Hard interval','var(--i)','About 3200 to 5K race effort.'],
+    ['I','Hard interval','var(--i)','About 3200 to 5K race pace.'],
     ['R','Speed','var(--r)','About mile race pace. Fast but relaxed.']];
   const W0=PLAN.weeks[0], WN=PLAN.weeks[PLAN.nw-1];
   // steady and fast steady only matter to the methods whose workouts use them
@@ -1339,6 +1357,8 @@ function sessionBlock(s,wu,P,hr,laneLabel){
   const totalT=s.sets.reduce((a,r)=>a+r.n*(r.tgt+r.rest),0);
   const sec=totalT+secFor(P.E,wu*1609.344)*2+8*60;
   const label=r=>r.dist>=1600&&r.dist%1600===0?`${r.dist/1600} mile`:`${r.dist}m`;
+  const segs=s.ladder?[{h:`ladder at ${s.sets[0].label}`,prog:s.sets[0].prog,rows:s.sets}]
+    :s.sets.map(r=>({h:`${r.n>1?r.n+' × ':''}${label(r)} at ${r.label}`,prog:r.prog,rows:Array(Math.min(r.n,30)).fill(r)}));
   const html=`
     ${laneLabel?`<h3>${laneLabel}</h3>`:''}
     <div class="seg"><h5>Warm-up</h5>
@@ -1346,10 +1366,10 @@ function sessionBlock(s,wu,P,hr,laneLabel){
       <div class="rep"><span class="n">2</span><span>Drills: A-skip, B-skip, high knees, butt kicks</span><span class="tgt">8 min</span><span class="rst"></span></div>
       <div class="rep"><span class="n">3</span><span>4 × 100m strides, building</span><span class="tgt">${fmt1(secFor(P.R,100))}</span><span class="rst">walk back</span></div>
     </div>
-    ${s.sets.map((r,k)=>`<div class="seg">
-      <h5>Main set${s.sets.length>1?' '+(k+1):''}: ${r.n>1?r.n+' × ':''}${label(r)} at ${r.label}
-        ${r.prog&&r.prog!=='baseline'?`<span>${r.prog}</span>`:''}</h5>
-      ${Array.from({length:Math.min(r.n,30)},(_,i)=>`<div class="rep">
+    ${segs.map((g,k)=>`<div class="seg">
+      <h5>Main set${segs.length>1?' '+(k+1):''}: ${g.h}
+        ${g.prog&&g.prog!=='baseline'?`<span>${g.prog}</span>`:''}</h5>
+      ${g.rows.map((r,i)=>`<div class="rep">
         <span class="n">${i+1}</span>
         <span>${label(r)}${r.dist>=800?` <span class="hint">(${fmt1(r.tgt/(r.dist/400))} per 400)</span>`:''}</span>
         <span class="tgt">${fmt1(r.tgt)}</span>

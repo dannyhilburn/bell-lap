@@ -43,8 +43,10 @@ let server, browser, page;
 before(async () => { server = await serve(); browser = await launch(); page = await open(browser, server.url); });
 after(async () => { await browser?.close(); await server?.close(); });
 
-async function capture({ method: m, fields, meets: ms = MEETS }) {
-  return page.evaluate(async ({ m, fields, ms }) => {
+// mix: false shows the plan underneath, before js/variety.js splits the workouts
+async function capture({ method: m, fields, meets: ms = MEETS }, mix = true) {
+  return page.evaluate(async ({ m, fields, ms, mix }) => {
+    mixWorkouts = mix;
     for (const [id, v] of Object.entries(fields)) document.getElementById(id).value = v;
     method = m; meets = ms.map(([nm, dt, ty]) => ({ nm, dt, ty })); drawMeets(); drawMethods(); drawHR();
     build();
@@ -77,7 +79,7 @@ async function capture({ method: m, fields, meets: ms = MEETS }) {
       out.weeks.push(wk);
     }
     return out;
-  }, { m, fields, ms });
+  }, { m, fields, ms, mix });
 }
 
 // Everything in a plan except its wording: one short hash per week.
@@ -93,7 +95,7 @@ const NUMBERS = JSON.parse(await readFile(new URL('./golden/numbers.json', impor
 for (const [name, sc] of Object.entries(scenarios)) test(`plan output unchanged: ${name}`, async () => {
   const file = new URL(`./golden/${name}.json`, import.meta.url);
   const got = await capture(sc);
-  assert.deepEqual(numbersOnly(got), NUMBERS[name], 'the training itself changed');
+  assert.deepEqual(numbersOnly(await capture(sc, false)), NUMBERS[name], 'the training itself changed');
   if (process.env.UPDATE_GOLDEN) return writeFile(file, JSON.stringify(got, null, 1) + '\n');
   assert.deepEqual(got, JSON.parse(await readFile(file, 'utf8')));
 });

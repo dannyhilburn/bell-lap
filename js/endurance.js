@@ -197,7 +197,7 @@ function buildEndurance(opts){
     }
 
     // words for the cards, print view, calendar and workout page
-    const hrTxt=hr?`${hr.floor}–${hr.cap} bpm`:'Easy enough to talk';
+    const hrTxt=hr?`${hr.floor}–${hr.cap} bpm`:+g('hrcap')>0?`Stay under ${+g('hrcap')} bpm`:'Easy enough to talk';
     days.forEach((d,k)=>{
       if(d.type==='easy'){ const ml=b2b&&k===at(6)&&d.mi>=4; Object.assign(d,{title:ml?'Medium-long run':'Easy run',sub:band,detail:hrTxt}); }
       if(d.type==='q'){ Object.assign(d,{sub:d.sess.sets.map(r=>`${r.n}×${r.dist%1600===0?r.dist/1600+'mi':r.dist+'m'}`).join(' + '),detail:`${perMi(d.sess.sets[0].dist/(d.sess.sets[0].tgt/60))}/mi`}); }

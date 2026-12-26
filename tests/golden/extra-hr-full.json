@@ -14,7 +14,7 @@
   "ASR": 2.240499
  },
  "html": {
-  "paces": "251a4e33fbb158d8",
+  "paces": "f41c509deea7361a",
   "hrbox": "a56f7bfc4b237e65",
   "asrbox": "68aac66ac0c35b11",
   "phasebar": "70a2de233919040a"
@@ -124,9 +124,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 8:13–9:30/mi / 122–139 bpm / 6 mi",
-    "Easy run with strides / 8×100m / 1:20 per 400 / 4 mi See splits",
+    "Easy run with strides / 5×150m / 1:20 per 400 / 4 mi See splits",
     "Easy run / 8:13–9:30/mi / 122–139 bpm / 5 mi",
-    "Threshold miles / 3×1mi / 1:34 per 400 / 7 mi See splits",
+    "Threshold 1000s / 5×1000m / 1:34 per 400 / 7 mi See splits",
     "Rest / Full day off",
     "Easy run / 8:13–9:30/mi / 122–139 bpm / 5 mi",
     "Long run / 8 mi · start 8:49, finish 9:47 / Stay under 139 bpm. Slowing down is fine / 8 mi"
@@ -136,31 +136,31 @@
      "row": "Mon | easy | Easy run | 8:13–9:30/mi | 122–139 bpm | 6"
     },
     {
-     "row": "Tue | q | Easy run with strides | 8×100m | 1:20 per 400 | 4",
+     "row": "Tue | q | Easy run with strides | 5×150m | 1:20 per 400 | 4",
      "sess": {
       "name": "Easy run with strides",
       "tag": "r",
-      "note": "Strides are short runs that build to fast, then ease off. Think smooth, not all-out.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "8|100|20.06415|56|a fast, relaxed pace|r|4s less rest"
+       "5|150|30.096225|85|a fast, relaxed pace|r|"
       ]
      },
-     "page": "6ef072c8cbd09d37"
+     "page": "33b6a0f13a0eba97"
     },
     {
      "row": "Wed | easy | Easy run | 8:13–9:30/mi | 122–139 bpm | 5"
     },
     {
-     "row": "Thu | q | Threshold miles | 3×1mi | 1:34 per 400 | 7",
+     "row": "Thu | q | Threshold 1000s | 5×1000m | 1:34 per 400 | 7",
      "sess": {
-      "name": "Threshold miles",
+      "name": "Threshold 1000s",
       "tag": "t",
-      "note": "",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "3|1600|376.145975|56|threshold pace|t|4s less rest"
+       "5|1000|235.091235|35|threshold pace|t|"
       ]
      },
-     "page": "f25b3e35e8b72d5e"
+     "page": "fdba7edfe97c7629"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -194,7 +194,7 @@
     "Easy run / 8:12–9:29/mi / 122–139 bpm / 5 mi",
     "Easy run with strides / 9×100m / 1:20 per 400 / 4 mi See splits",
     "Easy run / 8:12–9:29/mi / 122–139 bpm / 6 mi",
-    "Threshold miles / 4×1mi / 1:34 per 400 / 8 mi See splits",
+    "Threshold ladder / 1600-1600-1200-1200-800m / 1:34 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 8:12–9:29/mi / 122–139 bpm / 6 mi",
     "Long run / 8 mi · start 8:48, finish 9:46 / Stay under 139 bpm. Slowing down is fine / 8 mi"
@@ -219,16 +219,20 @@
      "row": "Wed | easy | Easy run | 8:12–9:29/mi | 122–139 bpm | 6"
     },
     {
-     "row": "Thu | q | Threshold miles | 4×1mi | 1:34 per 400 | 8",
+     "row": "Thu | q | Threshold ladder | 1600-1600-1200-1200-800m | 1:34 per 400 | 8",
      "sess": {
-      "name": "Threshold miles",
+      "name": "Threshold ladder",
       "tag": "t",
-      "note": "",
+      "note": "The reps change length but the pace stays the same. Do not speed up on the short ones.",
       "sets": [
-       "4|1600|375.646256|53|threshold pace|t|+1 rep, 7s less rest"
+       "1|1600|375.646256|55|threshold pace|t|",
+       "1|1600|375.646256|55|threshold pace|t|",
+       "1|1200|281.734692|40|threshold pace|t|",
+       "1|1200|281.734692|40|threshold pace|t|",
+       "1|800|187.823128|25|threshold pace|t|"
       ]
      },
-     "page": "cac48bfe4f6bd33e"
+     "page": "60e958a56d52f586"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -260,7 +264,7 @@
    "warn": "4dfd53184b7538cf",
    "cards": [
     "Easy run / 8:11–9:28/mi / 122–139 bpm / 5 mi",
-    "Easy run with strides / 7×100m / 1:20 per 400 / 4 mi See splits",
+    "Easy run with strides / 5×150m / 1:20 per 400 / 4 mi See splits",
     "Easy run / 8:11–9:28/mi / 122–139 bpm / 5 mi",
     "Easy run / 8:11–9:28/mi / 122–139 bpm / 5 mi",
     "Rest / Full day off",
@@ -272,16 +276,16 @@
      "row": "Mon | easy | Easy run | 8:11–9:28/mi | 122–139 bpm | 5"
     },
     {
-     "row": "Tue | q | Easy run with strides | 7×100m | 1:20 per 400 | 4",
+     "row": "Tue | q | Easy run with strides | 5×150m | 1:20 per 400 | 4",
      "sess": {
       "name": "Easy run with strides",
       "tag": "r",
-      "note": "Strides are short runs that build to fast, then ease off. Think smooth, not all-out.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "7|100|19.994791|60|a fast, relaxed pace|r|easier week, one rep fewer"
+       "5|150|29.992186|90|a fast, relaxed pace|r|easier week"
       ]
      },
-     "page": "51a7f2fa0e227c36"
+     "page": "1d78a33397b9f383"
     },
     {
      "row": "Wed | easy | Easy run | 8:11–9:28/mi | 122–139 bpm | 5"
@@ -322,7 +326,7 @@
     "Easy run / 8:10–9:26/mi / 122–139 bpm / 6 mi",
     "Speed reps / 8×400m / 1:20 per 400 / 6 mi See splits",
     "Easy run / 8:10–9:26/mi / 122–139 bpm / 7 mi",
-    "Threshold miles / 4×1mi / 1:33 per 400 / 8 mi See splits",
+    "Threshold 1200s / 5×1200m / 1:33 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 8:10–9:26/mi / 122–139 bpm / 7 mi",
     "Long run / 9 mi · start 8:45, finish 9:44 / Stay under 139 bpm. Slowing down is fine / 9 mi"
@@ -347,16 +351,16 @@
      "row": "Wed | easy | Easy run | 8:10–9:26/mi | 122–139 bpm | 7"
     },
     {
-     "row": "Thu | q | Threshold miles | 4×1mi | 1:33 per 400 | 8",
+     "row": "Thu | q | Threshold 1200s | 5×1200m | 1:33 per 400 | 8",
      "sess": {
-      "name": "Threshold miles",
+      "name": "Threshold 1200s",
       "tag": "t",
-      "note": "",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "4|1600|373.784511|60|threshold pace|t|baseline"
+       "5|1200|280.338383|45|threshold pace|t|"
       ]
      },
-     "page": "68510ac5793c1a1e"
+     "page": "b450100cfc76f2a7"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -388,9 +392,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 8:09–9:24/mi / 122–139 bpm / 7 mi",
-    "Speed reps / 8×400m / 1:19 per 400 / 6 mi See splits",
+    "Speed 300s / 11×300m / 1:19 per 400 / 6 mi See splits",
     "Easy run / 8:09–9:24/mi / 122–139 bpm / 7 mi",
-    "Threshold miles / 4×1mi / 1:33 per 400 / 8 mi See splits",
+    "Threshold 2-mile reps / 2×2mi / 1:33 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 8:09–9:24/mi / 122–139 bpm / 7 mi",
     "Long run / 10 mi · start 8:44, finish 9:42 / Stay under 139 bpm. Slowing down is fine / 10 mi"
@@ -400,31 +404,31 @@
      "row": "Mon | easy | Easy run | 8:09–9:24/mi | 122–139 bpm | 7"
     },
     {
-     "row": "Tue | q | Speed reps | 8×400m | 1:19 per 400 | 6",
+     "row": "Tue | q | Speed 300s | 11×300m | 1:19 per 400 | 6",
      "sess": {
-      "name": "Speed reps",
+      "name": "Speed 300s",
       "tag": "r",
-      "note": "Full recovery between reps. Good form matters more than getting tired.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "8|400|79.484659|169|speed pace|r|11s less rest"
+       "11|300|59.613494|125|speed pace|r|"
       ]
      },
-     "page": "991870c0e9a312a9"
+     "page": "24548dd8b1c34c91"
     },
     {
      "row": "Wed | easy | Easy run | 8:09–9:24/mi | 122–139 bpm | 7"
     },
     {
-     "row": "Thu | q | Threshold miles | 4×1mi | 1:33 per 400 | 8",
+     "row": "Thu | q | Threshold 2-mile reps | 2×2mi | 1:33 per 400 | 8",
      "sess": {
-      "name": "Threshold miles",
+      "name": "Threshold 2-mile reps",
       "tag": "t",
-      "note": "",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "4|1600|372.524114|56|threshold pace|t|4s less rest"
+       "2|3200|745.048228|110|threshold pace|t|"
       ]
      },
-     "page": "c0254d969dea29e3"
+     "page": "1cacac51061588b2"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -456,9 +460,9 @@
    "warn": "d57a7301177ff88b",
    "cards": [
     "Easy run / 8:07–9:23/mi / 122–139 bpm / 6 mi",
-    "Speed reps / 9×400m / 1:19 per 400 / 7 mi See splits",
+    "Speed ladder / 400-400-600-600-600-400-400-200m / 1:19 per 400 / 7 mi See splits",
     "Easy run / 8:07–9:23/mi / 122–139 bpm / 6 mi",
-    "Threshold miles / 5×1mi / 1:33 per 400 / 9 mi See splits",
+    "Threshold 800s / 10×800m / 1:33 per 400 / 9 mi See splits",
     "Rest / Full day off",
     "Invite, 1600m / C race · part of normal training / Goal 5:13 / 7 mi See splits",
     "Long run / 10 mi · start 8:42, finish 9:40 / Stay under 139 bpm. Slowing down is fine / 10 mi"
@@ -468,31 +472,38 @@
      "row": "Mon | easy | Easy run | 8:07–9:23/mi | 122–139 bpm | 6"
     },
     {
-     "row": "Tue | q | Speed reps | 9×400m | 1:19 per 400 | 7",
+     "row": "Tue | q | Speed ladder | 400-400-600-600-600-400-400-200m | 1:19 per 400 | 7",
      "sess": {
-      "name": "Speed reps",
+      "name": "Speed ladder",
       "tag": "r",
-      "note": "Full recovery between reps. Good form matters more than getting tired.",
+      "note": "The reps change length but the pace stays the same. Do not speed up on the short ones.",
       "sets": [
-       "9|400|79.187621|158|speed pace|r|+1 rep, 22s less rest"
+       "1|400|79.187621|160|speed pace|r|",
+       "1|400|79.187621|160|speed pace|r|",
+       "1|600|118.781432|235|speed pace|r|",
+       "1|600|118.781432|235|speed pace|r|",
+       "1|600|118.781432|235|speed pace|r|",
+       "1|400|79.187621|160|speed pace|r|",
+       "1|400|79.187621|160|speed pace|r|",
+       "1|200|39.593811|80|speed pace|r|"
       ]
      },
-     "page": "cd86c1e86efc5252"
+     "page": "66e219427ac33aab"
     },
     {
      "row": "Wed | easy | Easy run | 8:07–9:23/mi | 122–139 bpm | 6"
     },
     {
-     "row": "Thu | q | Threshold miles | 5×1mi | 1:33 per 400 | 9",
+     "row": "Thu | q | Threshold 800s | 10×800m | 1:33 per 400 | 9",
      "sess": {
-      "name": "Threshold miles",
+      "name": "Threshold 800s",
       "tag": "t",
-      "note": "",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "5|1600|371.130198|53|threshold pace|t|+1 rep, 7s less rest"
+       "10|800|185.565099|25|threshold pace|t|"
       ]
      },
-     "page": "a05b6a92ccf3e85d"
+     "page": "be327be49fad9280"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -525,7 +536,7 @@
    "warn": "518539d244548a15",
    "cards": [
     "Easy run / 8:05–9:20/mi / 122–139 bpm / 5 mi",
-    "Speed reps / 7×400m / 1:19 per 400 / 5 mi See splits",
+    "Speed 200s / 14×200m / 1:19 per 400 / 5 mi See splits",
     "Easy run / 8:05–9:20/mi / 122–139 bpm / 5 mi",
     "Easy run / 8:05–9:20/mi / 122–139 bpm / 6 mi",
     "Rest / Full day off",
@@ -537,16 +548,16 @@
      "row": "Mon | easy | Easy run | 8:05–9:20/mi | 122–139 bpm | 5"
     },
     {
-     "row": "Tue | q | Speed reps | 7×400m | 1:19 per 400 | 5",
+     "row": "Tue | q | Speed 200s | 14×200m | 1:19 per 400 | 5",
      "sess": {
-      "name": "Speed reps",
+      "name": "Speed 200s",
       "tag": "r",
-      "note": "Full recovery between reps. Good form matters more than getting tired.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "7|400|78.877597|180|speed pace|r|easier week, one rep fewer"
+       "14|200|39.438798|90|speed pace|r|easier week"
       ]
      },
-     "page": "a3402a3a4cebb739"
+     "page": "f4610c8e5a973e21"
     },
     {
      "row": "Wed | easy | Easy run | 8:05–9:20/mi | 122–139 bpm | 5"
@@ -586,9 +597,9 @@
     "Easy run / 8:03–9:18/mi / 122–139 bpm / 5 mi",
     "Hard intervals / 5×800m / 1:24 per 400 / 7 mi See splits",
     "Easy run / 8:03–9:18/mi / 122–139 bpm / 6 mi",
-    "Threshold miles / 5×1mi / 1:32 per 400 / 9 mi See splits",
+    "Threshold 1000s / 8×1000m / 1:32 per 400 / 9 mi See splits",
     "Rest / Full day off",
-    "Speed reps / 8×400m / 1:19 per 400 / 6 mi See splits",
+    "Speed 600s / 5×600m / 1:19 per 400 / 6 mi See splits",
     "Long run / 9 mi · start 8:38, finish 9:36 / Stay under 139 bpm. Slowing down is fine / 9 mi"
    ],
    "days": [
@@ -611,31 +622,31 @@
      "row": "Wed | easy | Easy run | 8:03–9:18/mi | 122–139 bpm | 6"
     },
     {
-     "row": "Thu | q | Threshold miles | 5×1mi | 1:32 per 400 | 9",
+     "row": "Thu | q | Threshold 1000s | 8×1000m | 1:32 per 400 | 9",
      "sess": {
-      "name": "Threshold miles",
+      "name": "Threshold 1000s",
       "tag": "t",
-      "note": "",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "5|1600|368.232836|60|threshold pace|t|baseline"
+       "8|1000|230.145522|40|threshold pace|t|"
       ]
      },
-     "page": "b3f506e3243f4595"
+     "page": "d7b471b1684cc2e7"
     },
     {
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | q | Speed reps | 8×400m | 1:19 per 400 | 6",
+     "row": "Sat | q | Speed 600s | 5×600m | 1:19 per 400 | 6",
      "sess": {
-      "name": "Speed reps",
+      "name": "Speed 600s",
       "tag": "r",
-      "note": "",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "8|400|78.570299|180|speed pace|r|baseline"
+       "5|600|117.855448|270|speed pace|r|"
       ]
      },
-     "page": "31d300c2a89a9433"
+     "page": "324e80f76a3636af"
     },
     {
      "row": "Sun | long | Long run | 9 mi · start 8:38, finish 9:36 | Stay under 139 bpm. Slowing down is fine | 9"
@@ -661,9 +672,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 8:01–9:17/mi / 122–139 bpm / 5 mi",
-    "Hard intervals / 5×800m / 1:23 per 400 / 7 mi See splits",
+    "Hard 600s / 7×600m / 1:23 per 400 / 7 mi See splits",
     "Easy run / 8:01–9:17/mi / 122–139 bpm / 6 mi",
-    "Threshold miles / 5×1mi / 1:32 per 400 / 9 mi See splits",
+    "Threshold ladder / 2000-2000-1600-1200-800-400m / 1:32 per 400 / 9 mi See splits",
     "Rest / Full day off",
     "Speed reps / 8×400m / 1:18 per 400 / 6 mi See splits",
     "Long run / 9 mi · start 8:36, finish 9:34 / Stay under 139 bpm. Slowing down is fine / 9 mi"
@@ -673,31 +684,36 @@
      "row": "Mon | easy | Easy run | 8:01–9:17/mi | 122–139 bpm | 5"
     },
     {
-     "row": "Tue | q | Hard intervals | 5×800m | 1:23 per 400 | 7",
+     "row": "Tue | q | Hard 600s | 7×600m | 1:23 per 400 | 7",
      "sess": {
-      "name": "Hard intervals",
+      "name": "Hard 600s",
       "tag": "i",
-      "note": "These hard reps build the fitness you race on.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "5|800|166.732368|169|hard interval pace|i|11s less rest"
+       "7|600|125.049276|125|hard interval pace|i|"
       ]
      },
-     "page": "7a0359daf9532934"
+     "page": "f4e8decb779413ac"
     },
     {
      "row": "Wed | easy | Easy run | 8:01–9:17/mi | 122–139 bpm | 6"
     },
     {
-     "row": "Thu | q | Threshold miles | 5×1mi | 1:32 per 400 | 9",
+     "row": "Thu | q | Threshold ladder | 2000-2000-1600-1200-800-400m | 1:32 per 400 | 9",
      "sess": {
-      "name": "Threshold miles",
+      "name": "Threshold ladder",
       "tag": "t",
-      "note": "",
+      "note": "The reps change length but the pace stays the same. Do not speed up on the short ones.",
       "sets": [
-       "5|1600|366.874371|56|threshold pace|t|4s less rest"
+       "1|2000|458.592964|70|threshold pace|t|",
+       "1|2000|458.592964|70|threshold pace|t|",
+       "1|1600|366.874371|55|threshold pace|t|",
+       "1|1200|275.155779|40|threshold pace|t|",
+       "1|800|183.437186|30|threshold pace|t|",
+       "1|400|91.718593|20|threshold pace|t|"
       ]
      },
-     "page": "e6b5bcd9703de295"
+     "page": "fe82234359bf8c55"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -738,7 +754,7 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 8:00–9:15/mi / 122–139 bpm / 7 mi",
-    "Hard intervals / 6×800m / 1:23 per 400 / 7 mi See splits",
+    "Hard ladder / 1200-1000-1000-800-400-400m / 1:23 per 400 / 7 mi See splits",
     "Easy run / 8:00–9:15/mi / 122–139 bpm / 6 mi",
     "Easy run / 8:00–9:15/mi / 122–139 bpm / 6 mi",
     "Rest / Full day off",
@@ -750,16 +766,21 @@
      "row": "Mon | easy | Easy run | 8:00–9:15/mi | 122–139 bpm | 7"
     },
     {
-     "row": "Tue | q | Hard intervals | 6×800m | 1:23 per 400 | 7",
+     "row": "Tue | q | Hard ladder | 1200-1000-1000-800-400-400m | 1:23 per 400 | 7",
      "sess": {
-      "name": "Hard intervals",
+      "name": "Hard ladder",
       "tag": "i",
-      "note": "These hard reps build the fitness you race on.",
+      "note": "The reps change length but the pace stays the same. Do not speed up on the short ones.",
       "sets": [
-       "6|800|166.183121|158|hard interval pace|i|+1 rep, 22s less rest"
+       "1|1200|249.274682|235|hard interval pace|i|",
+       "1|1000|207.728901|200|hard interval pace|i|",
+       "1|1000|207.728901|200|hard interval pace|i|",
+       "1|800|166.183121|160|hard interval pace|i|",
+       "1|400|83.091561|80|hard interval pace|i|",
+       "1|400|83.091561|80|hard interval pace|i|"
       ]
      },
-     "page": "ffdbc92eea7faef5"
+     "page": "d1ee64b601deec62"
     },
     {
      "row": "Wed | easy | Easy run | 8:00–9:15/mi | 122–139 bpm | 6"
@@ -798,9 +819,9 @@
    "warn": "518539d244548a15",
    "cards": [
     "Easy run / 7:59–9:13/mi / 122–139 bpm / 4 mi",
-    "Hard intervals / 4×800m / 1:23 per 400 / 5 mi See splits",
+    "Hard 1000s / 3×1000m / 1:23 per 400 / 5 mi See splits",
     "Easy run / 7:59–9:13/mi / 122–139 bpm / 5 mi",
-    "Threshold miles / 4×1mi / 1:31 per 400 / 7 mi See splits",
+    "Threshold 1200s / 5×1200m / 1:31 per 400 / 7 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:59–9:13/mi / 122–139 bpm / 5 mi",
     "Long run / 7 mi · start 8:33, finish 9:30 / Stay under 139 bpm. Slowing down is fine / 7 mi"
@@ -810,31 +831,31 @@
      "row": "Mon | easy | Easy run | 7:59–9:13/mi | 122–139 bpm | 4"
     },
     {
-     "row": "Tue | q | Hard intervals | 4×800m | 1:23 per 400 | 5",
+     "row": "Tue | q | Hard 1000s | 3×1000m | 1:23 per 400 | 5",
      "sess": {
-      "name": "Hard intervals",
+      "name": "Hard 1000s",
       "tag": "i",
-      "note": "These hard reps build the fitness you race on.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "4|800|165.727546|180|hard interval pace|i|easier week, one rep fewer"
+       "3|1000|207.159433|225|hard interval pace|i|easier week"
       ]
      },
-     "page": "027fcc3f704286df"
+     "page": "3d4d79ca5bf2e1f3"
     },
     {
      "row": "Wed | easy | Easy run | 7:59–9:13/mi | 122–139 bpm | 5"
     },
     {
-     "row": "Thu | q | Threshold miles | 4×1mi | 1:31 per 400 | 7",
+     "row": "Thu | q | Threshold 1200s | 5×1200m | 1:31 per 400 | 7",
      "sess": {
-      "name": "Threshold miles",
+      "name": "Threshold 1200s",
       "tag": "t",
-      "note": "",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "4|1600|364.66222|60|threshold pace|t|easier week, one rep fewer"
+       "5|1200|273.496665|45|threshold pace|t|easier week"
       ]
      },
-     "page": "940eae9582684638"
+     "page": "f21243c0258b47e8"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -866,11 +887,11 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:58–9:12/mi / 122–139 bpm / 4 mi",
-    "Hard intervals / 6×800m / 1:23 per 400 / 7 mi See splits",
+    "Hard 400s / 12×400m / 1:23 per 400 / 7 mi See splits",
     "Easy run / 7:58–9:12/mi / 122–139 bpm / 5 mi",
-    "Threshold miles / 6×1mi / 1:31 per 400 / 10 mi See splits",
+    "Threshold 2-mile reps / 3×2mi / 1:31 per 400 / 10 mi See splits",
     "Rest / Full day off",
-    "Speed reps / 10×400m / 1:18 per 400 / 7 mi See splits",
+    "Speed 200s / 20×200m / 1:18 per 400 / 7 mi See splits",
     "Long run / 9 mi · start 8:32, finish 9:29 / Stay under 139 bpm. Slowing down is fine / 9 mi"
    ],
    "days": [
@@ -878,46 +899,46 @@
      "row": "Mon | easy | Easy run | 7:58–9:12/mi | 122–139 bpm | 4"
     },
     {
-     "row": "Tue | q | Hard intervals | 6×800m | 1:23 per 400 | 7",
+     "row": "Tue | q | Hard 400s | 12×400m | 1:23 per 400 | 7",
      "sess": {
-      "name": "Hard intervals",
+      "name": "Hard 400s",
       "tag": "i",
-      "note": "These hard reps build the fitness you race on.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "6|800|165.386615|137|hard interval pace|i|+1 rep, 43s less rest"
+       "12|400|82.693307|70|hard interval pace|i|"
       ]
      },
-     "page": "59552614811b85e2"
+     "page": "5be81d1069fc63a6"
     },
     {
      "row": "Wed | easy | Easy run | 7:58–9:12/mi | 122–139 bpm | 5"
     },
     {
-     "row": "Thu | q | Threshold miles | 6×1mi | 1:31 per 400 | 10",
+     "row": "Thu | q | Threshold 2-mile reps | 3×2mi | 1:31 per 400 | 10",
      "sess": {
-      "name": "Threshold miles",
+      "name": "Threshold 2-mile reps",
       "tag": "t",
-      "note": "",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "6|1600|363.911597|46|threshold pace|t|+1 rep, 14s less rest"
+       "3|3200|727.823195|90|threshold pace|t|"
       ]
      },
-     "page": "d60b64729e8f06f7"
+     "page": "0fba7c7e41d7897d"
     },
     {
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | q | Speed reps | 10×400m | 1:18 per 400 | 7",
+     "row": "Sat | q | Speed 200s | 20×200m | 1:18 per 400 | 7",
      "sess": {
-      "name": "Speed reps",
+      "name": "Speed 200s",
       "tag": "r",
-      "note": "",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "10|400|77.649832|137|speed pace|r|+2 reps, 43s less rest"
+       "20|200|38.824916|70|speed pace|r|"
       ]
      },
-     "page": "15d667b2a7adde65"
+     "page": "c74e7f99255a1cfe"
     },
     {
      "row": "Sun | long | Long run | 9 mi · start 8:32, finish 9:29 | Stay under 139 bpm. Slowing down is fine | 9"

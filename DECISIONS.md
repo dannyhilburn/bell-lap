@@ -73,6 +73,10 @@ Sources, read 26 Dec 2026: [Firebase plans](https://firebase.google.com/docs/pro
 - **New look, December 2026.** The dark purple theme with neon colors, boxed cards, tiny capital labels and system fonts read as AI-made. It is now white with flat school purple, ruled rows and the Barlow typeface, which is stored in `fonts/` so no visitor data goes to a font service. Barlow is free under the SIL Open Font License.
 - **Effort and phase colors run light to dark:** the darker, the harder. Red-orange is kept for races and race pace, green for done. This replaces six unrelated bright colors.
 - **One light theme.** There is no dark version. It is easier to read outdoors.
+- **Workout variety, Standard mode only.** `js/variety.js` splits each hard session a different way each week: reps of another length, a ladder, or one nonstop run. The method still sets the purpose, pace, amount and day. Fast running stays within 10% under and 8% over, weekly miles are identical, and rest scales with rep length. The split choices are judgment calls to review.
+- **Variety reaches seasons already in progress.** Plans are rebuilt from Setup each time, so past weeks show the new splits too. Check-offs are stored by date and stay.
+- **Easy heart rate is the first heart rate question** and works on its own. Before, it was ignored unless threshold heart rate was also entered. Alone, it shows a limit on easy days and does not change any pace.
+- **Race comparisons beside typed paces.** Threshold is described as between 10K and half marathon race pace, hard interval as 3200 to 5K, speed as mile.
 - **Small extras:** Today card, share a week as text, home screen icon, user guide.
 - **No offline mode.** It needs a service worker, which can leave people on an old version.
 
