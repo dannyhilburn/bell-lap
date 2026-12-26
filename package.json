@@ -1,0 +1,19 @@
+{
+  "name": "bell-lap-dev",
+  "private": true,
+  "description": "Test tooling only. The site itself has no build step: GitHub Pages serves the files as they are.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "test:plan": "node --test tests/plan-golden.test.mjs",
+    "test:cloud": "firebase emulators:exec --project demo-bell-lap --only auth,firestore \"node --test --test-concurrency=1 tests/emulator/*.test.mjs\"",
+    "test:all": "npm test && npm run test:cloud"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.2",
+    "@playwright/test": "^1.66.1",
+    "firebase": "^12.18.0",
+    "firebase-tools": "^16.0.1",
+    "ical.js": "^2.2.1"
+  }
+}

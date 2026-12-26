@@ -1,0 +1,1890 @@
+{
+ "headline": [
+  "28-week season → State",
+  "Lydiard Progression · 1600m primary · 6 days/week · peak 45 mi",
+  "VDOT55.3→58.4Weeks281600m wk 15:181600m target5:03Projected gain−0:15Peak volume45 mi",
+  "VDOT 55.3 → 58.4 projected by championship (+3.1), seeded from 3200m in 11:20. Week-1 equivalents: 800 2:26 · 1600 5:18 · 3200 11:20 · 5K 18:17."
+ ],
+ "season": {
+  "V0": 55.29896,
+  "Vend": 58.405275,
+  "gain": 3.106315,
+  "nw": 28,
+  "est800": 146.044228,
+  "ASR": 2.240499
+ },
+ "html": {
+  "paces": "fea9cbdde5198074",
+  "hrbox": "ec86a2a2a1f3347d",
+  "asrbox": "0d84c15644859bf5",
+  "phasebar": "f2629b9df0483d51"
+ },
+ "weekRows": [
+  "1 Oct 5 Aerobic conditioning Aerobic volume, strides, durabilityphase reset 55.3T 6:19 5:18 32",
+  "2 Oct 12 Aerobic conditioning Aerobic volume, strides, durabilitystep 2 55.3T 6:18 5:18 35",
+  "3 Oct 19 Aerobic conditioning Aerobic volume, strides, durabilitystep 3 55.3T 6:18 5:17 37",
+  "4 Oct 26 Aerobic conditioning Aerobic volume, strides, durabilitydeload 55.4T 6:18 5:17 31",
+  "5 Nov 2 Aerobic conditioning Aerobic volume, strides, durabilitystep 5 55.5T 6:18 5:17 44",
+  "6 Nov 9 Aerobic conditioning Aerobic volume, strides, durabilitystep 6 55.6T 6:17 5:16 45",
+  "7 Nov 16 Aerobic conditioning Aerobic volume, strides, durabilitystep 7 55.7T 6:17 5:16 45",
+  "8 Nov 23 Aerobic conditioning Aerobic volume, strides, durabilitydeload 55.8T 6:16 5:15 35",
+  "9 Nov 30 Aerobic conditioning Aerobic volume, strides, durabilitystep 9 55.9T 6:15 5:15 42",
+  "10 Dec 7 Aerobic conditioning Aerobic volume, strides, durabilitystep 10 56.1T 6:14 5:14 45",
+  "11 Dec 14 Aerobic conditioning Aerobic volume, strides, durabilitystep 11 56.2T 6:13 5:13 45",
+  "12 Dec 21 Aerobic conditioning Aerobic volume, strides, durabilitydeload 56.4T 6:12 5:12 35",
+  "13 Dec 28 Aerobic conditioning Aerobic volume, strides, durabilitystep 13 56.6T 6:12 5:11 42",
+  "14 Jan 4 Aerobic conditioning Aerobic volume, strides, durabilitystep 14 56.8T 6:11 5:10 45",
+  "15 Jan 11 Hill resistance Support system — strength / sub-T / CVphase reset 56.9T 6:10 5:10 45",
+  "16 Jan 18 Hill resistance Support system — strength / sub-T / CVdeload 57.1T 6:09 5:09 35",
+  "17 Jan 25 Hill resistance Support system — strength / sub-T / CVstep 3 57.3T 6:08 5:08 42 C Opener",
+  "18 Feb 1 Hill resistance Support system — strength / sub-T / CVstep 4 57.5T 6:07 5:07 44",
+  "19 Feb 8 Hill resistance Support system — strength / sub-T / CVstep 5 57.6T 6:06 5:06 45",
+  "20 Feb 15 Hill resistance Support system — strength / sub-T / CVdeload 57.8T 6:05 5:06 35 C Invite",
+  "21 Feb 22 Anaerobic development Event-specific intensityphase reset 57.9T 6:05 5:05 45",
+  "22 Mar 1 Anaerobic development Event-specific intensitystep 2 58.0T 6:04 5:04 42",
+  "23 Mar 8 Anaerobic development Event-specific intensitystep 3 58.1T 6:03 5:04 42",
+  "24 Mar 15 Anaerobic development Event-specific intensitydeload 58.2T 6:03 5:03 33 B Conference",
+  "25 Mar 22 Anaerobic development Event-specific intensitystep 5 58.3T 6:03 5:03 42",
+  "26 Mar 29 Anaerobic development Event-specific intensitystep 6 58.4T 6:02 5:03 42",
+  "27 Apr 5 Coordination & peak Sharpen, taper, racetaper 58.4T 6:02 5:03 31 A State",
+  "28 Apr 12 Coordination & peak Sharpen, taper, racetaper 58.4T 6:02 5:03 23"
+ ],
+ "weeks": [
+  {
+   "from": "Mon Oct 05 2026",
+   "to": "Sun Oct 11 2026",
+   "phase": "Aerobic conditioning",
+   "step": 0,
+   "V": 55.29896,
+   "mi": 32,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 146.044228,
+    "1600": 317.690657,
+    "3200": 680,
+    "5000": 1097.094843
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:36/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 3mi / @ 1:32/400 / 6 mi · tap for splits →",
+    "Easy run / 7:36/mi / Conversational effort / 4 mi",
+    "Fartlek / 10×400m / @ 1:30/400 / 6 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:36/mi / Conversational effort / 4 mi",
+    "Long run / 7 mi @ 7:36/mi / Steady aerobic effort / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:36/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 3mi | @ 1:32/400 | 6",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "1|4800|1106.81093|0|steady aerobic|t|baseline"
+      ]
+     },
+     "page": "2e84333ad874f3a0"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:36/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Thu | q | Fartlek | 10×400m | @ 1:30/400 | 6",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "10|400|90.350985|60|surge|cv|baseline"
+      ]
+     },
+     "page": "fd7da6261e40618b"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:36/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi @ 7:36/mi | Steady aerobic effort | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Oct 12 2026",
+   "to": "Sun Oct 18 2026",
+   "phase": "Aerobic conditioning",
+   "step": 1,
+   "V": 55.309462,
+   "mi": 35,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 146.024877,
+    "1600": 317.636924,
+    "3200": 679.886389,
+    "5000": 1096.915991
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:35/mi / Conversational effort / 4 mi",
+    "Aerobic time trial / 3mi / @ 1:32/400 / 7 mi · tap for splits →",
+    "Easy run / 7:35/mi / Conversational effort / 5 mi",
+    "Fartlek / 10×400m / @ 1:30/400 / 6 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:35/mi / Conversational effort / 5 mi",
+    "Long run / 8 mi @ 7:35/mi / Steady aerobic effort / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:35/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 3mi | @ 1:32/400 | 7",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "1|4800|1106.640568|0|steady aerobic|t|baseline"
+      ]
+     },
+     "page": "e5a7ba320889bb66"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:35/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Thu | q | Fartlek | 10×400m | @ 1:30/400 | 6",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "10|400|90.337076|56|surge|cv|−4s rest"
+      ]
+     },
+     "page": "700afbcaa001026d"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:35/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi @ 7:35/mi | Steady aerobic effort | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Oct 19 2026",
+   "to": "Sun Oct 25 2026",
+   "phase": "Aerobic conditioning",
+   "step": 2,
+   "V": 55.340825,
+   "mi": 37,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.96712,
+    "1600": 317.476569,
+    "3200": 679.547329,
+    "5000": 1096.382224
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:35/mi / Conversational effort / 4 mi",
+    "Aerobic time trial / 2×3mi / @ 1:32/400 / 10 mi · tap for splits →",
+    "Easy run / 7:35/mi / Conversational effort / 4 mi",
+    "Fartlek / 11×400m / @ 1:30/400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:35/mi / Conversational effort / 4 mi",
+    "Long run / 8 mi @ 7:35/mi / Steady aerobic effort / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:35/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:32/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1106.132134|0|steady aerobic|t|+1 rep"
+      ]
+     },
+     "page": "2b4ec1ccc976d95d"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:35/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Thu | q | Fartlek | 11×400m | @ 1:30/400 | 7",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "11|400|90.295564|53|surge|cv|+1 rep, −7s rest"
+      ]
+     },
+     "page": "c0937808ae8598c8"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:35/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi @ 7:35/mi | Steady aerobic effort | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Oct 26 2026",
+   "to": "Sun Nov 01 2026",
+   "phase": "Aerobic conditioning",
+   "step": 3,
+   "V": 55.392626,
+   "mi": 31,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.871841,
+    "1600": 317.212105,
+    "3200": 678.988102,
+    "5000": 1095.501845
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 7:35/mi / Conversational effort / 3 mi",
+    "Aerobic time trial / 2×3mi / @ 1:32/400 / 9 mi · tap for splits →",
+    "Easy run / 7:35/mi / Conversational effort / 4 mi",
+    "Easy run / 7:35/mi / Conversational effort / 4 mi",
+    "Rest / Full day off",
+    "Easy run / 7:35/mi / Conversational effort / 4 mi",
+    "Long run / 7 mi @ 7:35/mi / Steady aerobic effort / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:35/mi | Conversational effort | 3"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:32/400 | 9",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1105.293524|0|steady aerobic|t|down week — one rep back"
+      ]
+     },
+     "page": "f0cde6c43a3670fe"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:35/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:35/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:35/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi @ 7:35/mi | Steady aerobic effort | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Nov 02 2026",
+   "to": "Sun Nov 08 2026",
+   "phase": "Aerobic conditioning",
+   "step": 4,
+   "V": 55.464165,
+   "mi": 44,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.740492,
+    "1600": 316.847658,
+    "3200": 678.217384,
+    "5000": 1094.288498
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:34/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 2×3mi / @ 1:32/400 / 10 mi · tap for splits →",
+    "Easy run / 7:34/mi / Conversational effort / 6 mi",
+    "Fartlek / 12×400m / @ 1:30/400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:34/mi / Conversational effort / 6 mi",
+    "Long run / 10 mi @ 7:34/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:34/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:32/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1104.137715|0|steady aerobic|t|+1 rep"
+      ]
+     },
+     "page": "9896a74cd362f4ab"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:34/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Fartlek | 12×400m | @ 1:30/400 | 7",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "12|400|90.132729|46|surge|cv|+2 reps, −14s rest"
+      ]
+     },
+     "page": "eb1a8db09c9e6299"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:34/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:34/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Nov 09 2026",
+   "to": "Sun Nov 15 2026",
+   "phase": "Aerobic conditioning",
+   "step": 5,
+   "V": 55.554473,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.575066,
+    "1600": 316.388883,
+    "3200": 677.247068,
+    "5000": 1092.760878
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:34/mi / Conversational effort / 6 mi",
+    "Aerobic time trial / 2×3mi / @ 1:32/400 / 10 mi · tap for splits →",
+    "Easy run / 7:34/mi / Conversational effort / 6 mi",
+    "Fartlek / 12×400m / @ 1:30/400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:34/mi / Conversational effort / 6 mi",
+    "Long run / 10 mi @ 7:34/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:34/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:32/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1102.682489|0|steady aerobic|t|+1 rep"
+      ]
+     },
+     "page": "92e143a930db462e"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:34/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Fartlek | 12×400m | @ 1:30/400 | 7",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "12|400|90.013918|42|surge|cv|+2 reps, −18s rest"
+      ]
+     },
+     "page": "fe250c366af35780"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:34/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:34/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Nov 16 2026",
+   "to": "Sun Nov 22 2026",
+   "phase": "Aerobic conditioning",
+   "step": 6,
+   "V": 55.662329,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.378056,
+    "1600": 315.842842,
+    "3200": 676.092012,
+    "5000": 1090.942351
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:33/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 2×3mi / @ 1:32/400 / 10 mi · tap for splits →",
+    "Easy run / 7:33/mi / Conversational effort / 6 mi",
+    "Fartlek / 13×400m / @ 1:30/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:33/mi / Conversational effort / 6 mi",
+    "Long run / 10 mi @ 7:33/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:33/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:32/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1100.950072|0|steady aerobic|t|+1 rep"
+      ]
+     },
+     "page": "82e3859e3b88f4f5"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:33/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Fartlek | 13×400m | @ 1:30/400 | 8",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "13|400|89.872477|38|surge|cv|+3 reps, −22s rest"
+      ]
+     },
+     "page": "827fb1dbb2f04a33"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:33/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:33/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Nov 23 2026",
+   "to": "Sun Nov 29 2026",
+   "phase": "Aerobic conditioning",
+   "step": 7,
+   "V": 55.786276,
+   "mi": 35,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.152407,
+    "1600": 315.217858,
+    "3200": 674.769738,
+    "5000": 1088.860474
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 7:32/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 2×3mi / @ 1:32/400 / 10 mi · tap for splits →",
+    "Easy run / 7:32/mi / Conversational effort / 4 mi",
+    "Easy run / 7:32/mi / Conversational effort / 4 mi",
+    "Rest / Full day off",
+    "Easy run / 7:32/mi / Conversational effort / 4 mi",
+    "Long run / 8 mi @ 7:32/mi / Steady aerobic effort / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:32/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:32/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1098.966683|0|steady aerobic|t|down week — one rep back"
+      ]
+     },
+     "page": "4e7ebd7fa11048ec"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:32/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:32/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:32/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi @ 7:32/mi | Steady aerobic effort | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Nov 30 2026",
+   "to": "Sun Dec 06 2026",
+   "phase": "Aerobic conditioning",
+   "step": 8,
+   "V": 55.924636,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.901461,
+    "1600": 314.523353,
+    "3200": 673.300091,
+    "5000": 1086.546459
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:31/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 2×3mi / @ 1:31/400 / 10 mi · tap for splits →",
+    "Easy run / 7:31/mi / Conversational effort / 5 mi",
+    "Fartlek / 14×400m / @ 1:30/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:31/mi / Conversational effort / 5 mi",
+    "Long run / 9 mi @ 7:31/mi / Steady aerobic effort / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:31/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:31/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1096.762021|0|steady aerobic|t|+1 rep"
+      ]
+     },
+     "page": "5135c99d1b1640df"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:31/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Thu | q | Fartlek | 14×400m | @ 1:30/400 | 8",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "14|400|89.530556|33|surge|cv|+4 reps, −27s rest"
+      ]
+     },
+     "page": "600e2ebdec1ac363"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:31/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi @ 7:31/mi | Steady aerobic effort | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Dec 07 2026",
+   "to": "Sun Dec 13 2026",
+   "phase": "Aerobic conditioning",
+   "step": 9,
+   "V": 56.075538,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.628893,
+    "1600": 313.76966,
+    "3200": 671.704856,
+    "5000": 1084.034574
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:30/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 2×3mi / @ 1:31/400 / 10 mi · tap for splits →",
+    "Easy run / 7:30/mi / Conversational effort / 6 mi",
+    "Fartlek / 14×400m / @ 1:29/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:30/mi / Conversational effort / 6 mi",
+    "Long run / 10 mi @ 7:30/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:30/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:31/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1094.368703|0|steady aerobic|t|+1 rep"
+      ]
+     },
+     "page": "c8c295bc0faf7090"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:30/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Fartlek | 14×400m | @ 1:29/400 | 8",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "14|400|89.335165|33|surge|cv|+4 reps, −27s rest"
+      ]
+     },
+     "page": "aa6263493ccf994a"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:30/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:30/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Dec 14 2026",
+   "to": "Sun Dec 20 2026",
+   "phase": "Aerobic conditioning",
+   "step": 10,
+   "V": 56.236943,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.33865,
+    "1600": 312.967836,
+    "3200": 670.007359,
+    "5000": 1081.361519
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:29/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 2×3mi / @ 1:31/400 / 10 mi · tap for splits →",
+    "Easy run / 7:29/mi / Conversational effort / 6 mi",
+    "Fartlek / 14×400m / @ 1:29/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:29/mi / Conversational effort / 6 mi",
+    "Long run / 10 mi @ 7:29/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:29/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:31/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1091.821663|0|steady aerobic|t|+1 rep"
+      ]
+     },
+     "page": "3d6e54acee8529b2"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:29/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Fartlek | 14×400m | @ 1:29/400 | 8",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "14|400|89.127228|33|surge|cv|+4 reps, −27s rest"
+      ]
+     },
+     "page": "b04e12e14a36a246"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:29/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:29/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Dec 21 2026",
+   "to": "Sun Dec 27 2026",
+   "phase": "Aerobic conditioning",
+   "step": 11,
+   "V": 56.406667,
+   "mi": 35,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.03488,
+    "1600": 312.129463,
+    "3200": 668.232055,
+    "5000": 1078.565775
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 7:28/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 2×3mi / @ 1:31/400 / 10 mi · tap for splits →",
+    "Easy run / 7:28/mi / Conversational effort / 4 mi",
+    "Easy run / 7:28/mi / Conversational effort / 4 mi",
+    "Rest / Full day off",
+    "Easy run / 7:28/mi / Conversational effort / 4 mi",
+    "Long run / 8 mi @ 7:28/mi / Steady aerobic effort / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:28/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:31/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1089.157547|0|steady aerobic|t|down week — one rep back"
+      ]
+     },
+     "page": "aa8dddc741a2576c"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:28/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:28/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:28/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi @ 7:28/mi | Steady aerobic effort | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Dec 28 2026",
+   "to": "Sun Jan 03 2027",
+   "phase": "Aerobic conditioning",
+   "step": 12,
+   "V": 56.582414,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.721864,
+    "1600": 311.266454,
+    "3200": 666.404121,
+    "5000": 1075.686969
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:27/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 2×3mi / @ 1:31/400 / 10 mi · tap for splits →",
+    "Easy run / 7:27/mi / Conversational effort / 5 mi",
+    "Fartlek / 14×400m / @ 1:29/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:27/mi / Conversational effort / 5 mi",
+    "Long run / 9 mi @ 7:27/mi / Steady aerobic effort / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:27/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:31/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1086.414091|0|steady aerobic|t|+1 rep"
+      ]
+     },
+     "page": "cf52acd6950a6bd8"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:27/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Thu | q | Fartlek | 14×400m | @ 1:29/400 | 8",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "14|400|88.685772|33|surge|cv|+4 reps, −27s rest"
+      ]
+     },
+     "page": "19daa1aede436266"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:27/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi @ 7:27/mi | Steady aerobic effort | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 04 2027",
+   "to": "Sun Jan 10 2027",
+   "phase": "Aerobic conditioning",
+   "step": 13,
+   "V": 56.761809,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.403952,
+    "1600": 310.390858,
+    "3200": 664.549051,
+    "5000": 1072.765236
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:26/mi / Conversational effort / 5 mi",
+    "Aerobic time trial / 2×3mi / @ 1:30/400 / 10 mi · tap for splits →",
+    "Easy run / 7:26/mi / Conversational effort / 6 mi",
+    "Fartlek / 14×400m / @ 1:28/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:26/mi / Conversational effort / 6 mi",
+    "Long run / 10 mi @ 7:26/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:26/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Aerobic time trial | 2×3mi | @ 1:30/400 | 10",
+     "sess": {
+      "name": "Aerobic time trial",
+      "tag": "t",
+      "note": "Sustained aerobic effort. Not a race.",
+      "sets": [
+       "2|4800|1083.629536|0|steady aerobic|t|+1 rep"
+      ]
+     },
+     "page": "e89a66e16978d42c"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:26/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Fartlek | 14×400m | @ 1:28/400 | 8",
+     "sess": {
+      "name": "Fartlek",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "14|400|88.458456|33|surge|cv|+4 reps, −27s rest"
+      ]
+     },
+     "page": "1bff8b948a4bb3d3"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:26/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:26/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 11 2027",
+   "to": "Sun Jan 17 2027",
+   "phase": "Hill resistance",
+   "step": 0,
+   "V": 56.942425,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.085495,
+    "1600": 309.514688,
+    "3200": 662.69228,
+    "5000": 1069.840629
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:25/mi / Conversational effort / 7 mi",
+    "Hill resistance / 12×200m / @ 1:16/400 / 6 mi · tap for splits →",
+    "Easy run / 7:25/mi / Conversational effort / 7 mi",
+    "Steady state / 4mi / @ 1:29/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:25/mi / Conversational effort / 7 mi",
+    "Long run / 10 mi @ 7:25/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:25/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Tue | q | Hill resistance | 12×200m | @ 1:16/400 | 6",
+     "sess": {
+      "name": "Hill resistance",
+      "tag": "r",
+      "note": "Think springing, not grinding. Builds elastic strength.",
+      "sets": [
+       "12|200|38.063718|120|steep hill|r|baseline"
+      ]
+     },
+     "page": "354bfb9ea88bf42e"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:25/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Thu | q | Steady state | 4mi | @ 1:29/400 | 8",
+     "sess": {
+      "name": "Steady state",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "1|6400|1427.131246|0|steady|t|baseline"
+      ]
+     },
+     "page": "2c1d5f9af10a7310"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:25/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:25/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 18 2027",
+   "to": "Sun Jan 24 2027",
+   "phase": "Hill resistance",
+   "step": 1,
+   "V": 57.12182,
+   "mi": 35,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 142.770789,
+    "1600": 308.649744,
+    "3200": 660.858824,
+    "5000": 1066.952549
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 7:24/mi / Conversational effort / 5 mi",
+    "Hill resistance / 11×200m / @ 1:16/400 / 5 mi · tap for splits →",
+    "Easy run / 7:24/mi / Conversational effort / 5 mi",
+    "Easy run / 7:24/mi / Conversational effort / 6 mi",
+    "Rest / Full day off",
+    "Easy run / 7:24/mi / Conversational effort / 6 mi",
+    "Long run / 8 mi @ 7:24/mi / Steady aerobic effort / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:24/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Hill resistance | 11×200m | @ 1:16/400 | 5",
+     "sess": {
+      "name": "Hill resistance",
+      "tag": "r",
+      "note": "Think springing, not grinding. Builds elastic strength.",
+      "sets": [
+       "11|200|37.966929|120|steep hill|r|down week — one rep back"
+      ]
+     },
+     "page": "25fce69a620f3e4b"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:24/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:24/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:24/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi @ 7:24/mi | Steady aerobic effort | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 25 2027",
+   "to": "Sun Jan 31 2027",
+   "phase": "Hill resistance",
+   "step": 2,
+   "V": 57.297568,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": "Opener 2027-01-30 C",
+   "goal": {
+    "800": 142.464013,
+    "1600": 307.807462,
+    "3200": 659.072954,
+    "5000": 1064.139236
+   },
+   "warn": "0fb87edcca47b3e1",
+   "cards": [
+    "Easy run / 7:23/mi / Conversational effort / 4 mi",
+    "Hill resistance / 13×200m / @ 1:16/400 / 6 mi · tap for splits →",
+    "Easy run / 7:23/mi / Conversational effort / 4 mi",
+    "Steady state / 2×4mi / @ 1:29/400 / 12 mi · tap for splits →",
+    "Rest / Full day off",
+    "Opener — 1600m / C race · train through / Goal 5:08 / 7 mi · tap for splits →",
+    "Long run / 9 mi @ 7:23/mi / Steady aerobic effort / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:23/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Tue | q | Hill resistance | 13×200m | @ 1:16/400 | 6",
+     "sess": {
+      "name": "Hill resistance",
+      "tag": "r",
+      "note": "Think springing, not grinding. Builds elastic strength.",
+      "sets": [
+       "13|200|37.872645|106|steep hill|r|+1 rep, −14s rest"
+      ]
+     },
+     "page": "2de1cc2361cf1531"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:23/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Thu | q | Steady state | 2×4mi | @ 1:29/400 | 12",
+     "sess": {
+      "name": "Steady state",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|6400|1419.955402|0|steady|t|+1 rep"
+      ]
+     },
+     "page": "14b2666d72f8d8a9"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Opener — 1600m | C race · train through | Goal 5:08 | 7",
+     "page": "8bd3a6168ad61d9f"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi @ 7:23/mi | Steady aerobic effort | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 01 2027",
+   "to": "Sun Feb 07 2027",
+   "phase": "Hill resistance",
+   "step": 3,
+   "V": 57.467291,
+   "mi": 44,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 142.16918,
+    "1600": 306.998779,
+    "3200": 657.357902,
+    "5000": 1061.437303
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:22/mi / Conversational effort / 6 mi",
+    "Hill resistance / 13×200m / @ 1:16/400 / 6 mi · tap for splits →",
+    "Easy run / 7:22/mi / Conversational effort / 5 mi",
+    "Steady state / 2×4mi / @ 1:29/400 / 12 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:22/mi / Conversational effort / 5 mi",
+    "Long run / 10 mi @ 7:22/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:22/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Tue | q | Hill resistance | 13×200m | @ 1:16/400 | 6",
+     "sess": {
+      "name": "Hill resistance",
+      "tag": "r",
+      "note": "Think springing, not grinding. Builds elastic strength.",
+      "sets": [
+       "13|200|37.782094|98|steep hill|r|+1 rep, −22s rest"
+      ]
+     },
+     "page": "2e893366886674c4"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:22/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Thu | q | Steady state | 2×4mi | @ 1:29/400 | 12",
+     "sess": {
+      "name": "Steady state",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|6400|1416.554375|0|steady|t|+1 rep"
+      ]
+     },
+     "page": "be6beefa8d01b6de"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:22/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:22/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 08 2027",
+   "to": "Sun Feb 14 2027",
+   "phase": "Hill resistance",
+   "step": 4,
+   "V": 57.628696,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 141.890091,
+    "1600": 306.234008,
+    "3200": 655.735599,
+    "5000": 1058.881325
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:21/mi / Conversational effort / 5 mi",
+    "Hill resistance / 14×200m / @ 1:15/400 / 6 mi · tap for splits →",
+    "Easy run / 7:21/mi / Conversational effort / 6 mi",
+    "Steady state / 2×4mi / @ 1:28/400 / 12 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:21/mi / Conversational effort / 6 mi",
+    "Long run / 10 mi @ 7:21/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:21/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Hill resistance | 14×200m | @ 1:15/400 | 6",
+     "sess": {
+      "name": "Hill resistance",
+      "tag": "r",
+      "note": "Think springing, not grinding. Builds elastic strength.",
+      "sets": [
+       "14|200|37.696434|91|steep hill|r|+2 reps, −29s rest"
+      ]
+     },
+     "page": "979bec223113a12e"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:21/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Steady state | 2×4mi | @ 1:28/400 | 12",
+     "sess": {
+      "name": "Steady state",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|6400|1413.336865|0|steady|t|+1 rep"
+      ]
+     },
+     "page": "88e3ada5d0d58a74"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:21/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:21/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 15 2027",
+   "to": "Sun Feb 21 2027",
+   "phase": "Hill resistance",
+   "step": 5,
+   "V": 57.779598,
+   "mi": 35,
+   "down": true,
+   "taper": false,
+   "meet": "Invite 2027-02-20 C",
+   "goal": {
+    "800": 141.630293,
+    "1600": 305.522737,
+    "3200": 654.226452,
+    "5000": 1056.50348
+   },
+   "warn": "738fce900b343fb3",
+   "cards": [
+    "Easy run / 7:20/mi / Conversational effort / 6 mi",
+    "Hill resistance / 11×200m / @ 1:15/400 / 5 mi · tap for splits →",
+    "Easy run / 7:20/mi / Conversational effort / 5 mi",
+    "Easy run / 7:20/mi / Conversational effort / 5 mi",
+    "Rest / Full day off",
+    "Invite — 1600m / C race · train through / Goal 5:06 / 6 mi · tap for splits →",
+    "Long run / 8 mi @ 7:20/mi / Steady aerobic effort / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:20/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Tue | q | Hill resistance | 11×200m | @ 1:15/400 | 5",
+     "sess": {
+      "name": "Hill resistance",
+      "tag": "r",
+      "note": "Think springing, not grinding. Builds elastic strength.",
+      "sets": [
+       "11|200|37.616744|120|steep hill|r|down week — one rep back"
+      ]
+     },
+     "page": "7e5aceb270897f2b"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:20/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:20/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Invite — 1600m | C race · train through | Goal 5:06 | 6",
+     "page": "2e46d3e0e176e40f"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi @ 7:20/mi | Steady aerobic effort | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 22 2027",
+   "to": "Sun Feb 28 2027",
+   "phase": "Anaerobic development",
+   "step": 0,
+   "V": 57.917958,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 141.393044,
+    "1600": 304.873736,
+    "3200": 652.849149,
+    "5000": 1054.333245
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:19/mi / Conversational effort / 7 mi",
+    "Anaerobic development / 6×800m / @ 1:22/400 / 7 mi · tap for splits →",
+    "Easy run / 7:19/mi / Conversational effort / 8 mi",
+    "Time trial / 1200m / @ 1:17/400 / 5 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:19/mi / Conversational effort / 8 mi",
+    "Long run / 10 mi @ 7:19/mi / Steady aerobic effort / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:19/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Tue | q | Anaerobic development | 6×800m | @ 1:22/400 | 7",
+     "sess": {
+      "name": "Anaerobic development",
+      "tag": "i",
+      "note": "The hardest block of the year. It is supposed to feel like that.",
+      "sets": [
+       "6|800|164.727278|180|@ VO₂max|i|baseline"
+      ]
+     },
+     "page": "2f149d05d3de3845"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:19/mi | Conversational effort | 8"
+    },
+    {
+     "row": "Thu | q | Time trial | 1200m | @ 1:17/400 | 5",
+     "sess": {
+      "name": "Time trial",
+      "tag": "r",
+      "note": "A short time trial to see where your sharpening is at.",
+      "sets": [
+       "1|1200|232.021989|0|time trial|r|baseline"
+      ]
+     },
+     "page": "93ef8c71cfa023ac"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:19/mi | Conversational effort | 8"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi @ 7:19/mi | Steady aerobic effort | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 01 2027",
+   "to": "Sun Mar 07 2027",
+   "phase": "Anaerobic development",
+   "step": 1,
+   "V": 58.041905,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 141.181282,
+    "1600": 304.294888,
+    "3200": 651.620499,
+    "5000": 1052.397142
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:18/mi / Conversational effort / 7 mi",
+    "Anaerobic development / 6×800m / @ 1:22/400 / 7 mi · tap for splits →",
+    "Easy run / 7:18/mi / Conversational effort / 7 mi",
+    "Time trial / 1200m / @ 1:17/400 / 5 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:18/mi / Conversational effort / 7 mi",
+    "Long run / 9 mi @ 7:18/mi / Steady aerobic effort / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:18/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Tue | q | Anaerobic development | 6×800m | @ 1:22/400 | 7",
+     "sess": {
+      "name": "Anaerobic development",
+      "tag": "i",
+      "note": "The hardest block of the year. It is supposed to feel like that.",
+      "sets": [
+       "6|800|164.442214|169|@ VO₂max|i|−11s rest"
+      ]
+     },
+     "page": "87d92d47fbae5cff"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:18/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Thu | q | Time trial | 1200m | @ 1:17/400 | 5",
+     "sess": {
+      "name": "Time trial",
+      "tag": "r",
+      "note": "A short time trial to see where your sharpening is at.",
+      "sets": [
+       "1|1200|231.620991|0|time trial|r|baseline"
+      ]
+     },
+     "page": "264e439fe3917509"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:18/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi @ 7:18/mi | Steady aerobic effort | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 08 2027",
+   "to": "Sun Mar 14 2027",
+   "phase": "Anaerobic development",
+   "step": 2,
+   "V": 58.149761,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 140.997599,
+    "1600": 303.793126,
+    "3200": 650.555297,
+    "5000": 1050.718522
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:17/mi / Conversational effort / 7 mi",
+    "Anaerobic development / 7×800m / @ 1:22/400 / 8 mi · tap for splits →",
+    "Easy run / 7:17/mi / Conversational effort / 6 mi",
+    "Time trial / 2×1200m / @ 1:17/400 / 6 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:17/mi / Conversational effort / 6 mi",
+    "Long run / 9 mi @ 7:17/mi / Steady aerobic effort / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:17/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Tue | q | Anaerobic development | 7×800m | @ 1:22/400 | 8",
+     "sess": {
+      "name": "Anaerobic development",
+      "tag": "i",
+      "note": "The hardest block of the year. It is supposed to feel like that.",
+      "sets": [
+       "7|800|164.195055|158|@ VO₂max|i|+1 rep, −22s rest"
+      ]
+     },
+     "page": "99d9aae594911a36"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:17/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Time trial | 2×1200m | @ 1:17/400 | 6",
+     "sess": {
+      "name": "Time trial",
+      "tag": "r",
+      "note": "A short time trial to see where your sharpening is at.",
+      "sets": [
+       "2|1200|231.27332|0|time trial|r|+1 rep"
+      ]
+     },
+     "page": "c5377891ac7f94de"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:17/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi @ 7:17/mi | Steady aerobic effort | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 15 2027",
+   "to": "Sun Mar 21 2027",
+   "phase": "Anaerobic development",
+   "step": 3,
+   "V": 58.240069,
+   "mi": 33,
+   "down": true,
+   "taper": false,
+   "meet": "Conference 2027-03-20 B",
+   "goal": {
+    "800": 140.844222,
+    "1600": 303.374385,
+    "3200": 649.666221,
+    "5000": 1049.317396
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 7:17/mi / Conversational effort / 5 mi",
+    "Anaerobic development / 5×800m / @ 1:22/400 / 6 mi · tap for splits →",
+    "Easy run / 7:17/mi / Conversational effort / 5 mi",
+    "Easy run / 7:17/mi / Conversational effort / 5 mi",
+    "Rest / Full day off",
+    "Conference — 1600m / B race · mini-taper / Goal 5:03 / 5 mi · tap for splits →",
+    "Long run / 7 mi @ 7:17/mi / Steady aerobic effort / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:17/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Anaerobic development | 5×800m | @ 1:22/400 | 6",
+     "sess": {
+      "name": "Anaerobic development",
+      "tag": "i",
+      "note": "The hardest block of the year. It is supposed to feel like that.",
+      "sets": [
+       "5|800|163.988752|180|@ VO₂max|i|down week — one rep back"
+      ]
+     },
+     "page": "ed4f0668cfd5fa4f"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:17/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:17/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Conference — 1600m | B race · mini-taper | Goal 5:03 | 5",
+     "page": "8410bec57f884bbd"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi @ 7:17/mi | Steady aerobic effort | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 22 2027",
+   "to": "Sun Mar 28 2027",
+   "phase": "Anaerobic development",
+   "step": 4,
+   "V": 58.311608,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 140.722994,
+    "1600": 303.043567,
+    "3200": 648.963745,
+    "5000": 1048.210303
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:16/mi / Conversational effort / 7 mi",
+    "Anaerobic development / 8×800m / @ 1:22/400 / 8 mi · tap for splits →",
+    "Easy run / 7:16/mi / Conversational effort / 6 mi",
+    "Time trial / 2×1200m / @ 1:17/400 / 6 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:16/mi / Conversational effort / 6 mi",
+    "Long run / 9 mi @ 7:16/mi / Steady aerobic effort / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:16/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Tue | q | Anaerobic development | 8×800m | @ 1:22/400 | 8",
+     "sess": {
+      "name": "Anaerobic development",
+      "tag": "i",
+      "note": "The hardest block of the year. It is supposed to feel like that.",
+      "sets": [
+       "8|800|163.82574|137|@ VO₂max|i|+2 reps, −43s rest"
+      ]
+     },
+     "page": "f568706004d39f94"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:16/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Time trial | 2×1200m | @ 1:17/400 | 6",
+     "sess": {
+      "name": "Time trial",
+      "tag": "r",
+      "note": "A short time trial to see where your sharpening is at.",
+      "sets": [
+       "2|1200|230.753825|0|time trial|r|+1 rep"
+      ]
+     },
+     "page": "bfbca00a48392280"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:16/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi @ 7:16/mi | Steady aerobic effort | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 29 2027",
+   "to": "Sun Apr 04 2027",
+   "phase": "Anaerobic development",
+   "step": 5,
+   "V": 58.363409,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 140.635361,
+    "1600": 302.80451,
+    "3200": 648.456077,
+    "5000": 1047.410203
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:16/mi / Conversational effort / 7 mi",
+    "Anaerobic development / 8×800m / @ 1:22/400 / 8 mi · tap for splits →",
+    "Easy run / 7:16/mi / Conversational effort / 6 mi",
+    "Time trial / 2×1200m / @ 1:17/400 / 6 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:16/mi / Conversational effort / 6 mi",
+    "Long run / 9 mi @ 7:16/mi / Steady aerobic effort / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:16/mi | Conversational effort | 7"
+    },
+    {
+     "row": "Tue | q | Anaerobic development | 8×800m | @ 1:22/400 | 8",
+     "sess": {
+      "name": "Anaerobic development",
+      "tag": "i",
+      "note": "The hardest block of the year. It is supposed to feel like that.",
+      "sets": [
+       "8|800|163.70793|126|@ VO₂max|i|+2 reps, −54s rest"
+      ]
+     },
+     "page": "25097023b60e37f3"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:16/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Thu | q | Time trial | 2×1200m | @ 1:17/400 | 6",
+     "sess": {
+      "name": "Time trial",
+      "tag": "r",
+      "note": "A short time trial to see where your sharpening is at.",
+      "sets": [
+       "2|1200|230.58811|0|time trial|r|+1 rep"
+      ]
+     },
+     "page": "a5c26394b472b5c1"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:16/mi | Conversational effort | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi @ 7:16/mi | Steady aerobic effort | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 05 2027",
+   "to": "Sun Apr 11 2027",
+   "phase": "Coordination & peak",
+   "step": 0,
+   "V": 58.394773,
+   "mi": 31,
+   "down": false,
+   "taper": true,
+   "meet": "State 2027-04-10 A",
+   "goal": {
+    "800": 140.582364,
+    "1600": 302.65997,
+    "3200": 648.149109,
+    "5000": 1046.926406
+   },
+   "warn": "cce683d44a54555d",
+   "cards": [
+    "Easy run / 7:16/mi / Conversational effort / 5 mi",
+    "Coordination / 4×200m / @ 1:17/400 / 4 mi · tap for splits →",
+    "Easy run / 7:16/mi / Conversational effort / 5 mi",
+    "Easy run / 7:16/mi / Conversational effort / 5 mi",
+    "Rest / Full day off",
+    "State — 1600m / Championship / Goal 5:03 / 5 mi · tap for splits →",
+    "Long run / 7 mi @ 7:16/mi / Steady aerobic effort / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:16/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Tue | q | Coordination | 4×200m | @ 1:17/400 | 4",
+     "sess": {
+      "name": "Coordination",
+      "tag": "r",
+      "note": "Alternate fast and float. Sharpening, not stressing.",
+      "sets": [
+       "4|200|38.414651|180|fast/relaxed|r|taper — volume cut"
+      ]
+     },
+     "page": "2605b3b4598cbd58"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:16/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:16/mi | Conversational effort | 5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | State — 1600m | Championship | Goal 5:03 | 5",
+     "page": "8940b8af7350bcaf"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi @ 7:16/mi | Steady aerobic effort | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 12 2027",
+   "to": "Sun Apr 18 2027",
+   "phase": "Coordination & peak",
+   "step": 1,
+   "V": 58.405275,
+   "mi": 23,
+   "down": false,
+   "taper": true,
+   "meet": null,
+   "goal": {
+    "800": 140.564628,
+    "1600": 302.611605,
+    "3200": 648.046392,
+    "5000": 1046.764517
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:16/mi / Conversational effort / 3 mi",
+    "Coordination / 4×200m / @ 1:17/400 / 3 mi · tap for splits →",
+    "Easy run / 7:16/mi / Conversational effort / 4 mi",
+    "Easy run / 7:16/mi / Conversational effort / 4 mi",
+    "Rest / Full day off",
+    "Easy run / 7:16/mi / Conversational effort / 4 mi",
+    "Long run / 5 mi @ 7:16/mi / Steady aerobic effort / 5 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:16/mi | Conversational effort | 3"
+    },
+    {
+     "row": "Tue | q | Coordination | 4×200m | @ 1:17/400 | 3",
+     "sess": {
+      "name": "Coordination",
+      "tag": "r",
+      "note": "Alternate fast and float. Sharpening, not stressing.",
+      "sets": [
+       "4|200|38.409063|180|fast/relaxed|r|taper — volume cut"
+      ]
+     },
+     "page": "6e3319068ae84081"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:16/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:16/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:16/mi | Conversational effort | 4"
+    },
+    {
+     "row": "Sun | long | Long run | 5 mi @ 7:16/mi | Steady aerobic effort | 5"
+    }
+   ]
+  }
+ ]
+}

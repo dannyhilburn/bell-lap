@@ -1,0 +1,1047 @@
+{
+ "headline": [
+  "15-week season → State",
+  "Daniels VDOT · 1600m primary · 6 days/week · peak 45 mi",
+  "VDOT55.3→57.8Weeks151600m wk 15:181600m target5:06Projected gain−0:12Peak volume45 mi",
+  "VDOT 55.3 → 57.8 projected by championship (+2.5), seeded from 3200m in 11:20. Week-1 equivalents: 800 2:26 · 1600 5:18 · 3200 11:20 · 5K 18:17."
+ ],
+ "season": {
+  "V0": 55.29896,
+  "Vend": 57.754717,
+  "gain": 2.455758,
+  "nw": 15,
+  "est800": 146.044228,
+  "ASR": 2.240499
+ },
+ "html": {
+  "paces": "102e521d6b84d4da",
+  "hrbox": "2c815d5c64e9064e",
+  "asrbox": "0d84c15644859bf5",
+  "phasebar": "0e6ff2e3b291e3db"
+ },
+ "weekRows": [
+  "1 Jan 4 Base Aerobic volume, strides, durabilityphase reset 55.3T 6:19 5:18 32",
+  "2 Jan 11 Base Aerobic volume, strides, durabilitystep 2 55.3T 6:18 5:18 35",
+  "3 Jan 18 Base Aerobic volume, strides, durabilitystep 3 55.4T 6:18 5:17 37",
+  "4 Jan 25 Base Aerobic volume, strides, durabilitydeload 55.6T 6:17 5:16 31 C Opener",
+  "5 Feb 1 Repetition Support system — strength / sub-T / CVphase reset 55.8T 6:16 5:15 43",
+  "6 Feb 8 Repetition Support system — strength / sub-T / CVstep 2 56.0T 6:15 5:14 45",
+  "7 Feb 15 Repetition Support system — strength / sub-T / CVstep 3 56.3T 6:13 5:13 45 C Invite",
+  "8 Feb 22 Repetition Support system — strength / sub-T / CVdeload 56.5T 6:12 5:12 35",
+  "9 Mar 1 Interval Event-specific intensityphase reset 56.8T 6:10 5:10 42",
+  "10 Mar 8 Interval Event-specific intensitystep 2 57.1T 6:09 5:09 42",
+  "11 Mar 15 Interval Event-specific intensitystep 3 57.3T 6:08 5:08 42 B Conference",
+  "12 Mar 22 Interval Event-specific intensitydeload 57.5T 6:07 5:07 33",
+  "13 Mar 29 Interval Event-specific intensitystep 5 57.6T 6:06 5:06 42",
+  "14 Apr 5 Sharpen & peak Sharpen, taper, racetaper 57.7T 6:06 5:06 31 A State",
+  "15 Apr 12 Sharpen & peak Sharpen, taper, racetaper 57.8T 6:05 5:06 23"
+ ],
+ "weeks": [
+  {
+   "from": "Mon Jan 04 2027",
+   "to": "Sun Jan 10 2027",
+   "phase": "Base · E + strides",
+   "step": 0,
+   "V": 55.29896,
+   "mi": 32,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 146.044228,
+    "1600": 317.690657,
+    "3200": 680,
+    "5000": 1097.094843
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:13–9:30/mi / 122–139 bpm / 5 mi",
+    "Easy + strides / 8×100m / @ 1:20/400 / 4 mi · tap for splits →",
+    "Easy run / 8:13–9:30/mi / 122–139 bpm / 5 mi",
+    "Threshold intro / 3×1mi / @ 1:34/400 / 6 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:13–9:30/mi / 122–139 bpm / 5 mi",
+    "Long run / 7 mi · open 8:49, close 9:47 / Hold ≤ 139 bpm — pace decays, that's the point / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:13–9:30/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Easy + strides | 8×100m | @ 1:20/400 | 4",
+     "sess": {
+      "name": "Easy + strides",
+      "tag": "r",
+      "note": "Strides are form work, not a workout. Fast and relaxed.",
+      "sets": [
+       "8|100|20.073195|60|strides|r|baseline"
+      ]
+     },
+     "page": "504dac3346b87aa7"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:13–9:30/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | q | Threshold intro | 3×1mi | @ 1:34/400 | 6",
+     "sess": {
+      "name": "Threshold intro",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "3|1600|376.315716|60|threshold|t|baseline"
+      ]
+     },
+     "page": "18299323579f8e8e"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:13–9:30/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi · open 8:49, close 9:47 | Hold ≤ 139 bpm — pace decays, that's the point | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 11 2027",
+   "to": "Sun Jan 17 2027",
+   "phase": "Base · E + strides",
+   "step": 1,
+   "V": 55.329745,
+   "mi": 35,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.987519,
+    "1600": 317.533199,
+    "3200": 679.667071,
+    "5000": 1096.570729
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:13–9:30/mi / 122–139 bpm / 6 mi",
+    "Easy + strides / 8×100m / @ 1:20/400 / 4 mi · tap for splits →",
+    "Easy run / 8:13–9:30/mi / 122–139 bpm / 5 mi",
+    "Threshold intro / 3×1mi / @ 1:34/400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:13–9:30/mi / 122–139 bpm / 5 mi",
+    "Long run / 8 mi · open 8:49, close 9:47 / Hold ≤ 139 bpm — pace decays, that's the point / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:13–9:30/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Tue | q | Easy + strides | 8×100m | @ 1:20/400 | 4",
+     "sess": {
+      "name": "Easy + strides",
+      "tag": "r",
+      "note": "Strides are form work, not a workout. Fast and relaxed.",
+      "sets": [
+       "8|100|20.06415|56|strides|r|−4s rest"
+      ]
+     },
+     "page": "15c85337a9a762f6"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:13–9:30/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | q | Threshold intro | 3×1mi | @ 1:34/400 | 7",
+     "sess": {
+      "name": "Threshold intro",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "3|1600|376.145975|56|threshold|t|−4s rest"
+      ]
+     },
+     "page": "eb993d39f68b6241"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:13–9:30/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi · open 8:49, close 9:47 | Hold ≤ 139 bpm — pace decays, that's the point | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 18 2027",
+   "to": "Sun Jan 24 2027",
+   "phase": "Base · E + strides",
+   "step": 2,
+   "V": 55.420558,
+   "mi": 37,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.820525,
+    "1600": 317.069702,
+    "3200": 678.686965,
+    "5000": 1095.027767
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:12–9:29/mi / 122–139 bpm / 5 mi",
+    "Easy + strides / 9×100m / @ 1:20/400 / 4 mi · tap for splits →",
+    "Easy run / 8:12–9:29/mi / 122–139 bpm / 6 mi",
+    "Threshold intro / 4×1mi / @ 1:34/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:12–9:29/mi / 122–139 bpm / 6 mi",
+    "Long run / 8 mi · open 8:48, close 9:46 / Hold ≤ 139 bpm — pace decays, that's the point / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:12–9:29/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Easy + strides | 9×100m | @ 1:20/400 | 4",
+     "sess": {
+      "name": "Easy + strides",
+      "tag": "r",
+      "note": "Strides are form work, not a workout. Fast and relaxed.",
+      "sets": [
+       "9|100|20.03752|53|strides|r|+1 rep, −7s rest"
+      ]
+     },
+     "page": "48381561009d3e33"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:12–9:29/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | Threshold intro | 4×1mi | @ 1:34/400 | 8",
+     "sess": {
+      "name": "Threshold intro",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "4|1600|375.646256|53|threshold|t|+1 rep, −7s rest"
+      ]
+     },
+     "page": "966dfb2bbd09397f"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:12–9:29/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi · open 8:48, close 9:46 | Hold ≤ 139 bpm — pace decays, that's the point | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 25 2027",
+   "to": "Sun Jan 31 2027",
+   "phase": "Base · E + strides",
+   "step": 3,
+   "V": 55.566844,
+   "mi": 31,
+   "down": true,
+   "taper": false,
+   "meet": "Opener 2027-01-30 C",
+   "goal": {
+    "800": 145.552438,
+    "1600": 316.326148,
+    "3200": 677.114373,
+    "5000": 1092.551965
+   },
+   "warn": "738fce900b343fb3",
+   "cards": [
+    "Easy run / 8:11–9:28/mi / 122–139 bpm / 5 mi",
+    "Easy + strides / 7×100m / @ 1:20/400 / 4 mi · tap for splits →",
+    "Easy run / 8:11–9:28/mi / 122–139 bpm / 5 mi",
+    "Easy run / 8:11–9:28/mi / 122–139 bpm / 5 mi",
+    "Rest / Full day off",
+    "Opener — 1600m / C race · train through / Goal 5:16 / 5 mi · tap for splits →",
+    "Long run / 7 mi · open 8:47, close 9:45 / Hold ≤ 139 bpm — pace decays, that's the point / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:11–9:28/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Easy + strides | 7×100m | @ 1:20/400 | 4",
+     "sess": {
+      "name": "Easy + strides",
+      "tag": "r",
+      "note": "Strides are form work, not a workout. Fast and relaxed.",
+      "sets": [
+       "7|100|19.994791|60|strides|r|down week — one rep back"
+      ]
+     },
+     "page": "51f91ba1ed4afa62"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:11–9:28/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 8:11–9:28/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Opener — 1600m | C race · train through | Goal 5:16 | 5",
+     "page": "63fce917185af9fb"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi · open 8:47, close 9:45 | Hold ≤ 139 bpm — pace decays, that's the point | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 01 2027",
+   "to": "Sun Feb 07 2027",
+   "phase": "Repetition · economy",
+   "step": 0,
+   "V": 55.761269,
+   "mi": 43,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.19787,
+    "1600": 315.343738,
+    "3200": 675.036081,
+    "5000": 1089.27983
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:10–9:26/mi / 122–139 bpm / 6 mi",
+    "R — economy / 8×400m / @ 1:20/400 / 6 mi · tap for splits →",
+    "Easy run / 8:10–9:26/mi / 122–139 bpm / 7 mi",
+    "T — threshold / 4×1mi / @ 1:33/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:10–9:26/mi / 122–139 bpm / 7 mi",
+    "Long run / 9 mi · open 8:45, close 9:44 / Hold ≤ 139 bpm — pace decays, that's the point / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:10–9:26/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Tue | q | R — economy | 8×400m | @ 1:20/400 | 6",
+     "sess": {
+      "name": "R — economy",
+      "tag": "r",
+      "note": "Full recovery between reps. Quality over accumulation.",
+      "sets": [
+       "8|400|79.753269|180|R pace|r|baseline"
+      ]
+     },
+     "page": "bd76766f016566ed"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:10–9:26/mi | 122–139 bpm | 7"
+    },
+    {
+     "row": "Thu | q | T — threshold | 4×1mi | @ 1:33/400 | 8",
+     "sess": {
+      "name": "T — threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "4|1600|373.784511|60|threshold|t|baseline"
+      ]
+     },
+     "page": "e1034255812a9509"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:10–9:26/mi | 122–139 bpm | 7"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · open 8:45, close 9:44 | Hold ≤ 139 bpm — pace decays, that's the point | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 08 2027",
+   "to": "Sun Feb 14 2027",
+   "phase": "Repetition · economy",
+   "step": 1,
+   "V": 55.994082,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.775878,
+    "1600": 314.176013,
+    "3200": 672.56497,
+    "5000": 1085.388942
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:09–9:24/mi / 122–139 bpm / 7 mi",
+    "R — economy / 8×400m / @ 1:19/400 / 6 mi · tap for splits →",
+    "Easy run / 8:09–9:24/mi / 122–139 bpm / 7 mi",
+    "T — threshold / 4×1mi / @ 1:33/400 / 8 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:09–9:24/mi / 122–139 bpm / 7 mi",
+    "Long run / 10 mi · open 8:44, close 9:42 / Hold ≤ 139 bpm — pace decays, that's the point / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:09–9:24/mi | 122–139 bpm | 7"
+    },
+    {
+     "row": "Tue | q | R — economy | 8×400m | @ 1:19/400 | 6",
+     "sess": {
+      "name": "R — economy",
+      "tag": "r",
+      "note": "Full recovery between reps. Quality over accumulation.",
+      "sets": [
+       "8|400|79.484659|169|R pace|r|−11s rest"
+      ]
+     },
+     "page": "95787f79da8bc570"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:09–9:24/mi | 122–139 bpm | 7"
+    },
+    {
+     "row": "Thu | q | T — threshold | 4×1mi | @ 1:33/400 | 8",
+     "sess": {
+      "name": "T — threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "4|1600|372.524114|56|threshold|t|−4s rest"
+      ]
+     },
+     "page": "7b5d63cf02478030"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:09–9:24/mi | 122–139 bpm | 7"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi · open 8:44, close 9:42 | Hold ≤ 139 bpm — pace decays, that's the point | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 15 2027",
+   "to": "Sun Feb 21 2027",
+   "phase": "Repetition · economy",
+   "step": 2,
+   "V": 56.25361,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": "Invite 2027-02-20 C",
+   "goal": {
+    "800": 144.308755,
+    "1600": 312.885292,
+    "3200": 669.832586,
+    "5000": 1081.086294
+   },
+   "warn": "0fb87edcca47b3e1",
+   "cards": [
+    "Easy run / 8:07–9:23/mi / 122–139 bpm / 6 mi",
+    "R — economy / 9×400m / @ 1:19/400 / 7 mi · tap for splits →",
+    "Easy run / 8:07–9:23/mi / 122–139 bpm / 6 mi",
+    "T — threshold / 5×1mi / @ 1:33/400 / 9 mi · tap for splits →",
+    "Rest / Full day off",
+    "Invite — 1600m / C race · train through / Goal 5:13 / 7 mi · tap for splits →",
+    "Long run / 10 mi · open 8:42, close 9:40 / Hold ≤ 139 bpm — pace decays, that's the point / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:07–9:23/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Tue | q | R — economy | 9×400m | @ 1:19/400 | 7",
+     "sess": {
+      "name": "R — economy",
+      "tag": "r",
+      "note": "Full recovery between reps. Quality over accumulation.",
+      "sets": [
+       "9|400|79.187621|158|R pace|r|+1 rep, −22s rest"
+      ]
+     },
+     "page": "d9e647f29cdd0a12"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:07–9:23/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | T — threshold | 5×1mi | @ 1:33/400 | 9",
+     "sess": {
+      "name": "T — threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "5|1600|371.130198|53|threshold|t|+1 rep, −7s rest"
+      ]
+     },
+     "page": "799d506e84b9c3c0"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Invite — 1600m | C race · train through | Goal 5:13 | 7",
+     "page": "5ca6bcac6adb5732"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi · open 8:42, close 9:40 | Hold ≤ 139 bpm — pace decays, that's the point | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 22 2027",
+   "to": "Sun Feb 28 2027",
+   "phase": "Repetition · economy",
+   "step": 3,
+   "V": 56.526838,
+   "mi": 35,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.820679,
+    "1600": 311.538798,
+    "3200": 666.981022,
+    "5000": 1076.595548
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 8:05–9:20/mi / 122–139 bpm / 5 mi",
+    "R — economy / 7×400m / @ 1:19/400 / 5 mi · tap for splits →",
+    "Easy run / 8:05–9:20/mi / 122–139 bpm / 5 mi",
+    "Easy run / 8:05–9:20/mi / 122–139 bpm / 6 mi",
+    "Rest / Full day off",
+    "Easy run / 8:05–9:20/mi / 122–139 bpm / 6 mi",
+    "Long run / 8 mi · open 8:40, close 9:38 / Hold ≤ 139 bpm — pace decays, that's the point / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:05–9:20/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | R — economy | 7×400m | @ 1:19/400 | 5",
+     "sess": {
+      "name": "R — economy",
+      "tag": "r",
+      "note": "Full recovery between reps. Quality over accumulation.",
+      "sets": [
+       "7|400|78.877597|180|R pace|r|down week — one rep back"
+      ]
+     },
+     "page": "6312db3850f3e787"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:05–9:20/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 8:05–9:20/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:05–9:20/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi · open 8:40, close 9:38 | Hold ≤ 139 bpm — pace decays, that's the point | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 01 2027",
+   "to": "Sun Mar 07 2027",
+   "phase": "Interval · VO₂max",
+   "step": 0,
+   "V": 56.800067,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.336361,
+    "1600": 310.204819,
+    "3200": 664.154837,
+    "5000": 1072.144325
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:03–9:18/mi / 122–139 bpm / 5 mi",
+    "I — VO₂max / 5×800m / @ 1:24/400 / 7 mi · tap for splits →",
+    "Easy run / 8:03–9:18/mi / 122–139 bpm / 6 mi",
+    "T — threshold / 5×1mi / @ 1:32/400 / 9 mi · tap for splits →",
+    "Rest / Full day off",
+    "R — speed / 8×400m / @ 1:19/400 / 6 mi · tap for splits →",
+    "Long run / 9 mi · open 8:38, close 9:36 / Hold ≤ 139 bpm — pace decays, that's the point / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:03–9:18/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | I — VO₂max | 5×800m | @ 1:24/400 | 7",
+     "sess": {
+      "name": "I — VO₂max",
+      "tag": "i",
+      "note": "Reps of 3–5 minutes give you the most time at VO₂max.",
+      "sets": [
+       "5|800|167.349469|180|@ VO₂max|i|baseline"
+      ]
+     },
+     "page": "714d171bc1a79fe2"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:03–9:18/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | T — threshold | 5×1mi | @ 1:32/400 | 9",
+     "sess": {
+      "name": "T — threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "5|1600|368.232836|60|threshold|t|baseline"
+      ]
+     },
+     "page": "e1db4c82c956dfe7"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | q | R — speed | 8×400m | @ 1:19/400 | 6",
+     "sess": {
+      "name": "R — speed",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "8|400|78.570299|180|R pace|r|baseline"
+      ]
+     },
+     "page": "16b561efc12e0d23"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · open 8:38, close 9:36 | Hold ≤ 139 bpm — pace decays, that's the point | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 08 2027",
+   "to": "Sun Mar 14 2027",
+   "phase": "Interval · VO₂max",
+   "step": 1,
+   "V": 57.059595,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 142.879769,
+    "1600": 308.949163,
+    "3200": 661.493568,
+    "5000": 1067.952427
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:01–9:17/mi / 122–139 bpm / 5 mi",
+    "I — VO₂max / 5×800m / @ 1:23/400 / 7 mi · tap for splits →",
+    "Easy run / 8:01–9:17/mi / 122–139 bpm / 6 mi",
+    "T — threshold / 5×1mi / @ 1:32/400 / 9 mi · tap for splits →",
+    "Rest / Full day off",
+    "R — speed / 8×400m / @ 1:18/400 / 6 mi · tap for splits →",
+    "Long run / 9 mi · open 8:36, close 9:34 / Hold ≤ 139 bpm — pace decays, that's the point / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:01–9:17/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | I — VO₂max | 5×800m | @ 1:23/400 | 7",
+     "sess": {
+      "name": "I — VO₂max",
+      "tag": "i",
+      "note": "Reps of 3–5 minutes give you the most time at VO₂max.",
+      "sets": [
+       "5|800|166.732368|169|@ VO₂max|i|−11s rest"
+      ]
+     },
+     "page": "47e22554c375330c"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:01–9:17/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | T — threshold | 5×1mi | @ 1:32/400 | 9",
+     "sess": {
+      "name": "T — threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "5|1600|366.874371|56|threshold|t|−4s rest"
+      ]
+     },
+     "page": "60b71811e76e0197"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | q | R — speed | 8×400m | @ 1:18/400 | 6",
+     "sess": {
+      "name": "R — speed",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "8|400|78.280903|169|R pace|r|−11s rest"
+      ]
+     },
+     "page": "ad1e86fdacb6fb94"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · open 8:36, close 9:34 | Hold ≤ 139 bpm — pace decays, that's the point | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 15 2027",
+   "to": "Sun Mar 21 2027",
+   "phase": "Interval · VO₂max",
+   "step": 2,
+   "V": 57.292408,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": "Conference 2027-03-20 B",
+   "goal": {
+    "800": 142.472998,
+    "1600": 307.832117,
+    "3200": 659.125236,
+    "5000": 1064.2216
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:00–9:15/mi / 122–139 bpm / 7 mi",
+    "I — VO₂max / 6×800m / @ 1:23/400 / 7 mi · tap for splits →",
+    "Easy run / 8:00–9:15/mi / 122–139 bpm / 6 mi",
+    "Easy run / 8:00–9:15/mi / 122–139 bpm / 6 mi",
+    "Rest / Full day off",
+    "Conference — 1600m / B race · mini-taper / Goal 5:08 / 7 mi · tap for splits →",
+    "Long run / 9 mi · open 8:35, close 9:32 / Hold ≤ 139 bpm — pace decays, that's the point / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:00–9:15/mi | 122–139 bpm | 7"
+    },
+    {
+     "row": "Tue | q | I — VO₂max | 6×800m | @ 1:23/400 | 7",
+     "sess": {
+      "name": "I — VO₂max",
+      "tag": "i",
+      "note": "Reps of 3–5 minutes give you the most time at VO₂max.",
+      "sets": [
+       "6|800|166.183121|158|@ VO₂max|i|+1 rep, −22s rest"
+      ]
+     },
+     "page": "574bdf912236d20b"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:00–9:15/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | easy | Easy run | 8:00–9:15/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Conference — 1600m | B race · mini-taper | Goal 5:08 | 7",
+     "page": "d2b1d4010d108cce"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · open 8:35, close 9:32 | Hold ≤ 139 bpm — pace decays, that's the point | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 22 2027",
+   "to": "Sun Mar 28 2027",
+   "phase": "Interval · VO₂max",
+   "step": 3,
+   "V": 57.486833,
+   "mi": 33,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 142.135324,
+    "1600": 306.905966,
+    "3200": 657.161039,
+    "5000": 1061.12715
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 7:59–9:13/mi / 122–139 bpm / 4 mi",
+    "I — VO₂max / 4×800m / @ 1:23/400 / 5 mi · tap for splits →",
+    "Easy run / 7:59–9:13/mi / 122–139 bpm / 5 mi",
+    "T — threshold / 4×1mi / @ 1:31/400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:59–9:13/mi / 122–139 bpm / 5 mi",
+    "Long run / 7 mi · open 8:33, close 9:30 / Hold ≤ 139 bpm — pace decays, that's the point / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:59–9:13/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Tue | q | I — VO₂max | 4×800m | @ 1:23/400 | 5",
+     "sess": {
+      "name": "I — VO₂max",
+      "tag": "i",
+      "note": "Reps of 3–5 minutes give you the most time at VO₂max.",
+      "sets": [
+       "4|800|165.727546|180|@ VO₂max|i|down week — one rep back"
+      ]
+     },
+     "page": "0d26be21836481b7"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:59–9:13/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | q | T — threshold | 4×1mi | @ 1:31/400 | 7",
+     "sess": {
+      "name": "T — threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "4|1600|364.66222|60|threshold|t|down week — one rep back"
+      ]
+     },
+     "page": "8775fb99e4664765"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:59–9:13/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi · open 8:33, close 9:30 | Hold ≤ 139 bpm — pace decays, that's the point | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 29 2027",
+   "to": "Sun Apr 04 2027",
+   "phase": "Interval · VO₂max",
+   "step": 4,
+   "V": 57.633119,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 141.882461,
+    "1600": 306.213109,
+    "3200": 655.69126,
+    "5000": 1058.811465
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:58–9:12/mi / 122–139 bpm / 4 mi",
+    "I — VO₂max / 6×800m / @ 1:23/400 / 7 mi · tap for splits →",
+    "Easy run / 7:58–9:12/mi / 122–139 bpm / 5 mi",
+    "T — threshold / 6×1mi / @ 1:31/400 / 10 mi · tap for splits →",
+    "Rest / Full day off",
+    "R — speed / 10×400m / @ 1:18/400 / 7 mi · tap for splits →",
+    "Long run / 9 mi · open 8:32, close 9:29 / Hold ≤ 139 bpm — pace decays, that's the point / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:58–9:12/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Tue | q | I — VO₂max | 6×800m | @ 1:23/400 | 7",
+     "sess": {
+      "name": "I — VO₂max",
+      "tag": "i",
+      "note": "Reps of 3–5 minutes give you the most time at VO₂max.",
+      "sets": [
+       "6|800|165.386615|137|@ VO₂max|i|+1 rep, −43s rest"
+      ]
+     },
+     "page": "c9f1e7af78941d4e"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:58–9:12/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | q | T — threshold | 6×1mi | @ 1:31/400 | 10",
+     "sess": {
+      "name": "T — threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "6|1600|363.911597|46|threshold|t|+1 rep, −14s rest"
+      ]
+     },
+     "page": "75bc95c7fd4b2863"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | q | R — speed | 10×400m | @ 1:18/400 | 7",
+     "sess": {
+      "name": "R — speed",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "10|400|77.649832|137|R pace|r|+2 reps, −43s rest"
+      ]
+     },
+     "page": "636edece48c6c63e"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · open 8:32, close 9:29 | Hold ≤ 139 bpm — pace decays, that's the point | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 05 2027",
+   "to": "Sun Apr 11 2027",
+   "phase": "Sharpen & peak",
+   "step": 0,
+   "V": 57.723932,
+   "mi": 31,
+   "down": false,
+   "taper": true,
+   "meet": "State 2027-04-10 A",
+   "goal": {
+    "800": 141.726004,
+    "1600": 305.7847,
+    "3200": 654.782312,
+    "5000": 1057.379322
+   },
+   "warn": "cce683d44a54555d",
+   "cards": [
+    "Easy run / 7:57–9:12/mi / 122–139 bpm / 5 mi",
+    "Race sharpener / 2×300m / @ 1:18/400 / 4 mi · tap for splits →",
+    "Easy run / 7:57–9:12/mi / 122–139 bpm / 5 mi",
+    "Easy run / 7:57–9:12/mi / 122–139 bpm / 5 mi",
+    "Rest / Full day off",
+    "State — 1600m / Championship / Goal 5:06 / 5 mi · tap for splits →",
+    "Long run / 7 mi · open 8:32, close 9:29 / Hold ≤ 139 bpm — pace decays, that's the point / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:57–9:12/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Race sharpener | 2×300m | @ 1:18/400 | 4",
+     "sess": {
+      "name": "Race sharpener",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "2|300|58.163219|240|race pace|r|taper — volume cut"
+      ]
+     },
+     "page": "2a3c8cf152f20fbe"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:57–9:12/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:57–9:12/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | State — 1600m | Championship | Goal 5:06 | 5",
+     "page": "30d6a2d04425378b"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi · open 8:32, close 9:29 | Hold ≤ 139 bpm — pace decays, that's the point | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 12 2027",
+   "to": "Sun Apr 18 2027",
+   "phase": "Sharpen & peak",
+   "step": 1,
+   "V": 57.754717,
+   "mi": 23,
+   "down": false,
+   "taper": true,
+   "meet": null,
+   "goal": {
+    "800": 141.673054,
+    "1600": 305.639766,
+    "3200": 654.474781,
+    "5000": 1056.894762
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:57–9:11/mi / 122–139 bpm / 3 mi",
+    "Race sharpener / 2×300m / @ 1:18/400 / 3 mi · tap for splits →",
+    "Easy run / 7:57–9:11/mi / 122–139 bpm / 4 mi",
+    "Easy run / 7:57–9:11/mi / 122–139 bpm / 4 mi",
+    "Rest / Full day off",
+    "Easy run / 7:57–9:11/mi / 122–139 bpm / 4 mi",
+    "Long run / 5 mi · open 8:31, close 9:28 / Hold ≤ 139 bpm — pace decays, that's the point / 5 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:57–9:11/mi | 122–139 bpm | 3"
+    },
+    {
+     "row": "Tue | q | Race sharpener | 2×300m | @ 1:18/400 | 3",
+     "sess": {
+      "name": "Race sharpener",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "2|300|58.138129|240|race pace|r|taper — volume cut"
+      ]
+     },
+     "page": "ec6f676db8135c6e"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:57–9:11/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:57–9:11/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:57–9:11/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Sun | long | Long run | 5 mi · open 8:31, close 9:28 | Hold ≤ 139 bpm — pace decays, that's the point | 5"
+    }
+   ]
+  }
+ ]
+}
