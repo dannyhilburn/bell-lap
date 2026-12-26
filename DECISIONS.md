@@ -67,6 +67,9 @@ Sources, read 26 Dec 2026: [Firebase plans](https://firebase.google.com/docs/pro
 - **Endurance Mode is labelled for adults.** Marathon and ultra plans are not aimed at high school runners.
 - **Goals in Standard mode compare, they do not steer.** A goal is checked against today's fitness and the plan's projection. Within 2% of the projection counts as a stretch. Workouts and paces ignore it, so an ambitious goal cannot make training too hard.
 - **Plain words on every training screen.** Coaching shorthand such as "E", "CV", "VO₂max" and "VDOT" is spelled out, and small text is larger. Coaching terms stay in How it works. The original plan files changed in wording only: `tests/golden/numbers.json` holds the original dates, miles, reps, paces and rests, and every plan still matches it.
+- **Easy pace now respects a typed threshold pace.** Before, easy came only from the race time and heart rate, so a slower typed threshold left easy pace too fast. Now easy slows by the same percentage. A faster typed threshold never speeds easy up.
+- **Steady pace is no longer typed in.** Only the Norwegian and Double Threshold methods use it. It follows threshold, and its card shows only for those methods. Fast steady sits between threshold and hard interval, and shows only for Lydiard and Tinman.
+- **The easy card shows the middle of the range,** with the range under it. It used to show the fast end. Cool-down jogs show the middle too.
 - **Small extras:** Today card, share a week as text, home screen icon, user guide.
 - **No offline mode.** It needs a service worker, which can leave people on an old version.
 

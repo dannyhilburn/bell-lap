@@ -53,3 +53,11 @@ test('endurance goal gets a live check', async () => {
   for (const [g, want] of [['3:50:00', /8:46 per mile.*supports this/], ['3:36:00', /good day/], ['3:15:00', /Faster than/], ['3:30', /Enter a time/], ['', /Blank uses/]]) { await page.fill('#eGoal', g); assert.match(await page.textContent('#eGoalHint'), want); }
   await page.context().close();
 });
+
+test('the recent race is the first thing Setup asks for, in both modes', async () => {
+  const page = await open(browser, server.url);
+  const first = () => page.evaluate(() => [...document.querySelectorAll('#setup select, #setup input, .card select, .card input')].find(e => e.offsetParent).id);
+  assert.equal(await first(), 'seedD');
+  await page.click('#mode-endurance'); assert.equal(await first(), 'eSeedD');
+  await page.context().close();
+});

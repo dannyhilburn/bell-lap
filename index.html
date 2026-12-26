@@ -222,6 +222,42 @@ body.endurance .end{display:block}
   <p class="hint" style="margin:0 0 14px">New here? <a class="link" href="guide.html">Read the user guide</a>.</p>
 
   <div class="card trk" style="margin-bottom:14px">
+    <h4 style="margin:0 0 3px;font-size:14px">Your fitness</h4>
+    <p class="hint" style="margin:0 0 14px">Two numbers, not one. A distance race tells us your aerobic fitness. A flat sprint tells us your speed. Most training apps only ask for the first one, which is why they're bad at the 800.</p>
+    <div class="three">
+      <div><label>Best recent distance race</label>
+        <select id="seedD"><option value="1600">1600m</option><option value="3200" selected>3200m</option><option value="5000">5000m / 5K XC</option><option value="8000">8000m / 8K XC</option></select>
+      </div>
+      <div><label>Time (mm:ss)</label><input id="seedT" value="11:20" placeholder="11:20">
+        <div class="hint">Recent and honest beats old and flattering.</div></div>
+      <div><label>Flat 200m or 400m PR</label>
+        <div style="display:flex;gap:8px">
+          <select id="spD" style="width:88px"><option value="200">200m</option><option value="400" selected>400m</option></select>
+          <input id="spT" value="57.5" placeholder="57.5">
+        </div>
+        <div class="hint">A rough estimate is fine.</div>
+      </div>
+    </div>
+    <div class="three" style="margin-top:14px">
+      <div><label>Miles per week right now</label><input id="vol" type="number" value="32"></div>
+      <div><label>Most you want to run in a week</label><input id="peak" type="number" value="45">
+        <div class="hint">A hard ceiling, not a target — the plan won't cross it, and won't camp on it either.</div></div>
+      <div><label>Season starts</label><input id="start" type="date"></div>
+    </div>
+    <div style="margin-top:14px;max-width:340px">
+      <label>Longest you want a single session to take</label>
+      <select id="maxSess">
+        <option value="0" selected>No limit</option>
+        <option value="45">45 min</option>
+        <option value="60">60 min</option>
+        <option value="75">75 min</option>
+        <option value="90">90 min</option>
+      </select>
+      <div class="hint">Trims reps — never rest or pace — so a session fits the time you actually have. Warm-up, drills and cool-down are counted in the estimate.</div>
+    </div>
+  </div>
+
+  <div class="card trk" style="margin-bottom:14px">
     <div class="three">
       <div><label>Your main event</label>
         <select id="ev">
@@ -258,55 +294,6 @@ body.endurance .end{display:block}
     </div>
   </div>
 
-  <div class="card trk" style="margin-bottom:14px">
-    <h4 style="margin:0 0 3px;font-size:14px">Your fitness</h4>
-    <p class="hint" style="margin:0 0 14px">Two numbers, not one. A distance race tells us your aerobic fitness. A flat sprint tells us your speed. Most training apps only ask for the first one, which is why they're bad at the 800.</p>
-    <div class="three">
-      <div><label>Best recent distance race</label>
-        <select id="seedD"><option value="1600">1600m</option><option value="3200" selected>3200m</option><option value="5000">5000m / 5K XC</option><option value="8000">8000m / 8K XC</option></select>
-      </div>
-      <div><label>Time (mm:ss)</label><input id="seedT" value="11:20" placeholder="11:20">
-        <div class="hint">Recent and honest beats old and flattering.</div></div>
-      <div><label>Flat 200m or 400m PR</label>
-        <div style="display:flex;gap:8px">
-          <select id="spD" style="width:88px"><option value="200">200m</option><option value="400" selected>400m</option></select>
-          <input id="spT" value="57.5" placeholder="57.5">
-        </div>
-        <div class="hint">A rough estimate is fine.</div>
-      </div>
-    </div>
-    <div class="three" style="margin-top:14px">
-      <div><label>Miles per week right now</label><input id="vol" type="number" value="32"></div>
-      <div><label>Most you want to run in a week</label><input id="peak" type="number" value="45">
-        <div class="hint">A hard ceiling, not a target — the plan won't cross it, and won't camp on it either.</div></div>
-      <div><label>Season starts</label><input id="start" type="date"></div>
-    </div>
-    <div style="margin-top:14px;max-width:340px">
-      <label>Longest you want a single session to take</label>
-      <select id="maxSess">
-        <option value="0" selected>No limit</option>
-        <option value="45">45 min</option>
-        <option value="60">60 min</option>
-        <option value="75">75 min</option>
-        <option value="90">90 min</option>
-      </select>
-      <div class="hint">Trims reps — never rest or pace — so a session fits the time you actually have. Warm-up, drills and cool-down are counted in the estimate.</div>
-    </div>
-  </div>
-
-  <div class="card end" style="margin-bottom:14px">
-    <h4 style="margin:0 0 3px;font-size:14px">Your goal race</h4>
-    <p class="hint" style="margin:0 0 14px">Built for adults with a running base. High school runners should use Standard.</p>
-    <div class="three">
-      <div><label for="eRace">Distance</label><select id="eRace"><option value="10k">10K</option><option value="15k">15K</option><option value="half">Half marathon</option><option value="marathon" selected>Marathon</option><option value="50k">50K</option><option value="50mi">50 mile</option></select></div>
-      <div><label for="eGoal">Goal time (optional)</label><input id="eGoal" placeholder="h:mm:ss">
-        <div class="hint" id="eGoalHint">Blank uses what your recent race supports.</div></div>
-      <div><label for="eStart">Plan starts</label><input id="eStart" type="date"></div>
-    </div>
-    <div id="races" style="margin-top:14px"></div>
-    <button type="button" class="btn ghost" onclick="addRace()">+ Add tune-up race</button>
-  </div>
-
   <div class="card end" style="margin-bottom:14px">
     <h4 style="margin:0 0 14px;font-size:14px">Where you are now</h4>
     <div class="three">
@@ -325,6 +312,19 @@ body.endurance .end{display:block}
       <div><label for="eDay">Long run day</label><select id="eDay"><option value="6" selected>Sunday</option><option value="5">Saturday</option></select>
         <div class="hint">With 5 days, you rest the day after it and two days before it.</div></div>
     </div>
+  </div>
+
+  <div class="card end" style="margin-bottom:14px">
+    <h4 style="margin:0 0 3px;font-size:14px">Your goal race</h4>
+    <p class="hint" style="margin:0 0 14px">Built for adults with a running base. High school runners should use Standard.</p>
+    <div class="three">
+      <div><label for="eRace">Distance</label><select id="eRace"><option value="10k">10K</option><option value="15k">15K</option><option value="half">Half marathon</option><option value="marathon" selected>Marathon</option><option value="50k">50K</option><option value="50mi">50 mile</option></select></div>
+      <div><label for="eGoal">Goal time (optional)</label><input id="eGoal" placeholder="h:mm:ss">
+        <div class="hint" id="eGoalHint">Blank uses what your recent race supports.</div></div>
+      <div><label for="eStart">Plan starts</label><input id="eStart" type="date"></div>
+    </div>
+    <div id="races" style="margin-top:14px"></div>
+    <button type="button" class="btn ghost" onclick="addRace()">+ Add tune-up race</button>
   </div>
 
   <div class="card" style="margin-bottom:14px">
@@ -347,16 +347,16 @@ body.endurance .end{display:block}
 
   <div class="card trk" style="margin-bottom:14px">
     <h4 style="margin:0 0 3px;font-size:14px">Paces you already know</h4>
-    <p class="hint" style="margin:0 0 14px">The paces below get worked out from your race time, which is a decent guess but only a guess. If you already know what you actually hold in a workout, put it here — real beats estimated. Leave blank to use the estimate. Enter per mile (<span class="mono">6:20</span>) or per 400 (<span class="mono">95</span>).</p>
+    <p class="hint" style="margin:0 0 14px">The paces below get worked out from your race time, which is a decent guess but only a guess. If you already know what you actually hold in a workout, put it here — real beats estimated. Leave blank to use the estimate. Threshold matters most: steady pace follows it, and easy pace slows down with it. Enter per mile (<span class="mono">6:20</span>) or per 400 (<span class="mono">95</span>).</p>
     <div class="three">
-      <div><label>Steady pace</label><input id="pSUB" placeholder="estimate"></div>
       <div><label>Threshold pace</label><input id="pT" placeholder="estimate"></div>
       <div><label>Hard interval pace</label><input id="pI" placeholder="estimate"></div>
+      <div><label>Speed pace</label><input id="pR" placeholder="estimate"></div>
     </div>
     <div class="three" style="margin-top:14px">
-      <div><label>Speed pace</label><input id="pR" placeholder="estimate"></div>
       <div><label>Measured</label><select id="pUnit"><option value="mi">per mile</option><option value="400">per 400m</option></select></div>
     </div>
+    <input type="hidden" id="pSUB"><!-- no longer used; kept so seasons saved with it still match -->
     <div id="paceadj" style="margin-top:13px"></div>
   </div>
 
@@ -495,6 +495,7 @@ v800  ≈ v_VO₂max + 0.34 × ASR</pre>
 r        = %HRR(h) / %HRR(LTHR)
 VO₂(h)   = VO₂rest + r × %VO₂R(threshold) × (VDOT − VO₂rest)
 pace(h)  = solve VO₂ equation for v</pre>
+  <p>If you type in your own threshold pace and it is slower than the estimate, easy pace slows by the same percentage. A faster one never speeds easy pace up. The Season page shows the middle of the easy range.</p>
   <p>This is why resting HR matters. Same runner, same threshold, different resting HR:</p>
   <pre>resting 40 → easy 8:05 – 9:13/mi
 resting 48 → easy 8:13 – 9:30/mi
@@ -617,7 +618,9 @@ const wuMiles=mi=>Math.max(1,Math.min(2.2,Math.round(mi*0.05*10)/10));
    prescription can be checked against Daniels' E range of 59-74%.               */
 const K_HR=1.0, CAP_LTHR=0.78, CAP_HRMAX=0.715, VO2REST=3.5, E_LO=0.59, E_HI=0.74;
 
-function hrModel(lthr,hrmax,hrrest,override,V){
+/* slow: 1, or less when the runner's own threshold pace is slower than the estimate.
+   It slows easy pace by the same share, so easy can never overtake the harder paces. */
+function hrModel(lthr,hrmax,hrrest,override,V,slow=1){
   if(!lthr||lthr<=0) return null;
   const vT=vAt(V,PCT.T);
   const fromL=CAP_LTHR*lthr, fromM=hrmax>0?CAP_HRMAX*hrmax:Infinity;
@@ -634,8 +637,8 @@ function hrModel(lthr,hrmax,hrrest,override,V){
   } else {
     vAtHR=h=>vT*(1-K_HR*(1-h/lthr));
   }
-  const vFast=vAtHR(cap), vSlow=vAtHR(floor), vMid=(vFast+vSlow)/2;
-  const pct=vo2(vFast)/V;
+  const pct=vo2(vAtHR(cap))/V;
+  const vFast=vAtHR(cap)*slow, vSlow=vAtHR(floor)*slow, vMid=(vFast+vSlow)/2;
   return {lthr,hrmax:hrmax||0,hrrest:hrrest||0,cap:Math.round(cap),floor:Math.round(floor),
     fromL:Math.round(fromL), fromM:isFinite(fromM)?Math.round(fromM):0,
     source: override>0?'your override':(fromL<=fromM?'78% of your threshold heart rate':'71.5% of your highest heart rate'),
@@ -643,8 +646,9 @@ function hrModel(lthr,hrmax,hrrest,override,V){
     full, vFast, vSlow, vMid, pct,
     flag: pct<E_LO?'low':(pct>E_HI?'high':'ok')};
 }
-function easyV(V,hr){return hr?hr.vFast:vAt(V,PCT.E);}   // ceiling of the easy band
-function easyMid(V,hr){return hr?hr.vMid:vAt(V,PCT.E);}  // mid-band, for duration estimates
+const easySlow=adj=>Math.min(1,(adj&&adj.T)||1);
+function easyV(V,hr,adj){return hr?hr.vFast:vAt(V,PCT.E)*easySlow(adj);}   // ceiling of the easy band
+function easyMid(V,hr,adj){return hr?hr.vMid:vAt(V,PCT.E)*easySlow(adj);}  // middle of the band, the pace to show
 
 /* ============ FITNESS PROGRESSION ============
    A season is not a flat prescription. Projected VDOT rises on an S-curve that
@@ -721,14 +725,14 @@ function drawHR(){
   if(!lthr){box.innerHTML=`<div class="warn"><b>No heart rate set.</b> Without your threshold heart rate the plan falls back to a pace estimate that is usually too fast to be genuinely easy. Easy days are the most commonly botched sessions in any plan, and this one input is what prevents it.</div>`;return;}
   const seedD=end?TUNEUPS[document.getElementById('eSeedD').value].km*1000:+document.getElementById('seedD').value, seedT=parseT(document.getElementById(end?'eSeedT':'seedT').value);
   if(!seedT){box.innerHTML='';return;}
-  const V=vdot(seedD,seedT), h=hrModel(lthr,g('hrmax'),g('hrrest'),g('hrcap'),V);
+  const V=vdot(seedD,seedT), own=end?0:paceV('pT'), h=hrModel(lthr,g('hrmax'),g('hrrest'),g('hrcap'),V,easySlow({T:own/vAt(V,PCT.T)}));
   const vd=vAt(V,PCT.E);
   const flagTxt={low:`<b style="color:var(--accent2)">Below Daniels' easy range (${(E_LO*100)|0}–${(E_HI*100)|0}%).</b> Your cap may be so low it is not driving much adaptation — worth re-checking your threshold heart rate.`,
                  high:`<b style="color:var(--r)">Above Daniels' easy range.</b> This is not actually easy running. Re-check your threshold heart rate.`,
                  ok:`Lands inside Daniels' easy range (${(E_LO*100)|0}–${(E_HI*100)|0}%), so your easy days are genuinely easy.`}[h.flag];
   box.innerHTML=`<div class="note"><b>Easy cap ${h.cap} bpm</b> (${h.source}) · band <span class="mono">${h.floor}–${h.cap} bpm</span>
-    ${h.fromM?`<br><span style="color:var(--faint)">78% of threshold is ${h.fromL} and 71.5% of highest is ${h.fromM}. The lower one is used.</span>`:''}
-    <br><br><b>Easy pace <span class="mono">${perMi(h.vFast)} – ${perMi(h.vSlow)}/mi</span></b>
+    ${h.fromM&&h.source!=='your override'?`<br><span style="color:var(--faint)">78% of threshold is ${h.fromL} and 71.5% of highest is ${h.fromM}. The lower one is used.</span>`:''}
+    <br><br><b>Easy pace <span class="mono">${perMi(h.vFast)} – ${perMi(h.vSlow)}/mi</span></b>, middle <span class="mono">${perMi(h.vMid)}</span>
     &nbsp;<span style="color:var(--faint)">(your race time alone would say ${perMi(vd)}/mi)</span>
     <br><br>This ${h.model}. At that limit you use <b>${(h.pct*100).toFixed(1)}%</b> of your top aerobic effort. ${flagTxt}
     ${h.full?'':'<br><br><b style="color:var(--accent2)">Add your highest and resting heart rate</b> for a better estimate.'}</div>`;
@@ -929,7 +933,7 @@ function buildWeek(wi){
   const dpw=S.dpw, mi=w.vol.mi;
   const hr=w.hr;
   const P={}; for(const k in PCT) P[k]=zoneV(V,k,S.adj);
-  P.E=easyV(V,hr);                                     // HR governor applies to aerobic days
+  P.E=easyV(V,hr,S.adj);                               // HR governor applies to aerobic days
   const wuMi=wuMiles(mi);
   let sess=sessionsFor(w.phase.ph,S.method,ev,V,w,mi,S.adj)
     .map(s=>Object.assign({},s,{sets:progressSets(s.sets,w.step,w.vol.down,w.vol.taper)}));
@@ -1053,6 +1057,9 @@ window.applySettings=function(data){
   drawMethods(); drawMeets(); drawHR(); drawGoals();
 };
 
+// a pace typed on Setup, as speed in metres per minute (0 when blank)
+const paceV=id=>{const s=parseT(document.getElementById(id).value); return s?(document.getElementById('pUnit').value==='mi'?1609.344:400)/(s/60):0;};
+
 /* ============ BUILD ============ */
 /* opts.quiet rebuilds a saved season: no alerts, no change of screen */
 function build(opts){
@@ -1074,19 +1081,22 @@ function build(opts){
   const champ=valid.filter(m=>m.ty==='A').pop()||valid[valid.length-1];
 
   const V=vdot(seedD,seedT);
-  S.hr=hrModel(+g('lthr'),+g('hrmax'),+g('hrrest'),+g('hrcap'),V);
   const spD=+g('spD'), spT=parseT(g('spT'));
   const vVO2=vAt(V,1.0)/60, vMax=spT?spD/spT:0, ASR=vMax-vVO2;
   const est800 = ASR>0 ? 800/(vVO2+0.34*ASR) : equiv(800,V);
 
   // user-supplied paces anchor their zone as a ratio against the derived value
-  const unit=g('pUnit');
-  const toV=v=>{const s=parseT(v); if(!s)return 0; return unit==='mi'?1609.344/(s/60):400/(s/60);};
   S.adj={}; const userPace={};
-  ['SUB','T','I','R'].forEach(k=>{
-    const uv=toV(g('p'+k));
+  ['T','I','R'].forEach(k=>{
+    const uv=paceV('p'+k);
     if(uv>0){S.adj[k]=uv/vAt(V,PCT[k]); userPace[k]=uv;}
   });
+  // paces nobody types follow the ones they sit beside, so the order always holds
+  if(S.adj.T) S.adj.SUB=S.adj.T;
+  if(S.adj.T||S.adj.I){
+    const est=k=>vAt(V,PCT[k]), t=zoneV(V,'T',S.adj), i=zoneV(V,'I',S.adj);
+    S.adj.CV=(t+(i-t)*(est('CV')-est('T'))/(est('I')-est('T')))/est('CV');
+  }
   // PRs
   S.prs={}; ['800','1600','3200','5000'].forEach(e=>{const t=parseT(g('pr'+e)); if(t)S.prs[e]=t;});
 
@@ -1106,7 +1116,7 @@ function build(opts){
     if(i>0&&phases[i].ph!==phases[i-1].ph) phStart=i;      // progression resets each phase
     const Vw=vdotAtWeek(V,gain,i,nw);
     weeks.push({i,ws,we,phase:phases[i],vol:vols[i],meet:mt,V:Vw,step:i-phStart,
-      hr:hrModel(+g('lthr'),+g('hrmax'),+g('hrrest'),+g('hrcap'),Vw)});
+      hr:hrModel(+g('lthr'),+g('hrmax'),+g('hrrest'),+g('hrcap'),Vw,easySlow(S.adj))});
   }
   PLAN={V0:V,V,weeks,champ,nw,est800,ASR,vVO2,vMax,seedD,seedT,gain,tage,userPace,
         Vend:weeks[nw-1].V};
@@ -1145,15 +1155,17 @@ function renderSeason(){
     ['I','Hard interval','var(--i)','About 3200 to 5K race effort.'],
     ['R','Speed','var(--r)','About mile race pace. Fast but relaxed.']];
   const W0=PLAN.weeks[0], WN=PLAN.weeks[PLAN.nw-1];
-  document.getElementById('paces').innerHTML=defs.map(([k,n,c,d])=>{
+  // steady and fast steady only matter to the methods whose workouts use them
+  const used={SUB:['norwegian','double'],CV:['lydiard','tinman']};
+  document.getElementById('paces').innerHTML=defs.filter(([k])=>!used[k]||used[k].includes(S.method)).map(([k,n,c,d])=>{
     const isE=k==='E';
-    const v0=isE?easyV(W0.V,W0.hr):zoneV(W0.V,k,S.adj);
-    const vN=isE?easyV(WN.V,WN.hr):zoneV(WN.V,k,S.adj);
+    const v0=isE?easyMid(W0.V,W0.hr,S.adj):zoneV(W0.V,k,S.adj);
+    const vN=isE?easyMid(WN.V,WN.hr,S.adj):zoneV(WN.V,k,S.adj);
     const user=PLAN.userPace[k]>0;
     const drop=Math.round(secFor(v0,1609.344)-secFor(vN,1609.344));
-    return `<div class="p" style="border-left-color:${c}"><div class="k" style="color:${c}">${n}${user?' <span style="color:var(--accent2)">· yours</span>':''}${isE?' <span style="color:var(--e)">· heart rate</span>':''}</div>
+    return `<div class="p" style="border-left-color:${c}"><div class="k" style="color:${c}">${n}${user?' <span style="color:var(--accent2)">· yours</span>':''}${isE&&W0.hr?' <span style="color:var(--e)">· heart rate</span>':''}</div>
       <div class="v">${perMi(v0)}<span style="font-size:12px;color:var(--faint)">/mi</span></div>
-      <div class="s">→ ${perMi(vN)} by your championship${drop>0?` (${drop}s faster)`:''}</div><div class="d">${d}</div></div>`;}).join('');
+      <div class="s">→ ${perMi(vN)} by your championship${drop>0?` (${drop}s faster)`:''}</div><div class="d">${isE&&W0.hr?`Middle of ${perMi(W0.hr.vFast)}–${perMi(W0.hr.vSlow)}. `:''}${d}</div></div>`;}).join('');
   const nUser=Object.keys(PLAN.userPace).length;
   document.getElementById('paceadj').innerHTML='';
 
@@ -1237,7 +1249,7 @@ function openWorkout(j){
   if(d.steps){openSteps(d,w);return;}
   document.getElementById('s4sub').textContent=`Week ${curWeek+1} · ${d.d} · ${w.phase.name}`;
   const P={}; for(const k in PCT) P[k]=zoneV(V,k,S.adj);
-  P.E=easyV(V,hr);                                     // warm-up / cool-down jog is an aerobic day too
+  P.E=easyV(V,hr,S.adj);                               // warm-up / cool-down jog is an aerobic day too
 
   if(d.type==='race'){
     const gl=weekGoal(S.ev,curWeek), goal=gl.t;
@@ -1317,7 +1329,7 @@ function sessionBlock(s,wu,P,hr,laneLabel){
         <span class="rst">${r.rest?(r.rest>=60?fmt(r.rest):r.rest+'s')+' rest':'—'}</span></div>`).join('')}
     </div>`).join('')}
     <div class="seg"><h5>Cool-down</h5>
-      <div class="rep"><span class="n">1</span><span>${wu.toFixed(1)} mi easy jog</span><span class="tgt">${perMi(P.E)}/mi</span><span class="rst"></span></div></div>
+      <div class="rep"><span class="n">1</span><span>${wu.toFixed(1)} mi easy jog</span><span class="tgt">${hr?perMi(hr.vMid):perMi(P.E)}/mi</span><span class="rst"></span></div></div>
     ${s.note?`<div class="note"><b>Purpose.</b> ${s.note}</div>`:''}
     <div class="note" style="margin-top:11px;border-left-color:var(--r)"><b>When to stop.</b> If a rep falls more than ${s.tag==='r'?'2%':'3%'} off target pace, the workout is over. Grinding out reps once you have fallen off trains the wrong thing and costs you the next session too. Stopping early is the disciplined choice, not the soft one.</div>`;
   return {html,mi:totalM/1609.344,sec};
@@ -1335,7 +1347,7 @@ function go(n){[1,2,3,4,5].forEach(i=>{document.getElementById('s'+i).classList.
   addMeet('Season opener',d(21),'C'); addMeet('Invitational',d(42),'C');
   addMeet('Conference',d(70),'B'); addMeet('State Championship',d(91),'A');
   ['vol','dpw'].forEach(id=>document.getElementById(id).addEventListener('input',drawMethods));
-  ['lthr','hrmax','hrrest','hrcap','seedT','seedD'].forEach(id=>{
+  ['lthr','hrmax','hrrest','hrcap','seedT','seedD','pT','pUnit'].forEach(id=>{
     const el=document.getElementById(id); el.addEventListener('input',drawHR); el.addEventListener('change',drawHR);});
   drawHR();
   document.getElementById('ev').addEventListener('change',e=>{

@@ -3,6 +3,8 @@
 //    pace and rest, hashed week by week. Made from the app as it was BEFORE any
 //    feature work (commit b0a9a61). Nothing regenerates it: a difference means the
 //    training itself changed, which feature or wording work must never do.
+//    One entry was replaced on purpose: extra-own-paces-and-prs, when steady pace
+//    stopped being typed in and began to follow the runner's threshold pace.
 // 2. golden/<scenario>.json: the full output with its wording. After a deliberate
 //    wording change: UPDATE_GOLDEN=1 npm run test:plan
 import test, { before, after } from 'node:test';
