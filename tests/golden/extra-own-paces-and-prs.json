@@ -14,7 +14,7 @@
   "ASR": 2.240499
  },
  "html": {
-  "paces": "9a0b0b5c234fa09d",
+  "paces": "a72dcfd62540fe8f",
   "hrbox": "f93d70d955b10a5e",
   "asrbox": "68aac66ac0c35b11",
   "phasebar": "4d3c96ace592669c"
@@ -123,44 +123,47 @@
    },
    "warn": "e3b0c44298fc1c14",
    "cards": [
+    "Easy run / 7:35/mi / Easy enough to talk / 8 mi",
+    "Steady ladder / 1600-1200-1200-800m / 1:32 per 400 / 7 mi See splits",
     "Easy run / 7:35/mi / Easy enough to talk / 7 mi",
-    "Steady 1000s / 5×1000m / 1:32 per 400 / 8 mi See splits",
-    "Easy run / 7:35/mi / Easy enough to talk / 7 mi",
-    "Hills and strides / 8×200m / 1:12 per 400 / 5 mi See splits",
+    "Hill 150s / 11×150m / 1:12 per 400 / 5 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:35/mi / Easy enough to talk / 7 mi",
     "Long run / 9 mi at 7:35/mi / Easy enough to talk / 9 mi"
    ],
    "days": [
     {
-     "row": "Mon | easy | Easy run | 7:35/mi | Easy enough to talk | 7"
+     "row": "Mon | easy | Easy run | 7:35/mi | Easy enough to talk | 8"
     },
     {
-     "row": "Tue | q | Steady 1000s | 5×1000m | 1:32 per 400 | 8",
+     "row": "Tue | q | Steady ladder | 1600-1200-1200-800m | 1:32 per 400 | 7",
      "sess": {
-      "name": "Steady 1000s",
+      "name": "Steady ladder",
       "tag": "sub",
-      "note": "Should feel comfortably hard. You can talk in short phrases, not sentences.",
+      "note": "The reps change length but the pace stays the same. Do not speed up on the short ones.",
       "sets": [
-       "5|1000|228.866491|56|steady pace|sub|4s less rest"
+       "1|1600|366.186385|90|steady pace|sub|",
+       "1|1200|274.639789|65|steady pace|sub|",
+       "1|1200|274.639789|65|steady pace|sub|",
+       "1|800|183.093193|45|steady pace|sub|"
       ]
      },
-     "page": "fbc4fc5d7dd6486e"
+     "page": "a54efb621a93739c"
     },
     {
      "row": "Wed | easy | Easy run | 7:35/mi | Easy enough to talk | 7"
     },
     {
-     "row": "Thu | q | Hills and strides | 8×200m | 1:12 per 400 | 5",
+     "row": "Thu | q | Hill 150s | 11×150m | 1:12 per 400 | 5",
      "sess": {
-      "name": "Hills and strides",
+      "name": "Hill 150s",
       "tag": "r",
-      "note": "Hills build force while being easier on your legs than flat sprinting.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "8|200|35.924154|85|speed effort, uphill|r|5s less rest"
+       "11|150|26.943116|65|speed effort, uphill|r|"
       ]
      },
-     "page": "cc19e6b28ff1a72e"
+     "page": "c8993fef478a2b47"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -192,9 +195,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:35/mi / Easy enough to talk / 7 mi",
-    "Steady 1000s / 6×1000m / 1:31 per 400 / 8 mi See splits",
+    "Steady 2000s / 3×2000m / 1:31 per 400 / 8 mi See splits",
     "Easy run / 7:35/mi / Easy enough to talk / 8 mi",
-    "Hills and strides / 9×200m / 1:12 per 400 / 6 mi See splits",
+    "Hill 300s / 6×300m / 1:12 per 400 / 6 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:35/mi / Easy enough to talk / 8 mi",
     "Long run / 10 mi at 7:35/mi / Easy enough to talk / 10 mi"
@@ -204,31 +207,31 @@
      "row": "Mon | easy | Easy run | 7:35/mi | Easy enough to talk | 7"
     },
     {
-     "row": "Tue | q | Steady 1000s | 6×1000m | 1:31 per 400 | 8",
+     "row": "Tue | q | Steady 2000s | 3×2000m | 1:31 per 400 | 8",
      "sess": {
-      "name": "Steady 1000s",
+      "name": "Steady 2000s",
       "tag": "sub",
-      "note": "Should feel comfortably hard. You can talk in short phrases, not sentences.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "6|1000|228.530497|53|steady pace|sub|+1 rep, 7s less rest"
+       "3|2000|457.060993|105|steady pace|sub|"
       ]
      },
-     "page": "fe12bfdc73cf1318"
+     "page": "e2855b11bff28213"
     },
     {
      "row": "Wed | easy | Easy run | 7:35/mi | Easy enough to talk | 8"
     },
     {
-     "row": "Thu | q | Hills and strides | 9×200m | 1:12 per 400 | 6",
+     "row": "Thu | q | Hill 300s | 6×300m | 1:12 per 400 | 6",
      "sess": {
-      "name": "Hills and strides",
+      "name": "Hill 300s",
       "tag": "r",
-      "note": "Hills build force while being easier on your legs than flat sprinting.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "9|200|35.871454|79|speed effort, uphill|r|+1 rep, 11s less rest"
+       "6|300|53.807181|120|speed effort, uphill|r|"
       ]
      },
-     "page": "b941a6068c73413c"
+     "page": "c6fbc1eb7cdcbe97"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -260,7 +263,7 @@
    "warn": "4dfd53184b7538cf",
    "cards": [
     "Easy run / 7:34/mi / Easy enough to talk / 6 mi",
-    "Steady 1000s / 4×1000m / 1:31 per 400 / 6 mi See splits",
+    "Steady 1200s / 3×1200m / 1:31 per 400 / 6 mi See splits",
     "Easy run / 7:34/mi / Easy enough to talk / 6 mi",
     "Easy run / 7:34/mi / Easy enough to talk / 6 mi",
     "Rest / Full day off",
@@ -272,16 +275,16 @@
      "row": "Mon | easy | Easy run | 7:34/mi | Easy enough to talk | 6"
     },
     {
-     "row": "Tue | q | Steady 1000s | 4×1000m | 1:31 per 400 | 6",
+     "row": "Tue | q | Steady 1200s | 3×1200m | 1:31 per 400 | 6",
      "sess": {
-      "name": "Steady 1000s",
+      "name": "Steady 1200s",
       "tag": "sub",
-      "note": "Should feel comfortably hard. You can talk in short phrases, not sentences.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "4|1000|227.991557|60|steady pace|sub|easier week, one rep fewer"
+       "3|1200|273.589868|70|steady pace|sub|easier week"
       ]
      },
-     "page": "0fb0429d2a7a7678"
+     "page": "0d260b9b0839bede"
     },
     {
      "row": "Wed | easy | Easy run | 7:34/mi | Easy enough to talk | 6"
@@ -320,7 +323,7 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:32/mi / Easy enough to talk / 8 mi",
-    "Long steady reps / 6×1mi / 1:31 per 400 / 10 mi See splits",
+    "Steady 2-mile reps / 3×2mi / 1:31 per 400 / 10 mi See splits",
     "Easy run / 7:32/mi / Easy enough to talk / 8 mi",
     "Short steady reps / 20×400m / 1:29 per 400 / 9 mi See splits",
     "Rest / Full day off",
@@ -332,16 +335,16 @@
      "row": "Mon | easy | Easy run | 7:32/mi | Easy enough to talk | 8"
     },
     {
-     "row": "Tue | q | Long steady reps | 6×1mi | 1:31 per 400 | 10",
+     "row": "Tue | q | Steady 2-mile reps | 3×2mi | 1:31 per 400 | 10",
      "sess": {
-      "name": "Long steady reps",
+      "name": "Steady 2-mile reps",
       "tag": "sub",
-      "note": "The longest steady workout of your week.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "6|1600|363.647398|60|steady pace|sub|baseline"
+       "3|3200|727.294796|120|steady pace|sub|"
       ]
      },
-     "page": "74067b477c6de636"
+     "page": "ce768f4521c89c0b"
     },
     {
      "row": "Wed | easy | Easy run | 7:32/mi | Easy enough to talk | 8"
@@ -399,9 +402,9 @@
     "Easy run / 7:30/mi / Easy enough to talk / 9 mi",
     "Long steady reps / 6×1mi / 1:31 per 400 / 10 mi See splits",
     "Easy run / 7:30/mi / Easy enough to talk / 9 mi",
-    "Short steady reps / 20×400m / 1:29 per 400 / 9 mi See splits",
+    "Short steady 600s / 13×600m / 1:29 per 400 / 9 mi See splits",
     "Rest / Full day off",
-    "A little speed / 6×400m / 1:13 per 400 / 6 mi See splits",
+    "Speed 300s / 8×300m / 1:13 per 400 / 6 mi See splits",
     "Long run / 12 mi at 7:30/mi / Easy enough to talk / 12 mi"
    ],
    "days": [
@@ -424,31 +427,31 @@
      "row": "Wed | easy | Easy run | 7:30/mi | Easy enough to talk | 9"
     },
     {
-     "row": "Thu | q | Short steady reps | 20×400m | 1:29 per 400 | 9",
+     "row": "Thu | q | Short steady 600s | 13×600m | 1:29 per 400 | 9",
      "sess": {
-      "name": "Short steady reps",
+      "name": "Short steady 600s",
       "tag": "sub",
-      "note": "Short 30s recovery. The short rest is the point. It keeps the effort even.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "20|400|88.797487|28|steady pace|sub|2s less rest"
+       "13|600|133.196231|40|steady pace|sub|"
       ]
      },
-     "page": "a094078c8ffb3267"
+     "page": "9c747d77754069ec"
     },
     {
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | q | A little speed | 6×400m | 1:13 per 400 | 6",
+     "row": "Sat | q | Speed 300s | 8×300m | 1:13 per 400 | 6",
      "sess": {
-      "name": "A little speed",
+      "name": "Speed 300s",
       "tag": "r",
-      "note": "Take full recovery. This is about speed and form, not getting tired.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "6|400|72.506929|169|speed pace|r|11s less rest"
+       "8|300|54.380197|125|speed pace|r|"
       ]
      },
-     "page": "2626d6e068cbbd91"
+     "page": "f59b4019b3af095e"
     },
     {
      "row": "Sun | long | Long run | 12 mi at 7:30/mi | Easy enough to talk | 12"
@@ -473,53 +476,60 @@
    },
    "warn": "d57a7301177ff88b",
    "cards": [
-    "A little speed / 7×400m / 1:12 per 400 / 6 mi See splits",
-    "Long steady reps / 7×1mi / 1:30 per 400 / 11 mi See splits",
+    "Speed ladder / 200-400-400-600-400-400-200-200m / 1:12 per 400 / 6 mi See splits",
+    "Steady 1000s / 11×1000m / 1:30 per 400 / 11 mi See splits",
     "Easy run / 7:29/mi / Easy enough to talk / 7 mi",
-    "Short steady reps / 21×400m / 1:28 per 400 / 10 mi See splits",
+    "Short steady 300s / 28×300m / 1:28 per 400 / 10 mi See splits",
     "Rest / Full day off",
     "Invite, 1600m / C race · part of normal training / Goal 4:50 / 9 mi See splits",
     "Long run / 12 mi at 7:29/mi / Easy enough to talk / 12 mi"
    ],
    "days": [
     {
-     "row": "Mon | q | A little speed | 7×400m | 1:12 per 400 | 6",
+     "row": "Mon | q | Speed ladder | 200-400-400-600-400-400-200-200m | 1:12 per 400 | 6",
      "sess": {
-      "name": "A little speed",
+      "name": "Speed ladder",
       "tag": "r",
-      "note": "Take full recovery. This is about speed and form, not getting tired.",
+      "note": "The reps change length but the pace stays the same. Do not speed up on the short ones.",
       "sets": [
-       "7|400|72.2079|158|speed pace|r|+1 rep, 22s less rest"
+       "1|200|36.10395|80|speed pace|r|",
+       "1|400|72.2079|160|speed pace|r|",
+       "1|400|72.2079|160|speed pace|r|",
+       "1|600|108.31185|235|speed pace|r|",
+       "1|400|72.2079|160|speed pace|r|",
+       "1|400|72.2079|160|speed pace|r|",
+       "1|200|36.10395|80|speed pace|r|",
+       "1|200|36.10395|80|speed pace|r|"
       ]
      },
-     "page": "7a34e63242897aea"
+     "page": "4da42c7747deb7ca"
     },
     {
-     "row": "Tue | q | Long steady reps | 7×1mi | 1:30 per 400 | 11",
+     "row": "Tue | q | Steady 1000s | 11×1000m | 1:30 per 400 | 11",
      "sess": {
-      "name": "Long steady reps",
+      "name": "Steady 1000s",
       "tag": "sub",
-      "note": "The longest steady workout of your week.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "7|1600|360.797909|53|steady pace|sub|+1 rep, 7s less rest"
+       "11|1000|225.498693|35|steady pace|sub|"
       ]
      },
-     "page": "6d30b2e3a1b80402"
+     "page": "04e28d58ce12a14a"
     },
     {
      "row": "Wed | easy | Easy run | 7:29/mi | Easy enough to talk | 7"
     },
     {
-     "row": "Thu | q | Short steady reps | 21×400m | 1:28 per 400 | 10",
+     "row": "Thu | q | Short steady 300s | 28×300m | 1:28 per 400 | 10",
      "sess": {
-      "name": "Short steady reps",
+      "name": "Short steady 300s",
       "tag": "sub",
-      "note": "Short 30s recovery. The short rest is the point. It keeps the effort even.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "21|400|88.43086|26|steady pace|sub|+1 rep, 4s less rest"
+       "28|300|66.323145|20|steady pace|sub|"
       ]
      },
-     "page": "89c87f1316a15b2a"
+     "page": "1b07328613d6eeee"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -552,9 +562,9 @@
    "warn": "518539d244548a15",
    "cards": [
     "Easy run / 7:27/mi / Easy enough to talk / 6 mi",
-    "Long steady reps / 5×1mi / 1:30 per 400 / 9 mi See splits",
+    "Steady ladder / 2000-2000-1600-1200-800-400m / 1:30 per 400 / 9 mi See splits",
     "Easy run / 7:27/mi / Easy enough to talk / 5 mi",
-    "Short steady reps / 19×400m / 1:28 per 400 / 9 mi See splits",
+    "Short steady 800s / 10×800m / 1:28 per 400 / 9 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:27/mi / Easy enough to talk / 5 mi",
     "Long run / 9 mi at 7:27/mi / Easy enough to talk / 9 mi"
@@ -564,31 +574,36 @@
      "row": "Mon | easy | Easy run | 7:27/mi | Easy enough to talk | 6"
     },
     {
-     "row": "Tue | q | Long steady reps | 5×1mi | 1:30 per 400 | 9",
+     "row": "Tue | q | Steady ladder | 2000-2000-1600-1200-800-400m | 1:30 per 400 | 9",
      "sess": {
-      "name": "Long steady reps",
+      "name": "Steady ladder",
       "tag": "sub",
-      "note": "The longest steady workout of your week.",
+      "note": "The reps change length but the pace stays the same. Do not speed up on the short ones.",
       "sets": [
-       "5|1600|359.237868|60|steady pace|sub|easier week, one rep fewer"
+       "1|2000|449.047335|75|steady pace|sub|easier week",
+       "1|2000|449.047335|75|steady pace|sub|",
+       "1|1600|359.237868|60|steady pace|sub|",
+       "1|1200|269.428401|45|steady pace|sub|",
+       "1|800|179.618934|30|steady pace|sub|",
+       "1|400|89.809467|20|steady pace|sub|"
       ]
      },
-     "page": "72222a77d49eae4f"
+     "page": "368b9fa2427849e2"
     },
     {
      "row": "Wed | easy | Easy run | 7:27/mi | Easy enough to talk | 5"
     },
     {
-     "row": "Thu | q | Short steady reps | 19×400m | 1:28 per 400 | 9",
+     "row": "Thu | q | Short steady 800s | 10×800m | 1:28 per 400 | 9",
      "sess": {
-      "name": "Short steady reps",
+      "name": "Short steady 800s",
       "tag": "sub",
-      "note": "Short 30s recovery. The short rest is the point. It keeps the effort even.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "19|400|88.048497|30|steady pace|sub|easier week, one rep fewer"
+       "10|800|176.096994|60|steady pace|sub|easier week"
       ]
      },
-     "page": "ff7d8d222f14878a"
+     "page": "53d8a1273a65bd96"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -624,7 +639,7 @@
     "Easy run / 7:25/mi / Easy enough to talk / 7 mi",
     "Short steady reps / 25×400m / 1:28 per 400 / 11 mi See splits",
     "Rest / Full day off",
-    "Race-speed reps / 5×600m / 1:19 per 400 / 6 mi See splits",
+    "Race-speed reps, 400s / 8×400m / 1:19 per 400 / 6 mi See splits",
     "Long run / 11 mi at 7:25/mi / Easy enough to talk / 11 mi"
    ],
    "days": [
@@ -663,16 +678,16 @@
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | q | Race-speed reps | 5×600m | 1:19 per 400 | 6",
+     "row": "Sat | q | Race-speed reps, 400s | 8×400m | 1:19 per 400 | 6",
      "sess": {
-      "name": "Race-speed reps",
+      "name": "Race-speed reps, 400s",
       "tag": "i",
-      "note": "Stop before your form falls apart.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "5|600|118.2981|180|race pace|r|baseline"
+       "8|400|78.8654|120|race pace|r|"
       ]
      },
-     "page": "e50189bf22c725d6"
+     "page": "fe0194eedb086658"
     },
     {
      "row": "Sun | long | Long run | 11 mi at 7:25/mi | Easy enough to talk | 11"
@@ -698,9 +713,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:23/mi / Easy enough to talk / 7 mi",
-    "Steady reps, fast finish / 4×1mi + 4×400m / 1:29 per 400 / 9 mi See splits",
+    "Steady reps, fast finish / 6×1000m + 4×400m / 1:29 per 400 / 9 mi See splits",
     "Easy run / 7:23/mi / Easy enough to talk / 7 mi",
-    "Short steady reps / 25×400m / 1:27 per 400 / 11 mi See splits",
+    "Short steady 600s / 17×600m / 1:27 per 400 / 11 mi See splits",
     "Rest / Full day off",
     "Race-speed reps / 5×600m / 1:19 per 400 / 6 mi See splits",
     "Long run / 11 mi at 7:23/mi / Easy enough to talk / 11 mi"
@@ -710,32 +725,32 @@
      "row": "Mon | easy | Easy run | 7:23/mi | Easy enough to talk | 7"
     },
     {
-     "row": "Tue | q | Steady reps, fast finish | 4×1mi + 4×400m | 1:29 per 400 | 9",
+     "row": "Tue | q | Steady reps, fast finish | 6×1000m + 4×400m | 1:29 per 400 | 9",
      "sess": {
       "name": "Steady reps, fast finish",
       "tag": "sub",
-      "note": "Steady running first, then fast running on tired legs.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "4|1600|356.238749|56|steady pace|sub|4s less rest",
+       "6|1000|222.649218|35|steady pace|sub|",
        "4|400|78.54493|85|hard interval pace|i|5s less rest"
       ]
      },
-     "page": "9bef0542956ccc79"
+     "page": "a5f0067e1b1796b6"
     },
     {
      "row": "Wed | easy | Easy run | 7:23/mi | Easy enough to talk | 7"
     },
     {
-     "row": "Thu | q | Short steady reps | 25×400m | 1:27 per 400 | 11",
+     "row": "Thu | q | Short steady 600s | 17×600m | 1:27 per 400 | 11",
      "sess": {
-      "name": "Short steady reps",
+      "name": "Short steady 600s",
       "tag": "sub",
-      "note": "A lot of good running without wearing you out.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "25|400|87.313419|28|steady pace|sub|2s less rest"
+       "17|600|130.970128|40|steady pace|sub|"
       ]
      },
-     "page": "cbec144d3ff46c2d"
+     "page": "815b56cfaf29ba30"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -776,7 +791,7 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:21/mi / Easy enough to talk / 7 mi",
-    "Steady reps, fast finish / 5×1mi + 5×400m / 1:29 per 400 / 11 mi See splits",
+    "Steady reps, fast finish / 4×2000m + 5×400m / 1:29 per 400 / 11 mi See splits",
     "Easy run / 7:21/mi / Easy enough to talk / 7 mi",
     "Easy run / 7:21/mi / Easy enough to talk / 7 mi",
     "Rest / Full day off",
@@ -788,17 +803,17 @@
      "row": "Mon | easy | Easy run | 7:21/mi | Easy enough to talk | 7"
     },
     {
-     "row": "Tue | q | Steady reps, fast finish | 5×1mi + 5×400m | 1:29 per 400 | 11",
+     "row": "Tue | q | Steady reps, fast finish | 4×2000m + 5×400m | 1:29 per 400 | 11",
      "sess": {
       "name": "Steady reps, fast finish",
       "tag": "sub",
-      "note": "Steady running first, then fast running on tired legs.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "5|1600|354.945558|53|steady pace|sub|+1 rep, 7s less rest",
+       "4|2000|443.681948|65|steady pace|sub|",
        "5|400|78.259927|79|hard interval pace|i|+1 rep, 11s less rest"
       ]
      },
-     "page": "911231ee1c6724b2"
+     "page": "40a221742b9e8b43"
     },
     {
      "row": "Wed | easy | Easy run | 7:21/mi | Easy enough to talk | 7"
@@ -837,9 +852,9 @@
    "warn": "518539d244548a15",
    "cards": [
     "Easy run / 7:20/mi / Easy enough to talk / 5 mi",
-    "Steady reps, fast finish / 3×1mi + 3×400m / 1:28 per 400 / 8 mi See splits",
+    "Steady reps, fast finish / 4×1200m + 3×400m / 1:28 per 400 / 8 mi See splits",
     "Easy run / 7:20/mi / Easy enough to talk / 4 mi",
-    "Short steady reps / 24×400m / 1:27 per 400 / 10 mi See splits",
+    "Short steady 800s / 12×800m / 1:27 per 400 / 10 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:20/mi / Easy enough to talk / 4 mi",
     "Long run / 9 mi at 7:20/mi / Easy enough to talk / 9 mi"
@@ -849,32 +864,32 @@
      "row": "Mon | easy | Easy run | 7:20/mi | Easy enough to talk | 5"
     },
     {
-     "row": "Tue | q | Steady reps, fast finish | 3×1mi + 3×400m | 1:28 per 400 | 8",
+     "row": "Tue | q | Steady reps, fast finish | 4×1200m + 3×400m | 1:28 per 400 | 8",
      "sess": {
       "name": "Steady reps, fast finish",
       "tag": "sub",
-      "note": "Steady running first, then fast running on tired legs.",
+      "note": "Shorter reps with shorter rest, at the same pace.",
       "sets": [
-       "3|1600|353.873583|60|steady pace|sub|easier week, one rep fewer",
+       "4|1200|265.405188|45|steady pace|sub|easier week",
        "3|400|78.023694|90|hard interval pace|i|easier week, one rep fewer"
       ]
      },
-     "page": "9c4fb4faf88ea563"
+     "page": "2848b05655f11139"
     },
     {
      "row": "Wed | easy | Easy run | 7:20/mi | Easy enough to talk | 4"
     },
     {
-     "row": "Thu | q | Short steady reps | 24×400m | 1:27 per 400 | 10",
+     "row": "Thu | q | Short steady 800s | 12×800m | 1:27 per 400 | 10",
      "sess": {
-      "name": "Short steady reps",
+      "name": "Short steady 800s",
       "tag": "sub",
-      "note": "A lot of good running without wearing you out.",
+      "note": "Longer reps with longer rest, at the same pace.",
       "sets": [
-       "24|400|86.733721|30|steady pace|sub|easier week, one rep fewer"
+       "12|800|173.467443|60|steady pace|sub|easier week"
       ]
      },
-     "page": "51eba342003484f2"
+     "page": "d538a5cb048350bf"
     },
     {
      "row": "Fri | rest |  |  |  | "
