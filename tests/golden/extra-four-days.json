@@ -1,6 +1,6 @@
 {
  "headline": [
-  "15-week season → State",
+  "15 weeks to State",
   "Lydiard Progression · main event 1600m · 4 days a week · up to 45 miles a week",
   "Fitness score55.3→59.0Weeks151600m now5:181600m target5:00Time to drop−0:18Biggest week45 mi",
   "Your fitness score is 55.3, heading for 59.0 by your championship. It comes from your 3200m in 11:20. That is worth about: 800 2:26 · 1600 5:18 · 3200 11:20 · 5K 18:17."
@@ -14,10 +14,10 @@
   "ASR": 2.240499
  },
  "html": {
-  "paces": "48bb979c9479707f",
+  "paces": "d3131dec1a530c11",
   "hrbox": "f93d70d955b10a5e",
   "asrbox": "68aac66ac0c35b11",
-  "phasebar": "30ae5fa2449ee745"
+  "phasebar": "e182a1d0098a86f4"
  },
  "weekRows": [
   "1 Jan 4 Base Easy miles to build your basenew phase 55.3threshold 6:19 5:18 32",
@@ -56,9 +56,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Steady 3 miles / 3mi / 1:32 per 400 / 6 mi · tap for splits →",
+    "Steady 3 miles / 3mi / 1:32 per 400 / 6 mi See splits",
     "Rest / Full day off",
-    "Fartlek / 10×400m / 1:30 per 400 / 6 mi · tap for splits →",
+    "Fartlek / 10×400m / 1:30 per 400 / 6 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:36/mi / Easy enough to talk / 13 mi",
     "Long run / 7 mi at 7:36/mi / Easy enough to talk / 7 mi"
@@ -77,7 +77,7 @@
        "1|4800|1106.81093|0|steady effort|t|baseline"
       ]
      },
-     "page": "d947c437d4b915b7"
+     "page": "efd50c39a82d26b4"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -92,7 +92,7 @@
        "10|400|90.350985|60|fast steady pace|cv|baseline"
       ]
      },
-     "page": "a9700db0c472549e"
+     "page": "a6024360ba861a3b"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -124,9 +124,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Steady 3 miles / 3mi / 1:32 per 400 / 7 mi · tap for splits →",
+    "Steady 3 miles / 3mi / 1:32 per 400 / 7 mi See splits",
     "Rest / Full day off",
-    "Fartlek / 10×400m / 1:30 per 400 / 6 mi · tap for splits →",
+    "Fartlek / 10×400m / 1:30 per 400 / 6 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:35/mi / Easy enough to talk / 14 mi",
     "Long run / 8 mi at 7:35/mi / Easy enough to talk / 8 mi"
@@ -145,7 +145,7 @@
        "1|4800|1106.062262|0|steady effort|t|baseline"
       ]
      },
-     "page": "dc2636185a88a1b2"
+     "page": "518caf4a25dd2b17"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -160,7 +160,7 @@
        "10|400|90.289859|56|fast steady pace|cv|4s less rest"
       ]
      },
-     "page": "a0c06cd391b00750"
+     "page": "1d0b0688d079f875"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -192,9 +192,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Steady 3 miles / 2×3mi / 1:32 per 400 / 10 mi · tap for splits →",
+    "Steady 3 miles / 2×3mi / 1:32 per 400 / 10 mi See splits",
     "Rest / Full day off",
-    "Fartlek / 11×400m / 1:30 per 400 / 7 mi · tap for splits →",
+    "Fartlek / 11×400m / 1:30 per 400 / 7 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:34/mi / Easy enough to talk / 12 mi",
     "Long run / 8 mi at 7:34/mi / Easy enough to talk / 8 mi"
@@ -213,7 +213,7 @@
        "2|4800|1103.860352|0|steady effort|t|+1 rep"
       ]
      },
-     "page": "e22ca9b4a482e219"
+     "page": "017c231bab41c0b2"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -228,7 +228,7 @@
        "11|400|90.110084|53|fast steady pace|cv|+1 rep, 7s less rest"
       ]
      },
-     "page": "10adf84c23496647"
+     "page": "3ec3a22943e403ab"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -257,14 +257,14 @@
     "3200": 675.681167,
     "5000": 1090.2955
    },
-   "warn": "6bb492c9deaae651",
+   "warn": "4dfd53184b7538cf",
    "cards": [
     "Rest / Full day off",
-    "Steady 3 miles / 2×3mi / 1:32 per 400 / 9 mi · tap for splits →",
+    "Steady 3 miles / 2×3mi / 1:32 per 400 / 9 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:33/mi / Easy enough to talk / 10 mi",
     "Rest / Full day off",
-    "Opener — 1600m / C race · part of normal training / Goal 5:16 / 5 mi · tap for splits →",
+    "Opener, 1600m / C race · part of normal training / Goal 5:16 / 5 mi See splits",
     "Long run / 7 mi at 7:33/mi / Easy enough to talk / 7 mi"
    ],
    "days": [
@@ -281,7 +281,7 @@
        "2|4800|1100.333832|0|steady effort|t|easier week, one rep fewer"
       ]
      },
-     "page": "807a8e87c789bc90"
+     "page": "89c1630280a84c5f"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -293,8 +293,8 @@
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | Opener — 1600m | C race · part of normal training | Goal 5:16 | 5",
-     "page": "5961d17b45d71d8f"
+     "row": "Sat | race | Opener, 1600m | C race · part of normal training | Goal 5:16 | 5",
+     "page": "5ab504e0df5ad48a"
     },
     {
      "row": "Sun | long | Long run | 7 mi at 7:33/mi | Easy enough to talk | 7"
@@ -320,9 +320,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Hill repeats / 12×200m / 1:17 per 400 / 6 mi · tap for splits →",
+    "Hill repeats / 12×200m / 1:17 per 400 / 6 mi See splits",
     "Rest / Full day off",
-    "Steady 4 miles / 4mi / 1:30 per 400 / 8 mi · tap for splits →",
+    "Steady 4 miles / 4mi / 1:30 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:31/mi / Easy enough to talk / 20 mi",
     "Long run / 9 mi at 7:31/mi / Easy enough to talk / 9 mi"
@@ -341,7 +341,7 @@
        "12|200|38.585711|120|speed effort, up a steep hill|r|baseline"
       ]
      },
-     "page": "04e7b866a88e0bd5"
+     "page": "d85fa69dfe550be2"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -356,7 +356,7 @@
        "1|6400|1446.730335|0|steady effort|t|baseline"
       ]
      },
-     "page": "5aa813b81905bb87"
+     "page": "8b2aa765a7381592"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -388,9 +388,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Hill repeats / 12×200m / 1:17 per 400 / 6 mi · tap for splits →",
+    "Hill repeats / 12×200m / 1:17 per 400 / 6 mi See splits",
     "Rest / Full day off",
-    "Steady 4 miles / 4mi / 1:30 per 400 / 8 mi · tap for splits →",
+    "Steady 4 miles / 4mi / 1:30 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:29/mi / Easy enough to talk / 21 mi",
     "Long run / 10 mi at 7:29/mi / Easy enough to talk / 10 mi"
@@ -409,7 +409,7 @@
        "12|200|38.391958|113|speed effort, up a steep hill|r|7s less rest"
       ]
      },
-     "page": "415268fa3ee1f3ae"
+     "page": "82dbfd568adbb532"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -424,7 +424,7 @@
        "1|6400|1439.456345|0|steady effort|t|baseline"
       ]
      },
-     "page": "3420187a463ce7c1"
+     "page": "2074a38c327807bc"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -453,14 +453,14 @@
     "3200": 664.86754,
     "5000": 1073.26687
    },
-   "warn": "4d07a2e1e17d8294",
+   "warn": "d57a7301177ff88b",
    "cards": [
     "Rest / Full day off",
-    "Hill repeats / 13×200m / 1:16 per 400 / 6 mi · tap for splits →",
+    "Hill repeats / 13×200m / 1:16 per 400 / 6 mi See splits",
     "Rest / Full day off",
-    "Steady 4 miles / 2×4mi / 1:29 per 400 / 12 mi · tap for splits →",
+    "Steady 4 miles / 2×4mi / 1:29 per 400 / 12 mi See splits",
     "Rest / Full day off",
-    "Invite — 1600m / C race · part of normal training / Goal 5:11 / 7 mi · tap for splits →",
+    "Invite, 1600m / C race · part of normal training / Goal 5:11 / 7 mi See splits",
     "Long run / 10 mi at 7:26/mi / Easy enough to talk / 20 mi"
    ],
    "days": [
@@ -477,7 +477,7 @@
        "13|200|38.178542|106|speed effort, up a steep hill|r|+1 rep, 14s less rest"
       ]
      },
-     "page": "c1ce59f305d4a225"
+     "page": "2b9b393ff00f81c9"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -492,14 +492,14 @@
        "2|6400|1431.443086|0|steady effort|t|+1 rep"
       ]
      },
-     "page": "6e1deb77d10aef64"
+     "page": "95bfc02773f3a299"
     },
     {
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | Invite — 1600m | C race · part of normal training | Goal 5:11 | 7",
-     "page": "9926b0696fb67233"
+     "row": "Sat | race | Invite, 1600m | C race · part of normal training | Goal 5:11 | 7",
+     "page": "4d55f4bc0afdab82"
     },
     {
      "row": "Sun | long | Long run | 10 mi at 7:26/mi | Easy enough to talk | 20"
@@ -525,7 +525,7 @@
    "warn": "518539d244548a15",
    "cards": [
     "Rest / Full day off",
-    "Hill repeats / 11×200m / 1:16 per 400 / 5 mi · tap for splits →",
+    "Hill repeats / 11×200m / 1:16 per 400 / 5 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:24/mi / Easy enough to talk / 11 mi",
     "Rest / Full day off",
@@ -546,7 +546,7 @@
        "11|200|37.956733|120|speed effort, up a steep hill|r|easier week, one rep fewer"
       ]
      },
-     "page": "f12ccde7697ed332"
+     "page": "3239c046af788b3c"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -584,9 +584,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Hard intervals / 6×800m / 1:23 per 400 / 7 mi · tap for splits →",
+    "Hard intervals / 6×800m / 1:23 per 400 / 7 mi See splits",
     "Rest / Full day off",
-    "Time trial / 1200m / 1:18 per 400 / 5 mi · tap for splits →",
+    "Time trial / 1200m / 1:18 per 400 / 5 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:21/mi / Easy enough to talk / 21 mi",
     "Long run / 9 mi at 7:21/mi / Easy enough to talk / 9 mi"
@@ -605,7 +605,7 @@
        "6|800|165.578689|180|hard interval pace|i|baseline"
       ]
      },
-     "page": "be3e6c54278aa0ad"
+     "page": "6e93720de96643e6"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -620,7 +620,7 @@
        "1|1200|233.219697|0|full effort|r|baseline"
       ]
      },
-     "page": "770a06d1c57913f9"
+     "page": "9327f368e289f68d"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -652,9 +652,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Hard intervals / 6×800m / 1:22 per 400 / 7 mi · tap for splits →",
+    "Hard intervals / 6×800m / 1:22 per 400 / 7 mi See splits",
     "Rest / Full day off",
-    "Time trial / 1200m / 1:17 per 400 / 5 mi · tap for splits →",
+    "Time trial / 1200m / 1:17 per 400 / 5 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:19/mi / Easy enough to talk / 21 mi",
     "Long run / 9 mi at 7:19/mi / Easy enough to talk / 9 mi"
@@ -673,7 +673,7 @@
        "6|800|164.676704|169|hard interval pace|i|11s less rest"
       ]
      },
-     "page": "959cece9ba9095a9"
+     "page": "cea278f5d770000f"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -688,7 +688,7 @@
        "1|1200|231.950846|0|full effort|r|baseline"
       ]
      },
-     "page": "ed1e81c0362ef12e"
+     "page": "243986553826fd44"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -720,11 +720,11 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Hard intervals / 7×800m / 1:22 per 400 / 8 mi · tap for splits →",
+    "Hard intervals / 7×800m / 1:22 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:17/mi / Easy enough to talk / 18 mi",
     "Rest / Full day off",
-    "Conference — 1600m / B race · a few lighter days first / Goal 5:03 / 7 mi · tap for splits →",
+    "Conference, 1600m / B race · a few lighter days first / Goal 5:03 / 7 mi See splits",
     "Long run / 9 mi at 7:17/mi / Easy enough to talk / 9 mi"
    ],
    "days": [
@@ -741,7 +741,7 @@
        "7|800|163.876914|158|hard interval pace|i|+1 rep, 22s less rest"
       ]
      },
-     "page": "5414e8f4d0da2753"
+     "page": "4af907f2d869dbf0"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -753,8 +753,8 @@
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | Conference — 1600m | B race · a few lighter days first | Goal 5:03 | 7",
-     "page": "20c990ec5b232451"
+     "row": "Sat | race | Conference, 1600m | B race · a few lighter days first | Goal 5:03 | 7",
+     "page": "d8ff9416b355575f"
     },
     {
      "row": "Sun | long | Long run | 9 mi at 7:17/mi | Easy enough to talk | 9"
@@ -780,7 +780,7 @@
    "warn": "518539d244548a15",
    "cards": [
     "Rest / Full day off",
-    "Hard intervals / 5×800m / 1:22 per 400 / 6 mi · tap for splits →",
+    "Hard intervals / 5×800m / 1:22 per 400 / 6 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:15/mi / Easy enough to talk / 10 mi",
     "Rest / Full day off",
@@ -801,7 +801,7 @@
        "5|800|163.215666|180|hard interval pace|i|easier week, one rep fewer"
       ]
      },
-     "page": "0930f5a71a4a90ea"
+     "page": "5e98f42ee7ac405a"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -839,9 +839,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Hard intervals / 8×800m / 1:21 per 400 / 8 mi · tap for splits →",
+    "Hard intervals / 8×800m / 1:21 per 400 / 8 mi See splits",
     "Rest / Full day off",
-    "Time trial / 2×1200m / 1:16 per 400 / 6 mi · tap for splits →",
+    "Time trial / 2×1200m / 1:16 per 400 / 6 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:13/mi / Easy enough to talk / 19 mi",
     "Long run / 9 mi at 7:13/mi / Easy enough to talk / 9 mi"
@@ -860,7 +860,7 @@
        "8|800|162.722083|137|hard interval pace|i|+2 reps, 43s less rest"
       ]
      },
-     "page": "0854f8b7f08750b3"
+     "page": "c9b4a63187953c53"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -875,7 +875,7 @@
        "2|1200|229.201432|0|full effort|r|+1 rep"
       ]
      },
-     "page": "e32bef62693448eb"
+     "page": "c1e2ae901f2280ac"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -907,11 +907,11 @@
    "warn": "cce683d44a54555d",
    "cards": [
     "Rest / Full day off",
-    "Relaxed 200s / 4×200m / 1:16 per 400 / 4 mi · tap for splits →",
+    "Relaxed 200s / 4×200m / 1:16 per 400 / 4 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:13/mi / Easy enough to talk / 15 mi",
     "Rest / Full day off",
-    "State — 1600m / Championship / Goal 5:00 / 5 mi · tap for splits →",
+    "State, 1600m / Championship / Goal 5:00 / 5 mi See splits",
     "Long run / 7 mi at 7:13/mi / Easy enough to talk / 7 mi"
    ],
    "days": [
@@ -928,7 +928,7 @@
        "4|200|38.128805|180|a fast, relaxed pace|r|fewer reps so you are fresh"
       ]
      },
-     "page": "947ef8d628d1c372"
+     "page": "820fe6887d202151"
     },
     {
      "row": "Wed | rest |  |  |  | "
@@ -940,8 +940,8 @@
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | State — 1600m | Championship | Goal 5:00 | 5",
-     "page": "48f8e41e8a94343d"
+     "row": "Sat | race | State, 1600m | Championship | Goal 5:00 | 5",
+     "page": "15912966702f32c8"
     },
     {
      "row": "Sun | long | Long run | 7 mi at 7:13/mi | Easy enough to talk | 7"
@@ -967,7 +967,7 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Rest / Full day off",
-    "Relaxed 200s / 4×200m / 1:16 per 400 / 3 mi · tap for splits →",
+    "Relaxed 200s / 4×200m / 1:16 per 400 / 3 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:12/mi / Easy enough to talk / 7 mi",
     "Rest / Full day off",
@@ -988,7 +988,7 @@
        "4|200|38.104657|180|a fast, relaxed pace|r|fewer reps so you are fresh"
       ]
      },
-     "page": "eb81226af936ba22"
+     "page": "6086b46291c63916"
     },
     {
      "row": "Wed | rest |  |  |  | "

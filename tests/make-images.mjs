@@ -4,7 +4,7 @@ import { serve, launch, open, buildSeason, PHONE, ROOT } from './helpers.mjs';
 const s = await serve(), b = await launch(), out = f => path.join(ROOT, f);
 for (const n of [180, 192, 512]) {
   const p = await (await b.newContext({ viewport: { width: n, height: n } })).newPage();
-  await p.setContent(`<body style="margin:0;background:#17131e;display:grid;place-items:center;height:100vh"><div style="width:50vw;height:32vw;border:6.5vw solid #8b3ce0;border-radius:99vw;box-sizing:border-box"></div>`);
+  await p.setContent(`<body style="margin:0;background:#4b1d86;display:grid;place-items:center;height:100vh"><div style="width:50vw;height:32vw;border:6.5vw solid #fff;border-radius:99vw;box-sizing:border-box"></div>`);
   await p.screenshot({ path: out(`icons/icon-${n}.png`) }); await p.context().close();
 }
 const snap = async (p, f, y = 0) => { await p.evaluate(y => { document.getElementById('toast').classList.add('hide'); window.scrollTo(0, y); }, y); await p.screenshot({ path: out(`guide/${f}.jpg`), type: 'jpeg', quality: 80 }); };

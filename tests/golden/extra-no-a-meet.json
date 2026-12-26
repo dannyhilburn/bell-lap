@@ -1,6 +1,6 @@
 {
  "headline": [
-  "11-week season → League",
+  "11 weeks to League",
   "Daniels · main event 800m · 6 days a week · up to 45 miles a week",
   "Fitness score57.9→59.9Weeks11800m now2:18800m target2:15Time to drop−0:03Biggest week44 mi",
   "Your fitness score is 57.9, heading for 59.9 by your championship. It comes from your 1600m in 5:05. That is worth about: 800 2:18 · 1600 5:05 · 3200 10:53 · 5K 17:35."
@@ -14,10 +14,10 @@
   "ASR": 2.681387
  },
  "html": {
-  "paces": "dec92537747bd7e6",
+  "paces": "46b9099e9362792f",
   "hrbox": "f93d70d955b10a5e",
   "asrbox": "f20bfb14204a7509",
-  "phasebar": "9769894ff714e677"
+  "phasebar": "7c452628d264b207"
  },
  "weekRows": [
   "1 Jan 4 Base Easy miles to build your basenew phase 57.9threshold 6:05 2:18 32",
@@ -52,9 +52,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:19/mi / Easy enough to talk / 5 mi",
-    "Easy run with strides / 8×100m / 1:17 per 400 / 4 mi · tap for splits →",
+    "Easy run with strides / 8×100m / 1:17 per 400 / 4 mi See splits",
     "Easy run / 7:19/mi / Easy enough to talk / 5 mi",
-    "Threshold miles / 3×1mi / 1:31 per 400 / 6 mi · tap for splits →",
+    "Threshold miles / 3×1mi / 1:31 per 400 / 6 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:19/mi / Easy enough to talk / 5 mi",
     "Long run / 7 mi at 7:19/mi / Easy enough to talk / 7 mi"
@@ -73,7 +73,7 @@
        "8|100|19.342454|60|a fast, relaxed pace|r|baseline"
       ]
      },
-     "page": "93b9891290a34310"
+     "page": "ef2ba868cec2f430"
     },
     {
      "row": "Wed | easy | Easy run | 7:19/mi | Easy enough to talk | 5"
@@ -88,7 +88,7 @@
        "3|1600|362.596772|60|threshold pace|t|baseline"
       ]
      },
-     "page": "79f46dcba077c96c"
+     "page": "efad8b28d4ad1e0a"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -120,9 +120,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:19/mi / Easy enough to talk / 6 mi",
-    "Easy run with strides / 8×100m / 1:17 per 400 / 4 mi · tap for splits →",
+    "Easy run with strides / 8×100m / 1:17 per 400 / 4 mi See splits",
     "Easy run / 7:19/mi / Easy enough to talk / 5 mi",
-    "Threshold miles / 3×1mi / 1:31 per 400 / 7 mi · tap for splits →",
+    "Threshold miles / 3×1mi / 1:31 per 400 / 7 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:19/mi / Easy enough to talk / 5 mi",
     "Long run / 8 mi at 7:19/mi / Easy enough to talk / 8 mi"
@@ -141,7 +141,7 @@
        "8|100|19.329276|56|a fast, relaxed pace|r|4s less rest"
       ]
      },
-     "page": "f2e280be1d5cb130"
+     "page": "d1b523537877a26d"
     },
     {
      "row": "Wed | easy | Easy run | 7:19/mi | Easy enough to talk | 5"
@@ -156,7 +156,7 @@
        "3|1600|362.349246|56|threshold pace|t|4s less rest"
       ]
      },
-     "page": "6afc3dc182e6ed98"
+     "page": "aafc30312dcf11bd"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -188,9 +188,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:18/mi / Easy enough to talk / 5 mi",
-    "Easy run with strides / 9×100m / 1:17 per 400 / 4 mi · tap for splits →",
+    "Easy run with strides / 9×100m / 1:17 per 400 / 4 mi See splits",
     "Easy run / 7:18/mi / Easy enough to talk / 6 mi",
-    "Threshold miles / 4×1mi / 1:30 per 400 / 8 mi · tap for splits →",
+    "Threshold miles / 4×1mi / 1:30 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:18/mi / Easy enough to talk / 6 mi",
     "Long run / 8 mi at 7:18/mi / Easy enough to talk / 8 mi"
@@ -209,7 +209,7 @@
        "9|100|19.291146|53|a fast, relaxed pace|r|+1 rep, 7s less rest"
       ]
      },
-     "page": "b65e33191cd77308"
+     "page": "7852a852ef07c1b7"
     },
     {
      "row": "Wed | easy | Easy run | 7:18/mi | Easy enough to talk | 6"
@@ -224,7 +224,7 @@
        "4|1600|361.63303|53|threshold pace|t|+1 rep, 7s less rest"
       ]
      },
-     "page": "e846b6bb64ae4485"
+     "page": "02b4b124f4c5f0d6"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -256,7 +256,7 @@
    "warn": "518539d244548a15",
    "cards": [
     "Easy run / 7:16/mi / Easy enough to talk / 5 mi",
-    "Speed reps / 9×200m / 1:17 per 400 / 4 mi · tap for splits →",
+    "Speed reps / 9×200m / 1:17 per 400 / 4 mi See splits",
     "Easy run / 7:16/mi / Easy enough to talk / 5 mi",
     "Easy run / 7:16/mi / Easy enough to talk / 5 mi",
     "Rest / Full day off",
@@ -277,7 +277,7 @@
        "9|200|38.464191|200|speed pace|r|easier week, one rep fewer"
       ]
      },
-     "page": "2346433d320a6714"
+     "page": "22a43359c8b76d46"
     },
     {
      "row": "Wed | easy | Easy run | 7:16/mi | Easy enough to talk | 5"
@@ -315,9 +315,9 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:15/mi / Easy enough to talk / 6 mi",
-    "Speed reps / 10×200m / 1:17 per 400 / 5 mi · tap for splits →",
+    "Speed reps / 10×200m / 1:17 per 400 / 5 mi See splits",
     "Easy run / 7:15/mi / Easy enough to talk / 7 mi",
-    "Threshold miles / 4×1mi / 1:30 per 400 / 8 mi · tap for splits →",
+    "Threshold miles / 4×1mi / 1:30 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:15/mi / Easy enough to talk / 7 mi",
     "Long run / 9 mi at 7:15/mi / Easy enough to talk / 9 mi"
@@ -336,7 +336,7 @@
        "10|200|38.316534|188|speed pace|r|12s less rest"
       ]
      },
-     "page": "e6c5dd4a269db746"
+     "page": "118ed6de952ea725"
     },
     {
      "row": "Wed | easy | Easy run | 7:15/mi | Easy enough to talk | 7"
@@ -351,7 +351,7 @@
        "4|1600|359.136786|56|threshold pace|t|4s less rest"
       ]
      },
-     "page": "2cb4d01b1bfc26bd"
+     "page": "18ae5c6763b51769"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -380,14 +380,14 @@
     "3200": 643.365086,
     "5000": 1039.385701
    },
-   "warn": "4d07a2e1e17d8294",
+   "warn": "d57a7301177ff88b",
    "cards": [
     "Easy run / 7:13/mi / Easy enough to talk / 6 mi",
-    "Speed reps / 11×200m / 1:16 per 400 / 6 mi · tap for splits →",
+    "Speed reps / 11×200m / 1:16 per 400 / 6 mi See splits",
     "Easy run / 7:13/mi / Easy enough to talk / 6 mi",
-    "Threshold miles / 5×1mi / 1:29 per 400 / 9 mi · tap for splits →",
+    "Threshold miles / 5×1mi / 1:29 per 400 / 9 mi See splits",
     "Rest / Full day off",
-    "Dual — 800m / C race · part of normal training / Goal 2:16 / 7 mi · tap for splits →",
+    "Dual, 800m / C race · part of normal training / Goal 2:16 / 7 mi See splits",
     "Long run / 10 mi at 7:13/mi / Easy enough to talk / 10 mi"
    ],
    "days": [
@@ -404,7 +404,7 @@
        "11|200|38.154347|176|speed pace|r|+1 rep, 24s less rest"
       ]
      },
-     "page": "adbc3ca7f7159e8b"
+     "page": "5d493f8aa7e3b5e6"
     },
     {
      "row": "Wed | easy | Easy run | 7:13/mi | Easy enough to talk | 6"
@@ -419,14 +419,14 @@
        "5|1600|357.613162|53|threshold pace|t|+1 rep, 7s less rest"
       ]
      },
-     "page": "93ecc03db0801b36"
+     "page": "54427232819ec2c9"
     },
     {
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | Dual — 800m | C race · part of normal training | Goal 2:16 | 7",
-     "page": "9fb5561f1cf175ba"
+     "row": "Sat | race | Dual, 800m | C race · part of normal training | Goal 2:16 | 7",
+     "page": "8f3261f0fc115373"
     },
     {
      "row": "Sun | long | Long run | 10 mi at 7:13/mi | Easy enough to talk | 10"
@@ -452,11 +452,11 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:11/mi / Easy enough to talk / 6 mi",
-    "Hard intervals / 6×600m / 1:21 per 400 / 7 mi · tap for splits →",
+    "Hard intervals / 6×600m / 1:21 per 400 / 7 mi See splits",
     "Easy run / 7:11/mi / Easy enough to talk / 7 mi",
-    "Threshold miles / 5×1mi / 1:29 per 400 / 9 mi · tap for splits →",
+    "Threshold miles / 5×1mi / 1:29 per 400 / 9 mi See splits",
     "Rest / Full day off",
-    "Speed reps / 8×200m / 1:16 per 400 / 5 mi · tap for splits →",
+    "Speed reps / 8×200m / 1:16 per 400 / 5 mi See splits",
     "Long run / 10 mi at 7:11/mi / Easy enough to talk / 10 mi"
    ],
    "days": [
@@ -473,7 +473,7 @@
        "6|600|121.380779|180|hard interval pace|i|baseline"
       ]
      },
-     "page": "f543858343c55b7b"
+     "page": "21529ff577055d4a"
     },
     {
      "row": "Wed | easy | Easy run | 7:11/mi | Easy enough to talk | 7"
@@ -488,7 +488,7 @@
        "5|1600|356.103906|60|threshold pace|t|baseline"
       ]
      },
-     "page": "a255db1fe93c5739"
+     "page": "4f9a0b83df359b1f"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -503,7 +503,7 @@
        "8|200|37.993705|180|speed pace|r|baseline"
       ]
      },
-     "page": "4240fdf180aad969"
+     "page": "05d7c1b8da91f154"
     },
     {
      "row": "Sun | long | Long run | 10 mi at 7:11/mi | Easy enough to talk | 10"
@@ -529,9 +529,9 @@
    "warn": "518539d244548a15",
    "cards": [
     "Easy run / 7:10/mi / Easy enough to talk / 4 mi",
-    "Hard intervals / 5×600m / 1:21 per 400 / 5 mi · tap for splits →",
+    "Hard intervals / 5×600m / 1:21 per 400 / 5 mi See splits",
     "Easy run / 7:10/mi / Easy enough to talk / 5 mi",
-    "Threshold miles / 4×1mi / 1:29 per 400 / 8 mi · tap for splits →",
+    "Threshold miles / 4×1mi / 1:29 per 400 / 8 mi See splits",
     "Rest / Full day off",
     "Easy run / 7:10/mi / Easy enough to talk / 5 mi",
     "Long run / 8 mi at 7:10/mi / Easy enough to talk / 8 mi"
@@ -550,7 +550,7 @@
        "5|600|120.921298|180|hard interval pace|i|easier week, one rep fewer"
       ]
      },
-     "page": "de615b8d7d86f30b"
+     "page": "27b739e4a8328c5c"
     },
     {
      "row": "Wed | easy | Easy run | 7:10/mi | Easy enough to talk | 5"
@@ -565,7 +565,7 @@
        "4|1600|354.754544|60|threshold pace|t|easier week, one rep fewer"
       ]
      },
-     "page": "bde874ad61e4ec6a"
+     "page": "4fd59876ba6f1fec"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -597,11 +597,11 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:08/mi / Easy enough to talk / 5 mi",
-    "Hard intervals / 7×600m / 1:20 per 400 / 7 mi · tap for splits →",
+    "Hard intervals / 7×600m / 1:20 per 400 / 7 mi See splits",
     "Easy run / 7:08/mi / Easy enough to talk / 6 mi",
-    "Threshold miles / 6×1mi / 1:28 per 400 / 10 mi · tap for splits →",
+    "Threshold miles / 6×1mi / 1:28 per 400 / 10 mi See splits",
     "Rest / Full day off",
-    "Speed reps / 9×200m / 1:15 per 400 / 6 mi · tap for splits →",
+    "Speed reps / 9×200m / 1:15 per 400 / 6 mi See splits",
     "Long run / 10 mi at 7:08/mi / Easy enough to talk / 10 mi"
    ],
    "days": [
@@ -618,7 +618,7 @@
        "7|600|120.559431|158|hard interval pace|i|+1 rep, 22s less rest"
       ]
      },
-     "page": "5b0cf85e26b06bd4"
+     "page": "264891f73adcf106"
     },
     {
      "row": "Wed | easy | Easy run | 7:08/mi | Easy enough to talk | 6"
@@ -633,7 +633,7 @@
        "6|1600|353.69179|53|threshold pace|t|+1 rep, 7s less rest"
       ]
      },
-     "page": "478f95ea0ef26b57"
+     "page": "63d741b784bfd8f4"
     },
     {
      "row": "Fri | rest |  |  |  | "
@@ -648,7 +648,7 @@
        "9|200|37.736999|158|speed pace|r|+1 rep, 22s less rest"
       ]
      },
-     "page": "0aca871d6dbd28e3"
+     "page": "15b1650ab9870897"
     },
     {
      "row": "Sun | long | Long run | 10 mi at 7:08/mi | Easy enough to talk | 10"
@@ -674,11 +674,11 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:07/mi / Easy enough to talk / 5 mi",
-    "Short and fast / 2×300m / 1:15 per 400 / 4 mi · tap for splits →",
+    "Short and fast / 2×300m / 1:15 per 400 / 4 mi See splits",
     "Easy run / 7:07/mi / Easy enough to talk / 6 mi",
     "Easy run / 7:07/mi / Easy enough to talk / 6 mi",
     "Rest / Full day off",
-    "League — 800m / B race · a few lighter days first / Goal 2:15 / 5 mi · tap for splits →",
+    "League, 800m / B race · a few lighter days first / Goal 2:15 / 5 mi See splits",
     "Long run / 7 mi at 7:07/mi / Easy enough to talk / 7 mi"
    ],
    "days": [
@@ -695,7 +695,7 @@
        "2|300|56.497184|240|race pace|r|fewer reps so you are fresh"
       ]
      },
-     "page": "2734ab3f858942cd"
+     "page": "8fea8062e9ed9f2f"
     },
     {
      "row": "Wed | easy | Easy run | 7:07/mi | Easy enough to talk | 6"
@@ -707,8 +707,8 @@
      "row": "Fri | rest |  |  |  | "
     },
     {
-     "row": "Sat | race | League — 800m | B race · a few lighter days first | Goal 2:15 | 5",
-     "page": "2c91eaf53561e5ab"
+     "row": "Sat | race | League, 800m | B race · a few lighter days first | Goal 2:15 | 5",
+     "page": "f64cf8cc4f25cb9b"
     },
     {
      "row": "Sun | long | Long run | 7 mi at 7:07/mi | Easy enough to talk | 7"
@@ -734,7 +734,7 @@
    "warn": "e3b0c44298fc1c14",
    "cards": [
     "Easy run / 7:07/mi / Easy enough to talk / 4 mi",
-    "Short and fast / 2×300m / 1:15 per 400 / 3 mi · tap for splits →",
+    "Short and fast / 2×300m / 1:15 per 400 / 3 mi See splits",
     "Easy run / 7:07/mi / Easy enough to talk / 4 mi",
     "Easy run / 7:07/mi / Easy enough to talk / 4 mi",
     "Rest / Full day off",
@@ -755,7 +755,7 @@
        "2|300|56.45997|240|race pace|r|fewer reps so you are fresh"
       ]
      },
-     "page": "3b1c4cd8cae0c107"
+     "page": "b7e62d02055c50da"
     },
     {
      "row": "Wed | easy | Easy run | 7:07/mi | Easy enough to talk | 4"

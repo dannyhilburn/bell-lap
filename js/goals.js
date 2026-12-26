@@ -45,23 +45,23 @@ function planGoals(){
   return (S.goals||[]).map(g=>({ev:g.ev,t:g.t,now:weekGoal(g.ev,0).t,proj:weekGoal(g.ev,i).t}));
 }
 function goalVerdict(g){
-  if(g.t>=g.now) return ['var(--t)','Ready now','You can run this today. Think about a faster goal.'];
-  if(g.t>=g.proj) return ['var(--t)','On track',`The plan projects ${fmt(g.proj)} by your championship.`];
-  if(g.t>=g.proj*.98) return ['var(--cv)','Stretch',`The plan projects ${fmt(g.proj)} by your championship, so this needs a great day.`];
-  return ['var(--i)','Long-term',`The plan projects ${fmt(g.proj)} by your championship, ${gapText(g.proj-g.t)} short of this. Keep it as the big goal and aim for the projection first.`];
+  if(g.t>=g.now) return ['var(--done)','Ready now','You can run this today. Think about a faster goal.'];
+  if(g.t>=g.proj) return ['var(--done)','On track',`The plan projects ${fmt(g.proj)} by your championship.`];
+  if(g.t>=g.proj*.98) return ['var(--accent)','Stretch',`The plan projects ${fmt(g.proj)} by your championship, so this needs a great day.`];
+  return ['var(--faint)','Long-term',`The plan projects ${fmt(g.proj)} by your championship, ${gapText(g.proj-g.t)} short of this. Keep it as the big goal and aim for the projection first.`];
 }
 function drawGoalBox(){
   const el=document.getElementById('goalbox'), list=planGoals();
-  el.innerHTML=list.length?`<div class="card" style="margin-bottom:16px"><h4 style="margin:0 0 4px;font-size:14px">Your goal${list.length>1?'s':''}</h4>${list.map(g=>{
+  el.innerHTML=list.length?`<div class="card"><h4>Your goal${list.length>1?'s':''}</h4>${list.map(g=>{
     const [c,word,why]=goalVerdict(g);
-    return `<div class="goal"><div><b class="mono">${fmt(g.t)}</b> <span>${evName(g.ev)} · ${fmt1(g.t/(+g.ev/400))} per 400</span></div><span class="chip" style="background:${c};color:#0c0a10">${word}</span><p class="hint">${why}</p></div>`;}).join('')}
+    return `<div class="goal"><div><b class="mono">${fmt(g.t)}</b> <span>${evName(g.ev)} · ${fmt1(g.t/(+g.ev/400))} per 400</span></div><span class="chip" style="background:${c};color:#fff">${word}</span><p class="hint">${why}</p></div>`;}).join('')}
     <p class="hint" style="margin:10px 0 0">Workouts stay at your current fitness, not goal pace. As your races get faster, update your race time and rebuild.</p></div>`:'';
 }
 /* On a race page, the laps the goal would take. The plan's own targets stay above it. */
 function goalLaps(d){
   const g=d&&d.type==='race'&&planGoals().find(g=>g.ev===S.ev); if(!g) return '';
   const laps=+g.ev/400, full=Math.floor(laps), out=[]; for(let i=1;i<=full;i++) out.push(i*400); if(laps>full) out.push(+g.ev);
-  return `<div class="seg" style="margin-top:14px"><h5>Your goal: ${fmt(g.t)} at even pace</h5>${out.map((m,i)=>`<div class="rep"><span class="n">${i+1}</span><span>At ${m}m</span><span class="tgt">${fmt(g.t*m/+g.ev)}</span><span class="rst"></span></div>`).join('')}</div>
+  return `<div class="seg"><h5>Your goal: ${fmt(g.t)} at even pace</h5>${out.map((m,i)=>`<div class="rep"><span class="n">${i+1}</span><span>At ${m}m</span><span class="tgt">${fmt(g.t*m/+g.ev)}</span><span class="rst"></span></div>`).join('')}</div>
     ${g.t<g.proj*.98?'<div class="note">This is well ahead of your projection. Use the lap targets above unless a recent race says otherwise.</div>':''}`;
 }
 ['goal1','goal2','ev','ev2','seedD','seedT','spD','spT','eGoal','eRace','eSeedD','eSeedT'].forEach(id=>['input','change'].forEach(e=>document.getElementById(id).addEventListener(e,drawGoals)));

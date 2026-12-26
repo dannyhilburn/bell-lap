@@ -76,7 +76,7 @@ function raceTimes(km,V,seedKm){
 function endurancePhases(nw,race){
   const taper=Math.min(race.taper,Math.max(1,Math.floor(nw/3))), rem=nw-taper;
   const spec=Math.max(1,Math.min(8,Math.round(rem*.35))), bld=Math.max(0,Math.min(6,Math.round(rem*.3),rem-spec)), base=Math.max(0,rem-spec-bld);
-  const L=[['Base','#4ba3f5'],['Build','#2ec27e'],['Race specific','#ff8a3d'],['Taper · rest up','#ff4d6d']], out=[];
+  const L=[['Base',PHASE_COLORS[0]],['Build',PHASE_COLORS[1]],['Race specific',PHASE_COLORS[2]],['Taper · rest up',PHASE_COLORS[3]]], out=[];
   [base,bld,spec,taper].forEach((n,ph)=>{for(let j=0;j<n;j++) out.push({ph,name:L[ph][0],c:L[ph][1],step:j,of:n});});
   return out;
 }
@@ -252,30 +252,31 @@ function describeRace(d,o){
 /* ============ SCREENS ============ */
 function renderEndurance(){
   const P=PLAN, kpi=(l,v)=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div></div>`, id=x=>document.getElementById(x);
-  id('s2h').textContent=`${P.nw}-week plan → ${P.champ.nm||P.race.n}`;
+  id('s2h').textContent=`${P.nw} weeks to ${P.champ.nm||P.race.n}`;
   id('s2sub').textContent=`Endurance Mode · ${P.race.n} · ${S.dpw} days/week · peak ${P.peakMi} mi`;
   id('kpis').innerHTML=[['Race',P.race.n],[P.goalT?'Your goal':'Planned time',fmt(P.target)],['Goal pace',fmt(P.target/(P.race.km/1.609344))+'/mi'],['Weeks',P.nw],['Peak week',P.peakMi+' mi'],['Longest run',P.longest+' mi']].map(x=>kpi(...x)).join('');
   id('vdotline').innerHTML=`From your ${P.seed.n} in ${fmt(P.seedT)}. ${P.est.plan>P.est.best*1.001?`Calculators would say ${fmt(P.est.best)} for this race. Most runners end up slower, so the plan uses ${fmt(P.est.plan)}${P.race.km>43?', which is a loose guess for a flat course':''}.`:`That points to about ${fmt(P.est.plan)}.`} Paces stay at today's fitness. Race again, update the time and rebuild.`;
-  const card=(c,n,v,d)=>`<div class="p" style="border-left-color:${c}"><div class="k" style="color:${c}">${n}</div><div class="v" style="font-size:15px">${v}</div><div class="d">${d}</div></div>`;
-  id('paces').innerHTML=[['var(--e)','Easy',perMi((P.easy[0]+P.easy[1])/2)+'/mi',`Middle of ${P.band}. Most of your miles, and every long run.`],['var(--accent2)',P.race.km>43?'Marathon pace':'Race-pace work',perMi(P.mp)+'/mi',P.race.km>43?'Used for tune-up races run at training effort.':'Used in fast-finish long runs and race-pace work.'],
+  const card=(c,n,v,d)=>`<div class="p" style="--c:${c}"><div class="k">${n}</div><div class="v">${v.replace('/mi','<span>/mi</span>')}</div><div class="d">${d}</div></div>`;
+  id('paces').className='paces noend';
+  id('paces').innerHTML=[['var(--e)','Easy',perMi((P.easy[0]+P.easy[1])/2)+'/mi',`Middle of ${P.band}. Most of your miles, and every long run.`],['var(--race)',P.race.km>43?'Marathon pace':'Race-pace work',perMi(P.mp)+'/mi',P.race.km>43?'Used for tune-up races run at training effort.':'Used in fast-finish long runs and race-pace work.'],
     ['var(--t)','Threshold',perMi(vAt(P.V,PCT.T))+'/mi','Comfortably hard. You could race it for an hour.'],['var(--cv)','Fast steady',perMi(vAt(P.V,PCT.CV))+'/mi','Between threshold and hard intervals.'],['var(--i)','Hard interval',perMi(vAt(P.V,PCT.I))+'/mi','About 3K to 5K effort.']].map(x=>card(...x)).join('');
-  id('hrbox').innerHTML=(P.hr?`<div class="note" style="border-left-color:var(--e)"><b>Easy band ${P.band} at <span class="mono">${P.hr.floor}–${P.hr.cap} bpm</span></b> (cap from ${P.hr.source}). If you know your own easy ceiling, enter it in Setup and it wins.</div>`
+  id('hrbox').innerHTML=(P.hr?`<div class="note"><b>Easy band ${P.band} at <span class="mono">${P.hr.floor}–${P.hr.cap} bpm</span></b> (limit from ${P.hr.source}). If you know your own easy ceiling, enter it in Setup and it wins.</div>`
     :`<div class="warn"><b>No heart rate set.</b> Easy pace is an estimate with nothing checking it. Add your threshold heart rate in Setup.</div>`)+P.notes.map(n=>`<div class="warn" style="margin-top:9px">${n}</div>`).join('');
   id('asrbox').innerHTML=''; id('paceadj').innerHTML='';
   const groups=[]; P.weeks.forEach(w=>{const g=groups[groups.length-1]; if(g&&g.ph===w.phase.ph)g.n++; else groups.push({ph:w.phase.ph,name:w.phase.name,c:w.phase.c,n:1});});
-  id('phasebar').innerHTML=groups.map(g=>`<div style="flex:${g.n};background:${g.c}" title="${g.name}">${g.n>2?g.name:g.n}</div>`).join('');
+  id('phasebar').innerHTML=groups.map(g=>`<div style="flex:${g.n};background:${g.c};color:${onPhase(g.c)}" title="${g.name}">${g.n>2?g.name:g.n}</div>`).join('');
   const foci=['Easy miles and gentle threshold','Threshold and harder workouts','Race pace and the longest runs','Fresh legs, same pace'], mx=Math.max(...P.weeks.map(w=>w.vol.mi));
   seasonHead('Key work','Long run');
   id('weeks').innerHTML=P.weeks.map((w,i)=>{
     const lr=w.days.find(d=>d.type==='long'), rc=w.days.filter(d=>d.type==='race'), q=w.days.filter(d=>d.type==='q').map(d=>esc(d.title)).join('<br>');
     return `<tr class="wk ${rc.length?'meetwk':''}" onclick="openWeek(${i})"><td class="mono">${i+1}</td>
-      <td class="mono" style="color:var(--dim);font-size:12px">${w.ws.toLocaleDateString('en-US',{month:'short',day:'numeric'})}</td>
-      <td><span class="chip" style="background:${w.phase.c};color:#0c0a10">${w.phase.name}</span></td>
-      <td style="color:var(--dim);font-size:12.5px">${foci[w.phase.ph]}${w.vol.down?'<br><span style="color:var(--accent2);font-size:11px">down week</span>':''}</td>
-      <td style="font-size:12px;color:var(--dim)">${q||'—'}</td>
-      <td class="mono" style="font-size:12px">${lr?lr.mi+' mi'+(lr.steps.length>1?'<br><span style="color:var(--accent2);font-size:10px">fast finish</span>':''):'—'}</td>
-      <td><div style="display:flex;align-items:center;gap:8px"><div class="bar" style="width:${w.vol.mi/mx*60}px"></div><span class="mono" style="font-size:12px">${w.vol.mi}</span></div></td>
-      <td style="font-size:11.5px;color:var(--dim)">${rc.map(d=>esc(d.meet.nm||d.title)).join('<br>')}</td></tr>`;}).join('');
+      <td class="mono">${w.ws.toLocaleDateString('en-US',{month:'short',day:'numeric'})}</td>
+      <td><span class="chip" style="background:${w.phase.c};color:${onPhase(w.phase.c)}">${w.phase.name}</span></td>
+      <td>${foci[w.phase.ph]}${w.vol.down?'<br><small>easier week</small>':''}</td>
+      <td>${q||''}</td>
+      <td class="mono">${lr?lr.mi+' mi'+(lr.steps.length>1?'<br><small>fast finish</small>':''):''}</td>
+      <td><div style="display:flex;align-items:center;gap:8px"><div class="bar" style="width:${w.vol.mi/mx*60}px"></div><span class="mono">${w.vol.mi}</span></div></td>
+      <td>${rc.map(d=>esc(d.meet.nm||d.title)).join('<br>')}</td></tr>`;}).join('');
   ['n2','n3','n4'].forEach(x=>{id(x).disabled=false;});
 }
 function seasonHead(a,b){ document.getElementById('thA').textContent=a; document.getElementById('thB').textContent=b; }
@@ -286,6 +287,6 @@ function openSteps(d,w){
   id('s4sub').textContent=`Week ${w.i+1} · ${d.d} · ${w.phase.name}`;
   id('wkpis').innerHTML=kpi('Distance',d.mi+' mi')+kpi(d.type==='race'?'Target':'About',fmt(d.time));
   id('wbody').innerHTML=`<div class="seg"><h5>${d.type==='race'?'Pacing':'The run'}</h5>${d.steps.map((s,i)=>`<div class="rep steps"><span class="n">${i+1}</span><span>${s.t}</span><span class="tgt">${s.tgt}</span><span class="rst">${s.rst}</span></div>`).join('')}</div>
-    ${d.notes.map(n=>`<div class="note" style="margin-top:11px">${n}</div>`).join('')}`;
+    ${d.notes.map(n=>`<div class="note">${n}</div>`).join('')}`;
   decorateWorkout(); go(4);
 }
