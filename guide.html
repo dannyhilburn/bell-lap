@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bell Lap user guide</title>
+<link rel="icon" href="icons/icon-192.png">
+<style>
+:root{--bg:#0c0a10;--panel:#17131e;--panel2:#201a29;--line:#362b45;--ink:#ede9f4;--dim:#b4a8c7;--accent:#8b3ce0;--accent2:#c9c2d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:18px 18px 80px}
+a{color:var(--accent2)}
+.top{display:inline-block;padding:12px 0;font-size:14px}
+h1{font-size:28px;margin:8px 0 4px;letter-spacing:-.5px}
+h2{font-size:21px;margin:40px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+h3{font-size:16.5px;margin:22px 0 4px}
+p,li{color:var(--dim)} b{color:var(--ink)}
+li{margin-bottom:6px} ol,ul{padding-left:22px}
+.toc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:18px 0}
+.toc ul{margin:0;columns:2;list-style:none;padding:0} .toc li{margin:0} .toc a{display:inline-block;padding:6px 0;font-size:14.5px}
+.pics{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0}
+figure{margin:0;flex:1 1 210px;max-width:300px} img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;display:block}
+figcaption{font-size:13px;color:var(--dim);margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:12px 0} td,th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--dim)} th{color:var(--ink)}
+.note{background:var(--panel);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:12px 15px;margin:16px 0;color:var(--dim)}
+@media(max-width:520px){.toc ul{columns:1}}
+@media print{body{background:#fff;color:#000}p,li,td,th,b,figcaption,a{color:#000}.top,.toc{display:none}h2{break-after:avoid}figure{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<a class="top" href="./">← Open Bell Lap</a>
+<h1>Bell Lap user guide</h1>
+<p>Bell Lap builds a training plan backward from your biggest race, then helps you follow it day by day.</p>
+<div class="toc"><ul>
+<li><a href="#pick">Pick your mode</a></li><li><a href="#standard">Build a track or XC season</a></li><li><a href="#endurance">Build an endurance plan</a></li><li><a href="#words">Words you will see</a></li><li><a href="#daily">Use it every day</a></li><li><a href="#change">When things change</a></li><li><a href="#share">Print, calendar and sharing</a></li><li><a href="#save">Saving and signing in</a></li><li><a href="#phone">Put it on your home screen</a></li><li><a href="#fix">Fix a problem</a></li><li><a href="#safe">Train safely</a></li>
+</ul></div>
+
+<h2 id="pick">Pick your mode</h2>
+<p>The two buttons at the top of Setup choose the kind of plan.</p>
+<table><tr><th>Mode</th><th>For</th><th>Races</th></tr>
+<tr><td><b>Standard</b></td><td>High school track and cross country</td><td>800, 1600, 3200, 5K</td></tr>
+<tr><td><b>Endurance Mode</b></td><td>Adults with a running base</td><td>10K, 15K, half, marathon, 50K, 50 mile</td></tr></table>
+<p>You can switch at any time. Each mode keeps its own check-offs.</p>
+
+<h2 id="standard">Build a track or XC season</h2>
+<ol>
+<li><b>Choose your main event</b> and how many days a week you really run.</li>
+<li><b>Set your goal</b> for your main event, and a second event if you run one. The Season page marks each goal Ready now, On track, Stretch or Long-term. Goals do not change your workouts.</li>
+<li><b>Enter a recent race and a flat 200 or 400.</b> Every pace comes from these, so use honest, recent times.</li>
+<li><b>Enter your miles</b> now, and the most you want to reach. The plan never crosses that ceiling.</li>
+<li><b>Add your meets.</b> Mark your championship <b>A</b>. Mark meets you want to be fresh for <b>B</b>, and the rest <b>C</b>.</li>
+<li><b>Pick a training method.</b> Daniels is the safest start. Locked methods need more miles or more days first.</li>
+<li>Press <b>Build my season</b>.</li>
+</ol>
+<p>Heart rate, known paces and PRs are optional. Threshold heart rate helps most, because it keeps easy days easy.</p>
+<div class="pics"><figure><img src="guide/season.jpg" alt="Season page with today's run, goal times and progress" width="390" height="844" loading="lazy"><figcaption>The Season page</figcaption></figure><figure><img src="guide/week.jpg" alt="A week of workouts with done buttons" width="390" height="844" loading="lazy"><figcaption>One week</figcaption></figure></div>
+
+<h2 id="endurance">Build an endurance plan</h2>
+<ol>
+<li>Press <b>Endurance Mode</b>, then choose your distance and race date.</li>
+<li><b>Enter a recent race.</b> A half marathon is the best guide to a marathon.</li>
+<li><b>Enter a goal time, or leave it blank.</b> Blank uses what your recent race supports. If your goal is faster than that, the plan says so and holds race-pace work at a pace you can support.</li>
+<li><b>Enter your longest run from the past four weeks.</b> Long runs grow from there, at most 10% at a time.</li>
+<li><b>Set your days.</b> With five days and a Sunday long run, you rest Monday and Friday.</li>
+<li><b>Add tune-up races.</b> Choose <b>Race it</b> or <b>Training effort</b>. The plan clears hard work around them.</li>
+<li>Press <b>Build my season</b>.</li>
+</ol>
+<div class="pics"><figure><img src="guide/endurance-season.jpg" alt="Marathon plan overview" width="390" height="844" loading="lazy"><figcaption>A marathon plan</figcaption></figure><figure><img src="guide/endurance-long.jpg" alt="Long run with a race-pace finish and fuel advice" width="390" height="844" loading="lazy"><figcaption>A fast-finish long run</figcaption></figure></div>
+<div class="note"><b>If you know your easy heart rate limit,</b> type it into "Easy-run HR ceiling". It replaces the worked-out one, which can be too low for experienced runners.</div>
+
+<h2 id="words">Words you will see</h2>
+<table><tr><th>Word</th><th>What it means</th></tr>
+<tr><td><b>Easy</b></td><td>You can talk the whole way. Most of your miles.</td></tr>
+<tr><td><b>Steady</b></td><td>A bit easier than threshold. You can say a few words.</td></tr>
+<tr><td><b>Threshold</b></td><td>Comfortably hard. You could race at this effort for about an hour.</td></tr>
+<tr><td><b>Fast steady</b></td><td>Between threshold and hard intervals.</td></tr>
+<tr><td><b>Hard interval</b></td><td>About 3200 to 5K race effort, with rest between reps.</td></tr>
+<tr><td><b>Speed</b></td><td>About mile race pace. Fast but relaxed, with full rest.</td></tr>
+<tr><td><b>Strides</b></td><td>Short runs that build to fast, then ease off. Smooth, not all-out.</td></tr>
+<tr><td><b>Rep</b></td><td>One fast piece of a workout. 5×800m is five reps of 800 meters.</td></tr>
+<tr><td><b>1:23 per 400</b></td><td>Run each lap of the track in 1:23.</td></tr>
+<tr><td><b>Fitness score</b></td><td>One number from your race time. Higher is fitter. Coaches call it VDOT.</td></tr></table>
+<p>Coaches use other names for some of these. The How it works tab lists them.</p>
+
+<h2 id="daily">Use it every day</h2>
+<ul>
+<li><b>Today card.</b> It shows today's session when you open the app. Press <b>Mark done</b> when you finish, or <b>Open</b> for details.</li>
+<li><b>Season tab.</b> See your progress, paces and every week. Tap a week to open it.</li>
+<li><b>Week tab.</b> Tap a workout for its splits. Easy days show pace and miles on the card.</li>
+<li><b>Workout tab.</b> Warm-up, target for each rep, rest, and when to stop.</li>
+</ul>
+<p>Season progress counts sessions done out of all sessions planned. Rest days do not count. Press a done button again to undo it.</p>
+
+<h2 id="change">When things change</h2>
+<table><tr><th>What happened</th><th>What to do</th></tr>
+<tr><td>You ran a new best</td><td>Update your race time in Setup and build again. Check-offs stay, because they belong to the date.</td></tr>
+<tr><td>You missed a day</td><td>Leave it. Do not double up to catch up.</td></tr>
+<tr><td>You missed a week or more</td><td>Lower your current miles, set the start date to today, and build again. Days before the new start leave the progress count.</td></tr>
+<tr><td>A race moved</td><td>Change its date in Setup and build again.</td></tr></table>
+
+<h2 id="share">Print, calendar and sharing</h2>
+<p>These buttons are under Season progress.</p>
+<ul>
+<li><b>Print or PDF</b> makes a paper plan with tick boxes. To get a PDF, choose "Save as PDF" as the printer.</li>
+<li><b>Calendar file</b> adds every session as an all-day event. On iPhone, open the file and add all. In Google Calendar on a computer, use Settings, then Import. If you rebuild, remove the old events or import into a separate calendar.</li>
+<li><b>Back up</b> saves a file with your setup and check-offs. <b>Restore</b> loads it on any device.</li>
+<li><b>Share this week</b>, on the Week tab, sends the week as a text message. It suits a coach, parent or training partner.</li>
+</ul>
+<div class="note">A backup file holds your heart rate numbers and meet names. Share it only with people you trust.</div>
+
+<h2 id="save">Saving and signing in</h2>
+<p>You do not need an account. Your season saves in the browser you are using. Clearing browser data erases it, so make a backup now and then.</p>
+<p><b>Sign in with Google</b> to see the same season on your phone and computer. What you did signed out is added to your account, and no check-off is lost. If your account already had a different season, that one stays in use and a <b>Switch to it</b> button appears for the other.</p>
+<p>On a shared computer, sign out when you finish. That removes your check-offs from it.</p>
+<p><b>What is stored:</b> your setup answers and check-offs. Your name and email are used only for sign-in and are not saved with your training.</p>
+
+<h2 id="phone">Put it on your home screen</h2>
+<ul><li><b>iPhone:</b> open Bell Lap in Safari, tap Share, then Add to Home Screen.</li><li><b>Android:</b> open it in Chrome, tap the menu, then Add to Home screen.</li></ul>
+<p>It still needs a connection to open. Print the week if your track has no signal. On iPhone, the home screen version may keep its own data, so sign in or restore a backup there.</p>
+
+<h2 id="fix">Fix a problem</h2>
+<table><tr><th>Problem</th><th>Try this</th></tr>
+<tr><td>My season is gone</td><td>Check you are on the same browser and signed in. Otherwise restore a backup.</td></tr>
+<tr><td>"This browser is blocking storage"</td><td>Leave private browsing, or allow storage for the site.</td></tr>
+<tr><td>Sign-in does nothing</td><td>Allow pop-ups. Some school networks block Google sign-in. Everything else works without it.</td></tr>
+<tr><td>"Not synced yet"</td><td>Your ticks are safe in this browser. They sync when you are back online.</td></tr>
+<tr><td>Easy pace looks wrong</td><td>Add threshold, max and resting heart rate, or set your own easy ceiling.</td></tr></table>
+
+<h2 id="safe">Train safely</h2>
+<p>If you have a coach, their workouts win. Do not run two plans at once. If something hurts in a way that changes how you run, stop and tell someone. Goal times are estimates, not promises.</p>
+</main></body></html>

@@ -1,0 +1,1016 @@
+{
+ "headline": [
+  "15-week season → State",
+  "Tinman · main event 1600m · 6 days a week · up to 45 miles a week",
+  "Fitness score55.3→57.8Weeks151600m now5:181600m target5:06Time to drop−0:12Biggest week45 mi",
+  "Your fitness score is 55.3, heading for 57.8 by your championship. It comes from your 3200m in 11:20. That is worth about: 800 2:26 · 1600 5:18 · 3200 11:20 · 5K 18:17."
+ ],
+ "season": {
+  "V0": 55.29896,
+  "Vend": 57.754717,
+  "gain": 2.455758,
+  "nw": 15,
+  "est800": 146.044228,
+  "ASR": 2.240499
+ },
+ "html": {
+  "paces": "f8514082057b0e65",
+  "hrbox": "01e3d2c2d8f292b3",
+  "asrbox": "68aac66ac0c35b11",
+  "phasebar": "cc9a785ea7904589"
+ },
+ "weekRows": [
+  "1 Jan 4 Base Easy miles to build your basenew phase 55.3threshold 6:19 5:18 32",
+  "2 Jan 11 Base Easy miles to build your baseweek 2 of this phase 55.3threshold 6:18 5:18 35",
+  "3 Jan 18 Base Easy miles to build your baseweek 3 of this phase 55.4threshold 6:18 5:17 37",
+  "4 Jan 25 Base Easy miles to build your baseeasier week 55.6threshold 6:17 5:16 31 C Opener",
+  "5 Feb 1 Fast steady running Strength and longer, steady workoutsnew phase 55.8threshold 6:16 5:15 43",
+  "6 Feb 8 Fast steady running Strength and longer, steady workoutsweek 2 of this phase 56.0threshold 6:15 5:14 45",
+  "7 Feb 15 Fast steady running Strength and longer, steady workoutsweek 3 of this phase 56.3threshold 6:13 5:13 45 C Invite",
+  "8 Feb 22 Fast steady running Strength and longer, steady workoutseasier week 56.5threshold 6:12 5:12 35",
+  "9 Mar 1 Race fitness Hard workouts for your eventnew phase 56.8threshold 6:10 5:10 42",
+  "10 Mar 8 Race fitness Hard workouts for your eventweek 2 of this phase 57.1threshold 6:09 5:09 42",
+  "11 Mar 15 Race fitness Hard workouts for your eventweek 3 of this phase 57.3threshold 6:08 5:08 42 B Conference",
+  "12 Mar 22 Race fitness Hard workouts for your eventeasier week 57.5threshold 6:07 5:07 33",
+  "13 Mar 29 Race fitness Hard workouts for your eventweek 5 of this phase 57.6threshold 6:06 5:06 42",
+  "14 Apr 5 Sharpen Less running, fresh legs, racefewer miles, race ready 57.7threshold 6:06 5:06 31 A State",
+  "15 Apr 12 Sharpen Less running, fresh legs, racefewer miles, race ready 57.8threshold 6:05 5:06 23"
+ ],
+ "weeks": [
+  {
+   "from": "Mon Jan 04 2027",
+   "to": "Sun Jan 10 2027",
+   "phase": "Base · easy runs and strides",
+   "step": 0,
+   "V": 55.29896,
+   "mi": 32,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 146.044228,
+    "1600": 317.690657,
+    "3200": 680,
+    "5000": 1097.094843
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:05–9:11/mi / 122–139 bpm / 5 mi",
+    "Fast steady 800s / 6×800m / 1:30 per 400 / 6 mi · tap for splits →",
+    "Easy run / 8:05–9:11/mi / 122–139 bpm / 5 mi",
+    "Strides and hills / 10×150m / 1:20 per 400 / 4 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:05–9:11/mi / 122–139 bpm / 5 mi",
+    "Long run / 7 mi · start 8:36, finish 9:29 / Stay under 139 bpm. Slowing down is fine / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:05–9:11/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Fast steady 800s | 6×800m | 1:30 per 400 | 6",
+     "sess": {
+      "name": "Fast steady 800s",
+      "tag": "cv",
+      "note": "This pace sits between threshold and hard intervals.",
+      "sets": [
+       "6|800|180.70197|60|fast steady pace|cv|baseline"
+      ]
+     },
+     "page": "896042ed7cb31e29"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:05–9:11/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | q | Strides and hills | 10×150m | 1:20 per 400 | 4",
+     "sess": {
+      "name": "Strides and hills",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "10|150|30.109793|90|a fast, relaxed pace|r|baseline"
+      ]
+     },
+     "page": "a65cfdc42192963c"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:05–9:11/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi · start 8:36, finish 9:29 | Stay under 139 bpm. Slowing down is fine | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 11 2027",
+   "to": "Sun Jan 17 2027",
+   "phase": "Base · easy runs and strides",
+   "step": 1,
+   "V": 55.329745,
+   "mi": 35,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.987519,
+    "1600": 317.533199,
+    "3200": 679.667071,
+    "5000": 1096.570729
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:05–9:11/mi / 122–139 bpm / 5 mi",
+    "Fast steady 800s / 6×800m / 1:30 per 400 / 7 mi · tap for splits →",
+    "Easy run / 8:05–9:11/mi / 122–139 bpm / 5 mi",
+    "Strides and hills / 10×150m / 1:20 per 400 / 5 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:05–9:11/mi / 122–139 bpm / 5 mi",
+    "Long run / 8 mi · start 8:36, finish 9:28 / Stay under 139 bpm. Slowing down is fine / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:05–9:11/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Fast steady 800s | 6×800m | 1:30 per 400 | 7",
+     "sess": {
+      "name": "Fast steady 800s",
+      "tag": "cv",
+      "note": "This pace sits between threshold and hard intervals.",
+      "sets": [
+       "6|800|180.620449|56|fast steady pace|cv|4s less rest"
+      ]
+     },
+     "page": "f1d90f53352dfb8a"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:05–9:11/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | q | Strides and hills | 10×150m | 1:20 per 400 | 5",
+     "sess": {
+      "name": "Strides and hills",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "10|150|30.096225|85|a fast, relaxed pace|r|5s less rest"
+      ]
+     },
+     "page": "20235264da12d981"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:05–9:11/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi · start 8:36, finish 9:28 | Stay under 139 bpm. Slowing down is fine | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 18 2027",
+   "to": "Sun Jan 24 2027",
+   "phase": "Base · easy runs and strides",
+   "step": 2,
+   "V": 55.420558,
+   "mi": 37,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.820525,
+    "1600": 317.069702,
+    "3200": 678.686965,
+    "5000": 1095.027767
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:04–9:10/mi / 122–139 bpm / 5 mi",
+    "Fast steady 800s / 7×800m / 1:30 per 400 / 7 mi · tap for splits →",
+    "Easy run / 8:04–9:10/mi / 122–139 bpm / 6 mi",
+    "Strides and hills / 11×150m / 1:20 per 400 / 5 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:04–9:10/mi / 122–139 bpm / 6 mi",
+    "Long run / 8 mi · start 8:35, finish 9:27 / Stay under 139 bpm. Slowing down is fine / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:04–9:10/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Fast steady 800s | 7×800m | 1:30 per 400 | 7",
+     "sess": {
+      "name": "Fast steady 800s",
+      "tag": "cv",
+      "note": "This pace sits between threshold and hard intervals.",
+      "sets": [
+       "7|800|180.380449|53|fast steady pace|cv|+1 rep, 7s less rest"
+      ]
+     },
+     "page": "2457c8e8f87ec341"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:04–9:10/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | Strides and hills | 11×150m | 1:20 per 400 | 5",
+     "sess": {
+      "name": "Strides and hills",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "11|150|30.05628|79|a fast, relaxed pace|r|+1 rep, 11s less rest"
+      ]
+     },
+     "page": "3aa89ac340d08797"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:04–9:10/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi · start 8:35, finish 9:27 | Stay under 139 bpm. Slowing down is fine | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 25 2027",
+   "to": "Sun Jan 31 2027",
+   "phase": "Base · easy runs and strides",
+   "step": 3,
+   "V": 55.566844,
+   "mi": 31,
+   "down": true,
+   "taper": false,
+   "meet": "Opener 2027-01-30 C",
+   "goal": {
+    "800": 145.552438,
+    "1600": 316.326148,
+    "3200": 677.114373,
+    "5000": 1092.551965
+   },
+   "warn": "6bb492c9deaae651",
+   "cards": [
+    "Easy run / 8:03–9:09/mi / 122–139 bpm / 5 mi",
+    "Fast steady 800s / 5×800m / 1:30 per 400 / 6 mi · tap for splits →",
+    "Easy run / 8:03–9:09/mi / 122–139 bpm / 4 mi",
+    "Easy run / 8:03–9:09/mi / 122–139 bpm / 4 mi",
+    "Rest / Full day off",
+    "Opener — 1600m / C race · part of normal training / Goal 5:16 / 5 mi · tap for splits →",
+    "Long run / 7 mi · start 8:34, finish 9:26 / Stay under 139 bpm. Slowing down is fine / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:03–9:09/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Fast steady 800s | 5×800m | 1:30 per 400 | 6",
+     "sess": {
+      "name": "Fast steady 800s",
+      "tag": "cv",
+      "note": "This pace sits between threshold and hard intervals.",
+      "sets": [
+       "5|800|179.995338|60|fast steady pace|cv|easier week, one rep fewer"
+      ]
+     },
+     "page": "991453a86245f575"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:03–9:09/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Thu | easy | Easy run | 8:03–9:09/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Opener — 1600m | C race · part of normal training | Goal 5:16 | 5",
+     "page": "5fe0bc73c6fde282"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi · start 8:34, finish 9:26 | Stay under 139 bpm. Slowing down is fine | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 01 2027",
+   "to": "Sun Feb 07 2027",
+   "phase": "Fast steady running",
+   "step": 0,
+   "V": 55.761269,
+   "mi": 43,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.19787,
+    "1600": 315.343738,
+    "3200": 675.036081,
+    "5000": 1089.27983
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:02–9:08/mi / 122–139 bpm / 6 mi",
+    "Fast steady 1000s / 8×1000m / 1:30 per 400 / 9 mi · tap for splits →",
+    "Easy run / 8:02–9:08/mi / 122–139 bpm / 6 mi",
+    "Short and fast / 10×400m / 1:20 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:02–9:08/mi / 122–139 bpm / 6 mi",
+    "Long run / 9 mi · start 8:33, finish 9:25 / Stay under 139 bpm. Slowing down is fine / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:02–9:08/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Tue | q | Fast steady 1000s | 8×1000m | 1:30 per 400 | 9",
+     "sess": {
+      "name": "Fast steady 1000s",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "8|1000|224.357914|60|fast steady pace|cv|baseline"
+      ]
+     },
+     "page": "8852c52a96375122"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:02–9:08/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | Short and fast | 10×400m | 1:20 per 400 | 7",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "Quick and sharp. Rest fully between reps.",
+      "sets": [
+       "10|400|79.753269|150|speed pace|r|baseline"
+      ]
+     },
+     "page": "6282aaf2c6e41fc5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:02–9:08/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · start 8:33, finish 9:25 | Stay under 139 bpm. Slowing down is fine | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 08 2027",
+   "to": "Sun Feb 14 2027",
+   "phase": "Fast steady running",
+   "step": 1,
+   "V": 55.994082,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.775878,
+    "1600": 314.176013,
+    "3200": 672.56497,
+    "5000": 1085.388942
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 8:00–9:06/mi / 122–139 bpm / 7 mi",
+    "Fast steady 1000s / 8×1000m / 1:29 per 400 / 9 mi · tap for splits →",
+    "Easy run / 8:00–9:06/mi / 122–139 bpm / 6 mi",
+    "Short and fast / 10×400m / 1:19 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 8:00–9:06/mi / 122–139 bpm / 6 mi",
+    "Long run / 10 mi · start 8:31, finish 9:23 / Stay under 139 bpm. Slowing down is fine / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 8:00–9:06/mi | 122–139 bpm | 7"
+    },
+    {
+     "row": "Tue | q | Fast steady 1000s | 8×1000m | 1:29 per 400 | 9",
+     "sess": {
+      "name": "Fast steady 1000s",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "8|1000|223.601294|56|fast steady pace|cv|4s less rest"
+      ]
+     },
+     "page": "f02e5a12df223d78"
+    },
+    {
+     "row": "Wed | easy | Easy run | 8:00–9:06/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | Short and fast | 10×400m | 1:19 per 400 | 7",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "Quick and sharp. Rest fully between reps.",
+      "sets": [
+       "10|400|79.484659|141|speed pace|r|9s less rest"
+      ]
+     },
+     "page": "f5e51020a3ce4d41"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 8:00–9:06/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi · start 8:31, finish 9:23 | Stay under 139 bpm. Slowing down is fine | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 15 2027",
+   "to": "Sun Feb 21 2027",
+   "phase": "Fast steady running",
+   "step": 2,
+   "V": 56.25361,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": "Invite 2027-02-20 C",
+   "goal": {
+    "800": 144.308755,
+    "1600": 312.885292,
+    "3200": 669.832586,
+    "5000": 1081.086294
+   },
+   "warn": "4d07a2e1e17d8294",
+   "cards": [
+    "Easy run / 7:59–9:04/mi / 122–139 bpm / 5 mi",
+    "Fast steady 1000s / 9×1000m / 1:29 per 400 / 10 mi · tap for splits →",
+    "Easy run / 7:59–9:04/mi / 122–139 bpm / 6 mi",
+    "Short and fast / 11×400m / 1:19 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Invite — 1600m / C race · part of normal training / Goal 5:13 / 7 mi · tap for splits →",
+    "Long run / 10 mi · start 8:29, finish 9:21 / Stay under 139 bpm. Slowing down is fine / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:59–9:04/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Fast steady 1000s | 9×1000m | 1:29 per 400 | 10",
+     "sess": {
+      "name": "Fast steady 1000s",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "9|1000|222.764543|53|fast steady pace|cv|+1 rep, 7s less rest"
+      ]
+     },
+     "page": "0d660714aba545f8"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:59–9:04/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | Short and fast | 11×400m | 1:19 per 400 | 7",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "Quick and sharp. Rest fully between reps.",
+      "sets": [
+       "11|400|79.187621|132|speed pace|r|+1 rep, 18s less rest"
+      ]
+     },
+     "page": "db9c4f6f54687d12"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Invite — 1600m | C race · part of normal training | Goal 5:13 | 7",
+     "page": "e999f4fb04a67cc4"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi · start 8:29, finish 9:21 | Stay under 139 bpm. Slowing down is fine | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 22 2027",
+   "to": "Sun Feb 28 2027",
+   "phase": "Fast steady running",
+   "step": 3,
+   "V": 56.526838,
+   "mi": 35,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.820679,
+    "1600": 311.538798,
+    "3200": 666.981022,
+    "5000": 1076.595548
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 7:57–9:02/mi / 122–139 bpm / 4 mi",
+    "Fast steady 1000s / 7×1000m / 1:29 per 400 / 8 mi · tap for splits →",
+    "Easy run / 7:57–9:02/mi / 122–139 bpm / 5 mi",
+    "Easy run / 7:57–9:02/mi / 122–139 bpm / 5 mi",
+    "Rest / Full day off",
+    "Easy run / 7:57–9:02/mi / 122–139 bpm / 5 mi",
+    "Long run / 8 mi · start 8:27, finish 9:18 / Stay under 139 bpm. Slowing down is fine / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:57–9:02/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Tue | q | Fast steady 1000s | 7×1000m | 1:29 per 400 | 8",
+     "sess": {
+      "name": "Fast steady 1000s",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "7|1000|221.891146|60|fast steady pace|cv|easier week, one rep fewer"
+      ]
+     },
+     "page": "a99193912e62cf46"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:57–9:02/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:57–9:02/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:57–9:02/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi · start 8:27, finish 9:18 | Stay under 139 bpm. Slowing down is fine | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 01 2027",
+   "to": "Sun Mar 07 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 0,
+   "V": 56.800067,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.336361,
+    "1600": 310.204819,
+    "3200": 664.154837,
+    "5000": 1072.144325
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:55–9:00/mi / 122–139 bpm / 6 mi",
+    "Fast steady, then hard / 4×1000m + 4×400m / 1:28 per 400 / 8 mi · tap for splits →",
+    "Easy run / 7:55–9:00/mi / 122–139 bpm / 6 mi",
+    "Race workout / 5×800m / 1:24 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:55–9:00/mi / 122–139 bpm / 6 mi",
+    "Long run / 9 mi · start 8:25, finish 9:16 / Stay under 139 bpm. Slowing down is fine / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:55–9:00/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 4×1000m + 4×400m | 1:28 per 400 | 8",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "4|1000|221.025367|60|fast steady pace|cv|baseline",
+       "4|400|83.674735|90|hard interval pace|i|baseline"
+      ]
+     },
+     "page": "9c9f2c62e496ea20"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:55–9:00/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | Race workout | 5×800m | 1:24 per 400 | 7",
+     "sess": {
+      "name": "Race workout",
+      "tag": "i",
+      "note": "",
+      "sets": [
+       "5|800|167.349469|180|race effort|i|baseline"
+      ]
+     },
+     "page": "620662677b2210b3"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:55–9:00/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · start 8:25, finish 9:16 | Stay under 139 bpm. Slowing down is fine | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 08 2027",
+   "to": "Sun Mar 14 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 1,
+   "V": 57.059595,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 142.879769,
+    "1600": 308.949163,
+    "3200": 661.493568,
+    "5000": 1067.952427
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:53–8:58/mi / 122–139 bpm / 6 mi",
+    "Fast steady, then hard / 4×1000m + 4×400m / 1:28 per 400 / 8 mi · tap for splits →",
+    "Easy run / 7:53–8:58/mi / 122–139 bpm / 6 mi",
+    "Race workout / 5×800m / 1:23 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:53–8:58/mi / 122–139 bpm / 6 mi",
+    "Long run / 9 mi · start 8:23, finish 9:14 / Stay under 139 bpm. Slowing down is fine / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:53–8:58/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 4×1000m + 4×400m | 1:28 per 400 | 8",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "4|1000|220.209967|56|fast steady pace|cv|4s less rest",
+       "4|400|83.366184|85|hard interval pace|i|5s less rest"
+      ]
+     },
+     "page": "534d9337c87fd12c"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:53–8:58/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | Race workout | 5×800m | 1:23 per 400 | 7",
+     "sess": {
+      "name": "Race workout",
+      "tag": "i",
+      "note": "",
+      "sets": [
+       "5|800|166.732368|169|race effort|i|11s less rest"
+      ]
+     },
+     "page": "7bd0025c38cfb451"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:53–8:58/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · start 8:23, finish 9:14 | Stay under 139 bpm. Slowing down is fine | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 15 2027",
+   "to": "Sun Mar 21 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 2,
+   "V": 57.292408,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": "Conference 2027-03-20 B",
+   "goal": {
+    "800": 142.472998,
+    "1600": 307.832117,
+    "3200": 659.125236,
+    "5000": 1064.2216
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:52–8:56/mi / 122–139 bpm / 5 mi",
+    "Fast steady, then hard / 5×1000m + 5×400m / 1:28 per 400 / 9 mi · tap for splits →",
+    "Easy run / 7:52–8:56/mi / 122–139 bpm / 6 mi",
+    "Easy run / 7:52–8:56/mi / 122–139 bpm / 6 mi",
+    "Rest / Full day off",
+    "Conference — 1600m / B race · a few lighter days first / Goal 5:08 / 7 mi · tap for splits →",
+    "Long run / 9 mi · start 8:22, finish 9:12 / Stay under 139 bpm. Slowing down is fine / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:52–8:56/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 5×1000m + 5×400m | 1:28 per 400 | 9",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "5|1000|219.484203|53|fast steady pace|cv|+1 rep, 7s less rest",
+       "5|400|83.091561|79|hard interval pace|i|+1 rep, 11s less rest"
+      ]
+     },
+     "page": "440359eb60c219f8"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:52–8:56/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:52–8:56/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Conference — 1600m | B race · a few lighter days first | Goal 5:08 | 7",
+     "page": "4083f45e4f105992"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · start 8:22, finish 9:12 | Stay under 139 bpm. Slowing down is fine | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 22 2027",
+   "to": "Sun Mar 28 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 3,
+   "V": 57.486833,
+   "mi": 33,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 142.135324,
+    "1600": 306.905966,
+    "3200": 657.161039,
+    "5000": 1061.12715
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 7:50–8:54/mi / 122–139 bpm / 5 mi",
+    "Fast steady, then hard / 3×1000m + 3×400m / 1:28 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:50–8:54/mi / 122–139 bpm / 5 mi",
+    "Easy run / 7:50–8:54/mi / 122–139 bpm / 5 mi",
+    "Rest / Full day off",
+    "Easy run / 7:50–8:54/mi / 122–139 bpm / 5 mi",
+    "Long run / 7 mi · start 8:20, finish 9:11 / Stay under 139 bpm. Slowing down is fine / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:50–8:54/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 3×1000m + 3×400m | 1:28 per 400 | 6",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "3|1000|218.882199|60|fast steady pace|cv|easier week, one rep fewer",
+       "3|400|82.863773|90|hard interval pace|i|easier week, one rep fewer"
+      ]
+     },
+     "page": "69a949fa50c29aa2"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:50–8:54/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:50–8:54/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:50–8:54/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi · start 8:20, finish 9:11 | Stay under 139 bpm. Slowing down is fine | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 29 2027",
+   "to": "Sun Apr 04 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 4,
+   "V": 57.633119,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 141.882461,
+    "1600": 306.213109,
+    "3200": 655.69126,
+    "5000": 1058.811465
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:49–8:53/mi / 122–139 bpm / 5 mi",
+    "Fast steady, then hard / 5×1000m + 5×400m / 1:27 per 400 / 9 mi · tap for splits →",
+    "Easy run / 7:49–8:53/mi / 122–139 bpm / 6 mi",
+    "Race workout / 6×800m / 1:23 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:49–8:53/mi / 122–139 bpm / 6 mi",
+    "Long run / 9 mi · start 8:19, finish 9:10 / Stay under 139 bpm. Slowing down is fine / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:49–8:53/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 5×1000m + 5×400m | 1:27 per 400 | 9",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "5|1000|218.431676|46|fast steady pace|cv|+1 rep, 14s less rest",
+       "5|400|82.693307|68|hard interval pace|i|+1 rep, 22s less rest"
+      ]
+     },
+     "page": "cd8b1c249d2c16e5"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:49–8:53/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Thu | q | Race workout | 6×800m | 1:23 per 400 | 7",
+     "sess": {
+      "name": "Race workout",
+      "tag": "i",
+      "note": "",
+      "sets": [
+       "6|800|165.386615|137|race effort|i|+1 rep, 43s less rest"
+      ]
+     },
+     "page": "05b7654b1bd2adca"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:49–8:53/mi | 122–139 bpm | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi · start 8:19, finish 9:10 | Stay under 139 bpm. Slowing down is fine | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 05 2027",
+   "to": "Sun Apr 11 2027",
+   "phase": "Sharpen · rest up and race",
+   "step": 0,
+   "V": 57.723932,
+   "mi": 31,
+   "down": false,
+   "taper": true,
+   "meet": "State 2027-04-10 A",
+   "goal": {
+    "800": 141.726004,
+    "1600": 305.7847,
+    "3200": 654.782312,
+    "5000": 1057.379322
+   },
+   "warn": "cce683d44a54555d",
+   "cards": [
+    "Easy run / 7:49–8:53/mi / 122–139 bpm / 5 mi",
+    "Short and fast / 3×200m / 1:18 per 400 / 4 mi · tap for splits →",
+    "Easy run / 7:49–8:53/mi / 122–139 bpm / 5 mi",
+    "Easy run / 7:49–8:53/mi / 122–139 bpm / 5 mi",
+    "Rest / Full day off",
+    "State — 1600m / Championship / Goal 5:06 / 5 mi · tap for splits →",
+    "Long run / 7 mi · start 8:19, finish 9:09 / Stay under 139 bpm. Slowing down is fine / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:49–8:53/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Tue | q | Short and fast | 3×200m | 1:18 per 400 | 4",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "3|200|38.77548|180|race pace|r|fewer reps so you are fresh"
+      ]
+     },
+     "page": "a3459a4b45a65a60"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:49–8:53/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:49–8:53/mi | 122–139 bpm | 5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | State — 1600m | Championship | Goal 5:06 | 5",
+     "page": "f1a98fe209e9c8da"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi · start 8:19, finish 9:09 | Stay under 139 bpm. Slowing down is fine | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 12 2027",
+   "to": "Sun Apr 18 2027",
+   "phase": "Sharpen · rest up and race",
+   "step": 1,
+   "V": 57.754717,
+   "mi": 23,
+   "down": false,
+   "taper": true,
+   "meet": null,
+   "goal": {
+    "800": 141.673054,
+    "1600": 305.639766,
+    "3200": 654.474781,
+    "5000": 1056.894762
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:48–8:52/mi / 122–139 bpm / 3 mi",
+    "Short and fast / 3×200m / 1:18 per 400 / 3 mi · tap for splits →",
+    "Easy run / 7:48–8:52/mi / 122–139 bpm / 4 mi",
+    "Easy run / 7:48–8:52/mi / 122–139 bpm / 4 mi",
+    "Rest / Full day off",
+    "Easy run / 7:48–8:52/mi / 122–139 bpm / 4 mi",
+    "Long run / 5 mi · start 8:18, finish 9:09 / Stay under 139 bpm. Slowing down is fine / 5 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:48–8:52/mi | 122–139 bpm | 3"
+    },
+    {
+     "row": "Tue | q | Short and fast | 3×200m | 1:18 per 400 | 3",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "3|200|38.758753|180|race pace|r|fewer reps so you are fresh"
+      ]
+     },
+     "page": "bbc20cdeb3ae0c19"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:48–8:52/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:48–8:52/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:48–8:52/mi | 122–139 bpm | 4"
+    },
+    {
+     "row": "Sun | long | Long run | 5 mi · start 8:18, finish 9:09 | Stay under 139 bpm. Slowing down is fine | 5"
+    }
+   ]
+  }
+ ]
+}

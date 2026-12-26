@@ -1,0 +1,1102 @@
+{
+ "headline": [
+  "15-week season → State",
+  "Double Threshold · main event 1600m · 7 days a week · up to 70 miles a week",
+  "Fitness score55.3→58.4Weeks151600m now5:181600m target5:03Time to drop−0:15Biggest week70 mi",
+  "Your fitness score is 55.3, heading for 58.4 by your championship. It comes from your 3200m in 11:20. That is worth about: 800 2:26 · 1600 5:18 · 3200 11:20 · 5K 18:17."
+ ],
+ "season": {
+  "V0": 55.29896,
+  "Vend": 58.361828,
+  "gain": 3.062868,
+  "nw": 15,
+  "est800": 146.044228,
+  "ASR": 2.240499
+ },
+ "html": {
+  "paces": "d9be3a82812af7ec",
+  "hrbox": "f93d70d955b10a5e",
+  "asrbox": "68aac66ac0c35b11",
+  "phasebar": "cc8ae546ee468d6d"
+ },
+ "weekRows": [
+  "1 Jan 4 Base Easy miles to build your basenew phase 55.3threshold 6:19 5:18 55",
+  "2 Jan 11 Base Easy miles to build your baseweek 2 of this phase 55.3threshold 6:18 5:17 59",
+  "3 Jan 18 Base Easy miles to build your baseweek 3 of this phase 55.5threshold 6:18 5:17 64",
+  "4 Jan 25 Base Easy miles to build your baseeasier week 55.6threshold 6:17 5:16 54 C Opener",
+  "5 Feb 1 Threshold Strength and longer, steady workoutsnew phase 55.9threshold 6:15 5:15 70",
+  "6 Feb 8 Threshold Strength and longer, steady workoutsweek 2 of this phase 56.2threshold 6:14 5:13 70",
+  "7 Feb 15 Threshold Strength and longer, steady workoutsweek 3 of this phase 56.5threshold 6:12 5:12 65 C Invite",
+  "8 Feb 22 Threshold Strength and longer, steady workoutseasier week 56.8threshold 6:10 5:10 54",
+  "9 Mar 1 Double days Hard workouts for your eventnew phase 57.2threshold 6:08 5:08 69",
+  "10 Mar 8 Double days Hard workouts for your eventweek 2 of this phase 57.5threshold 6:07 5:07 69",
+  "11 Mar 15 Double days Hard workouts for your eventweek 3 of this phase 57.8threshold 6:05 5:05 69 B Conference",
+  "12 Mar 22 Double days Hard workouts for your eventeasier week 58.0threshold 6:04 5:04 54",
+  "13 Mar 29 Double days Hard workouts for your eventweek 5 of this phase 58.2threshold 6:03 5:04 69",
+  "14 Apr 5 Sharpen Less running, fresh legs, racefewer miles, race ready 58.3threshold 6:03 5:03 52 A State",
+  "15 Apr 12 Sharpen Less running, fresh legs, racefewer miles, race ready 58.4threshold 6:02 5:03 38"
+ ],
+ "weeks": [
+  {
+   "from": "Mon Jan 04 2027",
+   "to": "Sun Jan 10 2027",
+   "phase": "Base · easy miles",
+   "step": 0,
+   "V": 55.29896,
+   "mi": 55,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 146.044228,
+    "1600": 317.690657,
+    "3200": 680,
+    "5000": 1097.094843
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:36/mi / Easy enough to talk / 8 mi",
+    "Threshold / 2×1mi / 1:34 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:36/mi / Easy enough to talk / 8 mi",
+    "Hills / 2×200m / 1:19 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:36/mi / Easy enough to talk / 8 mi",
+    "Easy run / 7:36/mi / Easy enough to talk / 8 mi",
+    "Long run / 12 mi at 7:36/mi / Easy enough to talk / 12 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:36/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Tue | q | Threshold | 2×1mi | 1:34 per 400 | 6",
+     "sess": {
+      "name": "Threshold",
+      "tag": "t",
+      "note": "One session for now. Building tolerance before you start doubling.",
+      "sets": [
+       "2|1600|376.315716|60|threshold pace|t|trimmed to fit 45 min"
+      ]
+     },
+     "page": "7675f883d21f5546"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:36/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Thu | q | Hills | 2×200m | 1:19 per 400 | 5",
+     "sess": {
+      "name": "Hills",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "2|200|39.359206|90|speed effort, uphill|r|trimmed to fit 45 min"
+      ]
+     },
+     "page": "23bc30c765dec303"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:36/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:36/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Sun | long | Long run | 12 mi at 7:36/mi | Easy enough to talk | 12"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 11 2027",
+   "to": "Sun Jan 17 2027",
+   "phase": "Base · easy miles",
+   "step": 1,
+   "V": 55.337356,
+   "mi": 59,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.973507,
+    "1600": 317.494298,
+    "3200": 679.584817,
+    "5000": 1096.44124
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:35/mi / Easy enough to talk / 8 mi",
+    "Threshold / 2×1mi / 1:34 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:35/mi / Easy enough to talk / 9 mi",
+    "Hills / 2×200m / 1:19 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:35/mi / Easy enough to talk / 9 mi",
+    "Easy run / 7:35/mi / Easy enough to talk / 9 mi",
+    "Long run / 13 mi at 7:35/mi / Easy enough to talk / 13 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:35/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Tue | q | Threshold | 2×1mi | 1:34 per 400 | 6",
+     "sess": {
+      "name": "Threshold",
+      "tag": "t",
+      "note": "One session for now. Building tolerance before you start doubling.",
+      "sets": [
+       "2|1600|376.104039|56|threshold pace|t|4s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "23901ce5d29fe95e"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:35/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | q | Hills | 2×200m | 1:19 per 400 | 5",
+     "sess": {
+      "name": "Hills",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "2|200|39.337088|85|speed effort, uphill|r|5s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "97d282a128daf64d"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:35/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:35/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sun | long | Long run | 13 mi at 7:35/mi | Easy enough to talk | 13"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 18 2027",
+   "to": "Sun Jan 24 2027",
+   "phase": "Base · easy miles",
+   "step": 2,
+   "V": 55.450619,
+   "mi": 64,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.765342,
+    "1600": 316.916595,
+    "3200": 678.363177,
+    "5000": 1094.518023
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:35/mi / Easy enough to talk / 9 mi",
+    "Threshold / 2×1mi / 1:34 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:35/mi / Easy enough to talk / 10 mi",
+    "Hills / 2×200m / 1:19 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:35/mi / Easy enough to talk / 10 mi",
+    "Easy run / 7:35/mi / Easy enough to talk / 10 mi",
+    "Long run / 14 mi at 7:35/mi / Easy enough to talk / 14 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:35/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Tue | q | Threshold | 2×1mi | 1:34 per 400 | 6",
+     "sess": {
+      "name": "Threshold",
+      "tag": "t",
+      "note": "One session for now. Building tolerance before you start doubling.",
+      "sets": [
+       "2|1600|375.481162|53|threshold pace|t|+1 rep, 7s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "0cd97f8c4ead2424"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:35/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Thu | q | Hills | 2×200m | 1:19 per 400 | 5",
+     "sess": {
+      "name": "Hills",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "2|200|39.272005|79|speed effort, uphill|r|+1 rep, 11s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "d00ab77cfdd45214"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:35/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:35/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Sun | long | Long run | 14 mi at 7:35/mi | Easy enough to talk | 14"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 25 2027",
+   "to": "Sun Jan 31 2027",
+   "phase": "Base · easy miles",
+   "step": 3,
+   "V": 55.63307,
+   "mi": 54,
+   "down": true,
+   "taper": false,
+   "meet": "Opener 2027-01-30 C",
+   "goal": {
+    "800": 145.431441,
+    "1600": 315.990769,
+    "3200": 676.404945,
+    "5000": 1091.435042
+   },
+   "warn": "6bb492c9deaae651",
+   "cards": [
+    "Easy run / 7:33/mi / Easy enough to talk / 9 mi",
+    "Threshold / 2×1mi / 1:34 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:33/mi / Easy enough to talk / 9 mi",
+    "Easy run / 7:33/mi / Easy enough to talk / 9 mi",
+    "Rest / Full day off",
+    "Opener — 1600m / C race · part of normal training / Goal 5:16 / 9 mi · tap for splits →",
+    "Long run / 12 mi at 7:33/mi / Easy enough to talk / 12 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:33/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Tue | q | Threshold | 2×1mi | 1:34 per 400 | 6",
+     "sess": {
+      "name": "Threshold",
+      "tag": "t",
+      "note": "One session for now. Building tolerance before you start doubling.",
+      "sets": [
+       "2|1600|374.48261|60|threshold pace|t|easier week, one rep fewer, trimmed to fit 45 min"
+      ]
+     },
+     "page": "62c76271d5d83745"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:33/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:33/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Opener — 1600m | C race · part of normal training | Goal 5:16 | 9",
+     "page": "45ef8d74a6a396f0"
+    },
+    {
+     "row": "Sun | long | Long run | 12 mi at 7:33/mi | Easy enough to talk | 12"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 01 2027",
+   "to": "Sun Feb 07 2027",
+   "phase": "Threshold · one workout a day",
+   "step": 0,
+   "V": 55.87556,
+   "mi": 70,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.990357,
+    "1600": 314.769311,
+    "3200": 673.820599,
+    "5000": 1087.366031
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:32/mi / Easy enough to talk / 13 mi",
+    "Threshold / 2×1mi / 1:33 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:32/mi / Easy enough to talk / 13 mi",
+    "Short threshold reps / 2×400m / 1:31 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:32/mi / Easy enough to talk / 13 mi",
+    "Speed / 2×400m / 1:20 per 400 / 5 mi · tap for splits →",
+    "Long run / 15 mi at 7:32/mi / Easy enough to talk / 15 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:32/mi | Easy enough to talk | 13"
+    },
+    {
+     "row": "Tue | q | Threshold | 2×1mi | 1:33 per 400 | 6",
+     "sess": {
+      "name": "Threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|1600|373.164578|60|threshold pace|t|trimmed to fit 45 min"
+      ]
+     },
+     "page": "6f5aaaed21a13132"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:32/mi | Easy enough to talk | 13"
+    },
+    {
+     "row": "Thu | q | Short threshold reps | 2×400m | 1:31 per 400 | 5",
+     "sess": {
+      "name": "Short threshold reps",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|400|90.573927|45|threshold pace|t|trimmed to fit 45 min"
+      ]
+     },
+     "page": "9141d9cfb5ee4af6"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:32/mi | Easy enough to talk | 13"
+    },
+    {
+     "row": "Sat | q | Speed | 2×400m | 1:20 per 400 | 5",
+     "sess": {
+      "name": "Speed",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "2|400|79.621149|180|speed pace|r|trimmed to fit 45 min"
+      ]
+     },
+     "page": "634650f14faa2de3"
+    },
+    {
+     "row": "Sun | long | Long run | 15 mi at 7:32/mi | Easy enough to talk | 15"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 08 2027",
+   "to": "Sun Feb 14 2027",
+   "phase": "Threshold · one workout a day",
+   "step": 1,
+   "V": 56.165929,
+   "mi": 70,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.466185,
+    "1600": 313.320069,
+    "3200": 670.753101,
+    "5000": 1082.53586
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:30/mi / Easy enough to talk / 13 mi",
+    "Threshold / 2×1mi / 1:33 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:30/mi / Easy enough to talk / 13 mi",
+    "Short threshold reps / 2×400m / 1:30 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:30/mi / Easy enough to talk / 13 mi",
+    "Speed / 2×400m / 1:19 per 400 / 5 mi · tap for splits →",
+    "Long run / 15 mi at 7:30/mi / Easy enough to talk / 15 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:30/mi | Easy enough to talk | 13"
+    },
+    {
+     "row": "Tue | q | Threshold | 2×1mi | 1:33 per 400 | 6",
+     "sess": {
+      "name": "Threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|1600|371.599825|56|threshold pace|t|4s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "73437d68069e772e"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:30/mi | Easy enough to talk | 13"
+    },
+    {
+     "row": "Thu | q | Short threshold reps | 2×400m | 1:30 per 400 | 5",
+     "sess": {
+      "name": "Short threshold reps",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|400|90.194132|42|threshold pace|t|3s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "9c2f6838ba4c8c04"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:30/mi | Easy enough to talk | 13"
+    },
+    {
+     "row": "Sat | q | Speed | 2×400m | 1:19 per 400 | 5",
+     "sess": {
+      "name": "Speed",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "2|400|79.287694|169|speed pace|r|11s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "b886e87c4a96f13b"
+    },
+    {
+     "row": "Sun | long | Long run | 15 mi at 7:30/mi | Easy enough to talk | 15"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 15 2027",
+   "to": "Sun Feb 21 2027",
+   "phase": "Threshold · one workout a day",
+   "step": 2,
+   "V": 56.489617,
+   "mi": 65,
+   "down": false,
+   "taper": false,
+   "meet": "Invite 2027-02-20 C",
+   "goal": {
+    "800": 143.886946,
+    "1600": 311.721486,
+    "3200": 667.36798,
+    "5000": 1077.204969
+   },
+   "warn": "4d07a2e1e17d8294",
+   "cards": [
+    "Speed / 2×400m / 1:19 per 400 / 5 mi · tap for splits →",
+    "Threshold / 2×1mi / 1:32 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:28/mi / Easy enough to talk / 25 mi",
+    "Short threshold reps / 2×400m / 1:30 per 400 / 5 mi · tap for splits →",
+    "Rest / Full day off",
+    "Invite — 1600m / C race · part of normal training / Goal 5:12 / 10 mi · tap for splits →",
+    "Long run / 14 mi at 7:28/mi / Easy enough to talk / 14 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | q | Speed | 2×400m | 1:19 per 400 | 5",
+     "sess": {
+      "name": "Speed",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "2|400|78.919669|158|speed pace|r|+1 rep, 22s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "5e6fc55af86506b7"
+    },
+    {
+     "row": "Tue | q | Threshold | 2×1mi | 1:32 per 400 | 6",
+     "sess": {
+      "name": "Threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|1600|369.872653|53|threshold pace|t|+1 rep, 7s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "a07ae3855ea6766c"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:28/mi | Easy enough to talk | 25"
+    },
+    {
+     "row": "Thu | q | Short threshold reps | 2×400m | 1:30 per 400 | 5",
+     "sess": {
+      "name": "Short threshold reps",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|400|89.774916|40|threshold pace|t|+1 rep, 5s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "329eba8199d324b1"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Invite — 1600m | C race · part of normal training | Goal 5:12 | 10",
+     "page": "b83647273254bf30"
+    },
+    {
+     "row": "Sun | long | Long run | 14 mi at 7:28/mi | Easy enough to talk | 14"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 22 2027",
+   "to": "Sun Feb 28 2027",
+   "phase": "Threshold · one workout a day",
+   "step": 3,
+   "V": 56.830394,
+   "mi": 54,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.282835,
+    "1600": 310.057521,
+    "3200": 663.842702,
+    "5000": 1071.652686
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Easy run / 7:26/mi / Easy enough to talk / 7 mi",
+    "Threshold / 2×1mi / 1:32 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:26/mi / Easy enough to talk / 8 mi",
+    "Short threshold reps / 2×400m / 1:29 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:26/mi / Easy enough to talk / 8 mi",
+    "Easy run / 7:26/mi / Easy enough to talk / 8 mi",
+    "Long run / 12 mi at 7:26/mi / Easy enough to talk / 12 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:26/mi | Easy enough to talk | 7"
+    },
+    {
+     "row": "Tue | q | Threshold | 2×1mi | 1:32 per 400 | 6",
+     "sess": {
+      "name": "Threshold",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|1600|368.073518|60|threshold pace|t|easier week, one rep fewer, trimmed to fit 45 min"
+      ]
+     },
+     "page": "c5815ccee7ae1c98"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:26/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Thu | q | Short threshold reps | 2×400m | 1:29 per 400 | 5",
+     "sess": {
+      "name": "Short threshold reps",
+      "tag": "t",
+      "note": "",
+      "sets": [
+       "2|400|89.338232|45|threshold pace|t|easier week, one rep fewer, trimmed to fit 45 min"
+      ]
+     },
+     "page": "6163698bdd936021"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:26/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:26/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Sun | long | Long run | 12 mi at 7:26/mi | Easy enough to talk | 12"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 01 2027",
+   "to": "Sun Mar 07 2027",
+   "phase": "Double days · two workouts in a day",
+   "step": 0,
+   "V": 57.17117,
+   "mi": 69,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 142.684495,
+    "1600": 308.412727,
+    "3200": 660.356328,
+    "5000": 1066.160978
+   },
+   "warn": "e348219fda4faa11",
+   "cards": [
+    "Easy run / 7:23/mi / Easy enough to talk / 10 mi",
+    "Two threshold workouts / Morning 2×2000m, evening 2×400m / 1:34 then 1:29 per 400 / 12 mi · tap for splits →",
+    "Easy run / 7:23/mi / Easy enough to talk / 9 mi",
+    "Race workout / 2×800m / 1:23 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:23/mi / Easy enough to talk / 9 mi",
+    "Easy run / 7:23/mi / Easy enough to talk / 9 mi",
+    "Long run / 15 mi at 7:23/mi / Easy enough to talk / 15 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:23/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Tue | q | Two threshold workouts | Morning 2×2000m, evening 2×400m | 1:34 then 1:29 per 400 | 12",
+     "sess": {
+      "am": {
+       "name": "Morning: long reps",
+       "tag": "sub",
+       "note": "Morning session. Hold back on purpose — this is the easier half of the day.",
+       "sets": [
+        "2|2000|468.691244|60|steady pace|sub|trimmed to fit 45 min"
+       ]
+      },
+      "pm": {
+       "name": "Evening: short reps",
+       "tag": "t",
+       "note": "Evening session, same day. Faster but shorter, so it stays controlled.",
+       "sets": [
+        "2|400|88.906256|30|threshold pace|t|trimmed to fit 45 min"
+       ]
+      },
+      "note": "Two sessions, same day, several hours apart. If the evening one feels harder than the morning one, the morning was run too fast."
+     },
+     "page": "5f52b48c73d3d4bc"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:23/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | q | Race workout | 2×800m | 1:23 per 400 | 5",
+     "sess": {
+      "name": "Race workout",
+      "tag": "i",
+      "note": "The only genuinely hard day of the week. Respect it.",
+      "sets": [
+       "2|800|166.468636|180|hard interval pace|i|trimmed to fit 45 min"
+      ]
+     },
+     "page": "3e2666ff4508d7d4"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:23/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:23/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sun | long | Long run | 15 mi at 7:23/mi | Easy enough to talk | 15"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 08 2027",
+   "to": "Sun Mar 14 2027",
+   "phase": "Double days · two workouts in a day",
+   "step": 1,
+   "V": 57.494858,
+   "mi": 69,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 142.121425,
+    "1600": 306.867868,
+    "3200": 657.080229,
+    "5000": 1060.999834
+   },
+   "warn": "e348219fda4faa11",
+   "cards": [
+    "Easy run / 7:21/mi / Easy enough to talk / 10 mi",
+    "Two threshold workouts / Morning 2×2000m, evening 2×400m / 1:33 then 1:29 per 400 / 12 mi · tap for splits →",
+    "Easy run / 7:21/mi / Easy enough to talk / 9 mi",
+    "Race workout / 2×800m / 1:23 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:21/mi / Easy enough to talk / 9 mi",
+    "Easy run / 7:21/mi / Easy enough to talk / 9 mi",
+    "Long run / 15 mi at 7:21/mi / Easy enough to talk / 15 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:21/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Tue | q | Two threshold workouts | Morning 2×2000m, evening 2×400m | 1:33 then 1:29 per 400 | 12",
+     "sess": {
+      "am": {
+       "name": "Morning: long reps",
+       "tag": "sub",
+       "note": "Morning session. Hold back on purpose — this is the easier half of the day.",
+       "sets": [
+        "2|2000|466.551025|56|steady pace|sub|4s less rest, trimmed to fit 45 min"
+       ]
+      },
+      "pm": {
+       "name": "Evening: short reps",
+       "tag": "t",
+       "note": "Evening session, same day. Faster but shorter, so it stays controlled.",
+       "sets": [
+        "2|400|88.500231|28|threshold pace|t|2s less rest, trimmed to fit 45 min"
+       ]
+      },
+      "note": "Two sessions, same day, several hours apart. If the evening one feels harder than the morning one, the morning was run too fast."
+     },
+     "page": "f1a836da8aed7837"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:21/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | q | Race workout | 2×800m | 1:23 per 400 | 5",
+     "sess": {
+      "name": "Race workout",
+      "tag": "i",
+      "note": "The only genuinely hard day of the week. Respect it.",
+      "sets": [
+       "2|800|165.708802|169|hard interval pace|i|11s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "67ae23ca66220a2b"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:21/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:21/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sun | long | Long run | 15 mi at 7:21/mi | Easy enough to talk | 15"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 15 2027",
+   "to": "Sun Mar 21 2027",
+   "phase": "Double days · two workouts in a day",
+   "step": 2,
+   "V": 57.785227,
+   "mi": 69,
+   "down": false,
+   "taper": false,
+   "meet": "Conference 2027-03-20 B",
+   "goal": {
+    "800": 141.620624,
+    "1600": 305.496277,
+    "3200": 654.170304,
+    "5000": 1056.415008
+   },
+   "warn": "e348219fda4faa11",
+   "cards": [
+    "Easy run / 7:20/mi / Easy enough to talk / 11 mi",
+    "Two threshold workouts / Morning 2×2000m, evening 2×400m / 1:33 then 1:28 per 400 / 12 mi · tap for splits →",
+    "Easy run / 7:20/mi / Easy enough to talk / 10 mi",
+    "Easy run / 7:20/mi / Easy enough to talk / 10 mi",
+    "Rest / Full day off",
+    "Conference — 1600m / B race · a few lighter days first / Goal 5:05 / 11 mi · tap for splits →",
+    "Long run / 15 mi at 7:20/mi / Easy enough to talk / 15 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:20/mi | Easy enough to talk | 11"
+    },
+    {
+     "row": "Tue | q | Two threshold workouts | Morning 2×2000m, evening 2×400m | 1:33 then 1:28 per 400 | 12",
+     "sess": {
+      "am": {
+       "name": "Morning: long reps",
+       "tag": "sub",
+       "note": "Morning session. Hold back on purpose — this is the easier half of the day.",
+       "sets": [
+        "2|2000|464.649536|53|steady pace|sub|+1 rep, 7s less rest, trimmed to fit 45 min"
+       ]
+      },
+      "pm": {
+       "name": "Evening: short reps",
+       "tag": "t",
+       "note": "Evening session, same day. Faster but shorter, so it stays controlled.",
+       "sets": [
+        "2|400|88.139502|26|threshold pace|t|+1 rep, 4s less rest, trimmed to fit 45 min"
+       ]
+      },
+      "note": "Two sessions, same day, several hours apart. If the evening one feels harder than the morning one, the morning was run too fast."
+     },
+     "page": "6e7bb0ec1006a171"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:20/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:20/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Conference — 1600m | B race · a few lighter days first | Goal 5:05 | 11",
+     "page": "001504aff1be8178"
+    },
+    {
+     "row": "Sun | long | Long run | 15 mi at 7:20/mi | Easy enough to talk | 15"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 22 2027",
+   "to": "Sun Mar 28 2027",
+   "phase": "Double days · two workouts in a day",
+   "step": 3,
+   "V": 58.027717,
+   "mi": 54,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 141.205485,
+    "1600": 304.361027,
+    "3200": 651.760894,
+    "5000": 1052.618381
+   },
+   "warn": "542159b1f3e68bc5",
+   "cards": [
+    "Easy run / 7:18/mi / Easy enough to talk / 6 mi",
+    "Two threshold workouts / Morning 2×2000m, evening 2×400m / 1:33 then 1:28 per 400 / 12 mi · tap for splits →",
+    "Easy run / 7:18/mi / Easy enough to talk / 6 mi",
+    "Easy run / 7:18/mi / Easy enough to talk / 6 mi",
+    "Easy run / 7:18/mi / Easy enough to talk / 6 mi",
+    "Easy run / 7:18/mi / Easy enough to talk / 6 mi",
+    "Long run / 12 mi at 7:18/mi / Easy enough to talk / 12 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:18/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Tue | q | Two threshold workouts | Morning 2×2000m, evening 2×400m | 1:33 then 1:28 per 400 | 12",
+     "sess": {
+      "am": {
+       "name": "Morning: long reps",
+       "tag": "sub",
+       "note": "Morning session. Hold back on purpose — this is the easier half of the day.",
+       "sets": [
+        "2|2000|463.074758|60|steady pace|sub|easier week, one rep fewer, trimmed to fit 45 min"
+       ]
+      },
+      "pm": {
+       "name": "Evening: short reps",
+       "tag": "t",
+       "note": "Evening session, same day. Faster but shorter, so it stays controlled.",
+       "sets": [
+        "2|400|87.840758|30|threshold pace|t|easier week, one rep fewer, trimmed to fit 45 min"
+       ]
+      },
+      "note": "Two sessions, same day, several hours apart. If the evening one feels harder than the morning one, the morning was run too fast."
+     },
+     "page": "900d0fb2ee2b3e4a"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:18/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:18/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:18/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:18/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 12 mi at 7:18/mi | Easy enough to talk | 12"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 29 2027",
+   "to": "Sun Apr 04 2027",
+   "phase": "Double days · two workouts in a day",
+   "step": 4,
+   "V": 58.210168,
+   "mi": 69,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 140.894963,
+    "1600": 303.512893,
+    "3200": 649.960315,
+    "5000": 1049.780875
+   },
+   "warn": "e348219fda4faa11",
+   "cards": [
+    "Easy run / 7:17/mi / Easy enough to talk / 10 mi",
+    "Two threshold workouts / Morning 2×2000m, evening 2×400m / 1:32 then 1:28 per 400 / 12 mi · tap for splits →",
+    "Easy run / 7:17/mi / Easy enough to talk / 9 mi",
+    "Race workout / 2×800m / 1:22 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:17/mi / Easy enough to talk / 9 mi",
+    "Easy run / 7:17/mi / Easy enough to talk / 9 mi",
+    "Long run / 15 mi at 7:17/mi / Easy enough to talk / 15 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:17/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Tue | q | Two threshold workouts | Morning 2×2000m, evening 2×400m | 1:32 then 1:28 per 400 | 12",
+     "sess": {
+      "am": {
+       "name": "Morning: long reps",
+       "tag": "sub",
+       "note": "Morning session. Hold back on purpose — this is the easier half of the day.",
+       "sets": [
+        "2|2000|461.8977|46|steady pace|sub|+1 rep, 14s less rest, trimmed to fit 45 min"
+       ]
+      },
+      "pm": {
+       "name": "Evening: short reps",
+       "tag": "t",
+       "note": "Evening session, same day. Faster but shorter, so it stays controlled.",
+       "sets": [
+        "2|400|87.617467|23|threshold pace|t|+2 reps, 7s less rest, trimmed to fit 45 min"
+       ]
+      },
+      "note": "Two sessions, same day, several hours apart. If the evening one feels harder than the morning one, the morning was run too fast."
+     },
+     "page": "de615bca42c89a13"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:17/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | q | Race workout | 2×800m | 1:22 per 400 | 5",
+     "sess": {
+      "name": "Race workout",
+      "tag": "i",
+      "note": "The only genuinely hard day of the week. Respect it.",
+      "sets": [
+       "2|800|164.056995|137|hard interval pace|i|+2 reps, 43s less rest, trimmed to fit 45 min"
+      ]
+     },
+     "page": "715b3116f472f3a9"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:17/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:17/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sun | long | Long run | 15 mi at 7:17/mi | Easy enough to talk | 15"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 05 2027",
+   "to": "Sun Apr 11 2027",
+   "phase": "Sharpen · rest up and race",
+   "step": 0,
+   "V": 58.323431,
+   "mi": 52,
+   "down": false,
+   "taper": true,
+   "meet": "State 2027-04-10 A",
+   "goal": {
+    "800": 140.702981,
+    "1600": 302.988967,
+    "3200": 648.847797,
+    "5000": 1048.027567
+   },
+   "warn": "cce683d44a54555d",
+   "cards": [
+    "Easy run / 7:16/mi / Easy enough to talk / 10 mi",
+    "Short and fast / 2×300m / 1:17 per 400 / 5 mi · tap for splits →",
+    "Easy run / 7:16/mi / Easy enough to talk / 9 mi",
+    "Easy run / 7:16/mi / Easy enough to talk / 9 mi",
+    "Rest / Full day off",
+    "State — 1600m / Championship / Goal 5:03 / 8 mi · tap for splits →",
+    "Long run / 11 mi at 7:16/mi / Easy enough to talk / 11 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:16/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Tue | q | Short and fast | 2×300m | 1:17 per 400 | 5",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "i",
+      "note": "",
+      "sets": [
+       "2|300|57.678994|180|race pace|r|fewer reps so you are fresh"
+      ]
+     },
+     "page": "77bb2b3c5b038216"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:16/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:16/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | State — 1600m | Championship | Goal 5:03 | 8",
+     "page": "58ec8b2f4642f969"
+    },
+    {
+     "row": "Sun | long | Long run | 11 mi at 7:16/mi | Easy enough to talk | 11"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 12 2027",
+   "to": "Sun Apr 18 2027",
+   "phase": "Sharpen · rest up and race",
+   "step": 1,
+   "V": 58.361828,
+   "mi": 38,
+   "down": false,
+   "taper": true,
+   "meet": null,
+   "goal": {
+    "800": 140.638035,
+    "1600": 302.811803,
+    "3200": 648.471564,
+    "5000": 1047.434612
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Easy run / 7:16/mi / Easy enough to talk / 6 mi",
+    "Short and fast / 2×300m / 1:17 per 400 / 4 mi · tap for splits →",
+    "Easy run / 7:16/mi / Easy enough to talk / 5 mi",
+    "Easy run / 7:16/mi / Easy enough to talk / 5 mi",
+    "Easy run / 7:16/mi / Easy enough to talk / 5 mi",
+    "Easy run / 7:16/mi / Easy enough to talk / 5 mi",
+    "Long run / 8 mi at 7:16/mi / Easy enough to talk / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | easy | Easy run | 7:16/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Tue | q | Short and fast | 2×300m | 1:17 per 400 | 4",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "i",
+      "note": "",
+      "sets": [
+       "2|300|57.648291|180|race pace|r|fewer reps so you are fresh"
+      ]
+     },
+     "page": "7d3d45d725e0d7b5"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:16/mi | Easy enough to talk | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:16/mi | Easy enough to talk | 5"
+    },
+    {
+     "row": "Fri | easy | Easy run | 7:16/mi | Easy enough to talk | 5"
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:16/mi | Easy enough to talk | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi at 7:16/mi | Easy enough to talk | 8"
+    }
+   ]
+  }
+ ]
+}

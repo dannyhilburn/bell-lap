@@ -1,0 +1,1016 @@
+{
+ "headline": [
+  "15-week season → State",
+  "Tinman · main event 3200m · 5 days a week · up to 45 miles a week",
+  "Fitness score55.3→56.9Weeks153200m now11:203200m target11:03Time to drop−0:17Biggest week45 mi",
+  "Your fitness score is 55.3, heading for 56.9 by your championship. It comes from your 3200m in 11:20. That is worth about: 800 2:26 · 1600 5:18 · 3200 11:20 · 5K 18:17."
+ ],
+ "season": {
+  "V0": 55.29896,
+  "Vend": 56.895202,
+  "gain": 1.596242,
+  "nw": 15,
+  "est800": 146.044228,
+  "ASR": 2.240499
+ },
+ "html": {
+  "paces": "798fdf40e6560853",
+  "hrbox": "f93d70d955b10a5e",
+  "asrbox": "68aac66ac0c35b11",
+  "phasebar": "cc9a785ea7904589"
+ },
+ "weekRows": [
+  "1 Jan 4 Base Easy miles to build your basenew phase 55.3threshold 6:19 11:20 32",
+  "2 Jan 11 Base Easy miles to build your baseweek 2 of this phase 55.3threshold 6:18 11:20 35",
+  "3 Jan 18 Base Easy miles to build your baseweek 3 of this phase 55.4threshold 6:18 11:19 37",
+  "4 Jan 25 Base Easy miles to build your baseeasier week 55.5threshold 6:18 11:18 31 C Opener",
+  "5 Feb 1 Fast steady running Strength and longer, steady workoutsnew phase 55.6threshold 6:17 11:17 43",
+  "6 Feb 8 Fast steady running Strength and longer, steady workoutsweek 2 of this phase 55.8threshold 6:16 11:15 45",
+  "7 Feb 15 Fast steady running Strength and longer, steady workoutsweek 3 of this phase 55.9threshold 6:15 11:13 45 C Invite",
+  "8 Feb 22 Fast steady running Strength and longer, steady workoutseasier week 56.1threshold 6:14 11:11 35",
+  "9 Mar 1 Race fitness Hard workouts for your eventnew phase 56.3threshold 6:13 11:10 42",
+  "10 Mar 8 Race fitness Hard workouts for your eventweek 2 of this phase 56.4threshold 6:12 11:08 42",
+  "11 Mar 15 Race fitness Hard workouts for your eventweek 3 of this phase 56.6threshold 6:11 11:06 42 B Conference",
+  "12 Mar 22 Race fitness Hard workouts for your eventeasier week 56.7threshold 6:11 11:05 33",
+  "13 Mar 29 Race fitness Hard workouts for your eventweek 5 of this phase 56.8threshold 6:10 11:04 42",
+  "14 Apr 5 Sharpen Less running, fresh legs, racefewer miles, race ready 56.9threshold 6:10 11:03 31 A State",
+  "15 Apr 12 Sharpen Less running, fresh legs, racefewer miles, race ready 56.9threshold 6:10 11:03 23"
+ ],
+ "weeks": [
+  {
+   "from": "Mon Jan 04 2027",
+   "to": "Sun Jan 10 2027",
+   "phase": "Base · easy runs and strides",
+   "step": 0,
+   "V": 55.29896,
+   "mi": 32,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 146.044228,
+    "1600": 317.690657,
+    "3200": 680,
+    "5000": 1097.094843
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady 800s / 6×800m / 1:30 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:36/mi / Easy enough to talk / 7 mi",
+    "Strides and hills / 10×150m / 1:20 per 400 / 4 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:36/mi / Easy enough to talk / 8 mi",
+    "Long run / 7 mi at 7:36/mi / Easy enough to talk / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady 800s | 6×800m | 1:30 per 400 | 6",
+     "sess": {
+      "name": "Fast steady 800s",
+      "tag": "cv",
+      "note": "This pace sits between threshold and hard intervals.",
+      "sets": [
+       "6|800|180.70197|60|fast steady pace|cv|baseline"
+      ]
+     },
+     "page": "969f113fc0d60582"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:36/mi | Easy enough to talk | 7"
+    },
+    {
+     "row": "Thu | q | Strides and hills | 10×150m | 1:20 per 400 | 4",
+     "sess": {
+      "name": "Strides and hills",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "10|150|30.109793|90|a fast, relaxed pace|r|baseline"
+      ]
+     },
+     "page": "c9dbd58c8215ce3e"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:36/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi at 7:36/mi | Easy enough to talk | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 11 2027",
+   "to": "Sun Jan 17 2027",
+   "phase": "Base · easy runs and strides",
+   "step": 1,
+   "V": 55.31897,
+   "mi": 35,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 146.007361,
+    "1600": 317.58829,
+    "3200": 679.783557,
+    "5000": 1096.754108
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady 800s / 6×800m / 1:30 per 400 / 7 mi · tap for splits →",
+    "Easy run / 7:35/mi / Easy enough to talk / 7 mi",
+    "Strides and hills / 10×150m / 1:20 per 400 / 5 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:35/mi / Easy enough to talk / 8 mi",
+    "Long run / 8 mi at 7:35/mi / Easy enough to talk / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady 800s | 6×800m | 1:30 per 400 | 7",
+     "sess": {
+      "name": "Fast steady 800s",
+      "tag": "cv",
+      "note": "This pace sits between threshold and hard intervals.",
+      "sets": [
+       "6|800|180.648972|56|fast steady pace|cv|4s less rest"
+      ]
+     },
+     "page": "15da6a051b4fc9cd"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:35/mi | Easy enough to talk | 7"
+    },
+    {
+     "row": "Thu | q | Strides and hills | 10×150m | 1:20 per 400 | 5",
+     "sess": {
+      "name": "Strides and hills",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "10|150|30.100972|85|a fast, relaxed pace|r|5s less rest"
+      ]
+     },
+     "page": "7c704e2ad17648ef"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:35/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi at 7:35/mi | Easy enough to talk | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 18 2027",
+   "to": "Sun Jan 24 2027",
+   "phase": "Base · easy runs and strides",
+   "step": 2,
+   "V": 55.377998,
+   "mi": 37,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.898732,
+    "1600": 317.286738,
+    "3200": 679.145922,
+    "5000": 1095.7503
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady 800s / 7×800m / 1:30 per 400 / 7 mi · tap for splits →",
+    "Easy run / 7:35/mi / Easy enough to talk / 8 mi",
+    "Strides and hills / 11×150m / 1:20 per 400 / 5 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:35/mi / Easy enough to talk / 9 mi",
+    "Long run / 8 mi at 7:35/mi / Easy enough to talk / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady 800s | 7×800m | 1:30 per 400 | 7",
+     "sess": {
+      "name": "Fast steady 800s",
+      "tag": "cv",
+      "note": "This pace sits between threshold and hard intervals.",
+      "sets": [
+       "7|800|180.492836|53|fast steady pace|cv|+1 rep, 7s less rest"
+      ]
+     },
+     "page": "fdf55f003fda9954"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:35/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Thu | q | Strides and hills | 11×150m | 1:20 per 400 | 5",
+     "sess": {
+      "name": "Strides and hills",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "11|150|30.074985|79|a fast, relaxed pace|r|+1 rep, 11s less rest"
+      ]
+     },
+     "page": "9ec62335ec1ee5b6"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:35/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi at 7:35/mi | Easy enough to talk | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Jan 25 2027",
+   "to": "Sun Jan 31 2027",
+   "phase": "Base · easy runs and strides",
+   "step": 3,
+   "V": 55.473085,
+   "mi": 31,
+   "down": true,
+   "taper": false,
+   "meet": "Opener 2027-01-30 C",
+   "goal": {
+    "800": 145.724134,
+    "1600": 316.802281,
+    "3200": 678.121417,
+    "5000": 1094.137414
+   },
+   "warn": "6bb492c9deaae651",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady 800s / 5×800m / 1:30 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:34/mi / Easy enough to talk / 6 mi",
+    "Easy run / 7:34/mi / Easy enough to talk / 7 mi",
+    "Rest / Full day off",
+    "Opener — 3200m / C race · part of normal training / Goal 11:18 / 5 mi · tap for splits →",
+    "Long run / 7 mi at 7:34/mi / Easy enough to talk / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady 800s | 5×800m | 1:30 per 400 | 6",
+     "sess": {
+      "name": "Fast steady 800s",
+      "tag": "cv",
+      "note": "This pace sits between threshold and hard intervals.",
+      "sets": [
+       "5|800|180.241957|60|fast steady pace|cv|easier week, one rep fewer"
+      ]
+     },
+     "page": "1b8e34bfc0f416d7"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:34/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:34/mi | Easy enough to talk | 7"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Opener — 3200m | C race · part of normal training | Goal 11:18 | 5",
+     "page": "5496bb7c1fbae47b"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi at 7:34/mi | Easy enough to talk | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 01 2027",
+   "to": "Sun Feb 07 2027",
+   "phase": "Fast steady running",
+   "step": 0,
+   "V": 55.59946,
+   "mi": 43,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.492818,
+    "1600": 316.160878,
+    "3200": 676.764786,
+    "5000": 1092.001579
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady 1000s / 8×1000m / 1:30 per 400 / 9 mi · tap for splits →",
+    "Easy run / 7:34/mi / Easy enough to talk / 9 mi",
+    "Short and fast / 10×400m / 1:20 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:34/mi / Easy enough to talk / 9 mi",
+    "Long run / 9 mi at 7:34/mi / Easy enough to talk / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady 1000s | 8×1000m | 1:30 per 400 | 9",
+     "sess": {
+      "name": "Fast steady 1000s",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "8|1000|224.887154|60|fast steady pace|cv|baseline"
+      ]
+     },
+     "page": "1e3007e853db478e"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:34/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | q | Short and fast | 10×400m | 1:20 per 400 | 7",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "Quick and sharp. Rest fully between reps.",
+      "sets": [
+       "10|400|79.941166|150|speed pace|r|baseline"
+      ]
+     },
+     "page": "0a152c859571b366"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:34/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi at 7:34/mi | Easy enough to talk | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 08 2027",
+   "to": "Sun Feb 14 2027",
+   "phase": "Fast steady running",
+   "step": 1,
+   "V": 55.750789,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 145.21693,
+    "1600": 315.396521,
+    "3200": 675.14776,
+    "5000": 1089.455667
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady 1000s / 8×1000m / 1:30 per 400 / 9 mi · tap for splits →",
+    "Easy run / 7:33/mi / Easy enough to talk / 9 mi",
+    "Short and fast / 10×400m / 1:20 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:33/mi / Easy enough to talk / 10 mi",
+    "Long run / 10 mi at 7:33/mi / Easy enough to talk / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady 1000s | 8×1000m | 1:30 per 400 | 9",
+     "sess": {
+      "name": "Fast steady 1000s",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "8|1000|224.392106|56|fast steady pace|cv|4s less rest"
+      ]
+     },
+     "page": "6fe3844b5a699b2e"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:33/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | q | Short and fast | 10×400m | 1:20 per 400 | 7",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "Quick and sharp. Rest fully between reps.",
+      "sets": [
+       "10|400|79.765408|141|speed pace|r|9s less rest"
+      ]
+     },
+     "page": "2347b9ce6f74a638"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:33/mi | Easy enough to talk | 10"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi at 7:33/mi | Easy enough to talk | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 15 2027",
+   "to": "Sun Feb 21 2027",
+   "phase": "Fast steady running",
+   "step": 2,
+   "V": 55.919482,
+   "mi": 45,
+   "down": false,
+   "taper": false,
+   "meet": "Invite 2027-02-20 C",
+   "goal": {
+    "800": 144.91079,
+    "1600": 314.549162,
+    "3200": 673.354711,
+    "5000": 1086.632463
+   },
+   "warn": "4d07a2e1e17d8294",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady 1000s / 9×1000m / 1:30 per 400 / 10 mi · tap for splits →",
+    "Easy run / 7:31/mi / Easy enough to talk / 11 mi",
+    "Short and fast / 11×400m / 1:20 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Invite — 3200m / C race · part of normal training / Goal 11:13 / 7 mi · tap for splits →",
+    "Long run / 10 mi at 7:31/mi / Easy enough to talk / 10 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady 1000s | 9×1000m | 1:30 per 400 | 10",
+     "sess": {
+      "name": "Fast steady 1000s",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "9|1000|223.843114|53|fast steady pace|cv|+1 rep, 7s less rest"
+      ]
+     },
+     "page": "0b0e6a5cf700d7b9"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:31/mi | Easy enough to talk | 11"
+    },
+    {
+     "row": "Thu | q | Short and fast | 11×400m | 1:20 per 400 | 7",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "Quick and sharp. Rest fully between reps.",
+      "sets": [
+       "11|400|79.570507|132|speed pace|r|+1 rep, 18s less rest"
+      ]
+     },
+     "page": "f17b22e95b363772"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Invite — 3200m | C race · part of normal training | Goal 11:13 | 7",
+     "page": "7a428afaeb1bf3b1"
+    },
+    {
+     "row": "Sun | long | Long run | 10 mi at 7:31/mi | Easy enough to talk | 10"
+    }
+   ]
+  },
+  {
+   "from": "Mon Feb 22 2027",
+   "to": "Sun Feb 28 2027",
+   "phase": "Fast steady running",
+   "step": 3,
+   "V": 56.097081,
+   "mi": 35,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.590078,
+    "1600": 313.662384,
+    "3200": 671.477771,
+    "5000": 1083.676992
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady 1000s / 7×1000m / 1:29 per 400 / 8 mi · tap for splits →",
+    "Easy run / 7:30/mi / Easy enough to talk / 7 mi",
+    "Easy run / 7:30/mi / Easy enough to talk / 6 mi",
+    "Rest / Full day off",
+    "Easy run / 7:30/mi / Easy enough to talk / 6 mi",
+    "Long run / 8 mi at 7:30/mi / Easy enough to talk / 8 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady 1000s | 7×1000m | 1:29 per 400 | 8",
+     "sess": {
+      "name": "Fast steady 1000s",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "7|1000|223.268373|60|fast steady pace|cv|easier week, one rep fewer"
+      ]
+     },
+     "page": "25e8e857ef85d026"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:30/mi | Easy enough to talk | 7"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:30/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:30/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Sun | long | Long run | 8 mi at 7:30/mi | Easy enough to talk | 8"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 01 2027",
+   "to": "Sun Mar 07 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 0,
+   "V": 56.27468,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 144.270983,
+    "1600": 312.781009,
+    "3200": 669.611779,
+    "5000": 1080.738575
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady, then hard / 4×1000m + 4×400m / 1:29 per 400 / 8 mi · tap for splits →",
+    "Easy run / 7:29/mi / Easy enough to talk / 9 mi",
+    "Race workout / 5×800m / 1:24 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:29/mi / Easy enough to talk / 9 mi",
+    "Long run / 9 mi at 7:29/mi / Easy enough to talk / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 4×1000m + 4×400m | 1:29 per 400 | 8",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "4|1000|222.696918|60|fast steady pace|cv|baseline",
+       "4|400|84.307289|90|hard interval pace|i|baseline"
+      ]
+     },
+     "page": "205b78bd54256c6a"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:29/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | q | Race workout | 5×800m | 1:24 per 400 | 7",
+     "sess": {
+      "name": "Race workout",
+      "tag": "i",
+      "note": "",
+      "sets": [
+       "5|800|168.614578|180|race effort|i|baseline"
+      ]
+     },
+     "page": "5deca117ea0ee1c8"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:29/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi at 7:29/mi | Easy enough to talk | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 08 2027",
+   "to": "Sun Mar 14 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 1,
+   "V": 56.443373,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.969375,
+    "1600": 311.948789,
+    "3200": 667.849408,
+    "5000": 1077.963162
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady, then hard / 4×1000m + 4×400m / 1:29 per 400 / 8 mi · tap for splits →",
+    "Easy run / 7:28/mi / Easy enough to talk / 9 mi",
+    "Race workout / 5×800m / 1:24 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:28/mi / Easy enough to talk / 9 mi",
+    "Long run / 9 mi at 7:28/mi / Easy enough to talk / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 4×1000m + 4×400m | 1:29 per 400 | 8",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "4|1000|222.157138|56|fast steady pace|cv|4s less rest",
+       "4|400|84.103019|85|hard interval pace|i|5s less rest"
+      ]
+     },
+     "page": "bcbc185c815ed5d3"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:28/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Thu | q | Race workout | 5×800m | 1:24 per 400 | 7",
+     "sess": {
+      "name": "Race workout",
+      "tag": "i",
+      "note": "",
+      "sets": [
+       "5|800|168.206037|169|race effort|i|11s less rest"
+      ]
+     },
+     "page": "8147cdd92348f619"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:28/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi at 7:28/mi | Easy enough to talk | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 15 2027",
+   "to": "Sun Mar 21 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 2,
+   "V": 56.594701,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": "Conference 2027-03-20 B",
+   "goal": {
+    "800": 143.700038,
+    "1600": 311.206311,
+    "3200": 666.276716,
+    "5000": 1075.486312
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady, then hard / 5×1000m + 5×400m / 1:29 per 400 / 9 mi · tap for splits →",
+    "Easy run / 7:27/mi / Easy enough to talk / 8 mi",
+    "Easy run / 7:27/mi / Easy enough to talk / 9 mi",
+    "Rest / Full day off",
+    "Conference — 3200m / B race · a few lighter days first / Goal 11:06 / 7 mi · tap for splits →",
+    "Long run / 9 mi at 7:27/mi / Easy enough to talk / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 5×1000m + 5×400m | 1:29 per 400 | 9",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "5|1000|221.675402|53|fast steady pace|cv|+1 rep, 7s less rest",
+       "5|400|83.920718|79|hard interval pace|i|+1 rep, 11s less rest"
+      ]
+     },
+     "page": "0cd7ac977c91f0d9"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:27/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:27/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | Conference — 3200m | B race · a few lighter days first | Goal 11:06 | 7",
+     "page": "ba9b7c6fa1039b19"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi at 7:27/mi | Easy enough to talk | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 22 2027",
+   "to": "Sun Mar 28 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 3,
+   "V": 56.721077,
+   "mi": 33,
+   "down": true,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.475993,
+    "1600": 310.589194,
+    "3200": 664.969295,
+    "5000": 1073.427137
+   },
+   "warn": "518539d244548a15",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady, then hard / 3×1000m + 3×400m / 1:29 per 400 / 6 mi · tap for splits →",
+    "Easy run / 7:26/mi / Easy enough to talk / 6 mi",
+    "Easy run / 7:26/mi / Easy enough to talk / 7 mi",
+    "Rest / Full day off",
+    "Easy run / 7:26/mi / Easy enough to talk / 7 mi",
+    "Long run / 7 mi at 7:26/mi / Easy enough to talk / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 3×1000m + 3×400m | 1:29 per 400 | 6",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "3|1000|221.274885|60|fast steady pace|cv|easier week, one rep fewer",
+       "3|400|83.769155|90|hard interval pace|i|easier week, one rep fewer"
+      ]
+     },
+     "page": "5bd856e022c41cac"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:26/mi | Easy enough to talk | 6"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:26/mi | Easy enough to talk | 7"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:26/mi | Easy enough to talk | 7"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi at 7:26/mi | Easy enough to talk | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Mar 29 2027",
+   "to": "Sun Apr 04 2027",
+   "phase": "Race fitness · fast steady plus hard",
+   "step": 4,
+   "V": 56.816163,
+   "mi": 42,
+   "down": false,
+   "taper": false,
+   "meet": null,
+   "goal": {
+    "800": 143.307946,
+    "1600": 310.12662,
+    "3200": 663.989129,
+    "5000": 1071.883323
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Fast steady, then hard / 5×1000m + 5×400m / 1:28 per 400 / 9 mi · tap for splits →",
+    "Easy run / 7:26/mi / Easy enough to talk / 8 mi",
+    "Race workout / 6×800m / 1:24 per 400 / 7 mi · tap for splits →",
+    "Rest / Full day off",
+    "Easy run / 7:26/mi / Easy enough to talk / 9 mi",
+    "Long run / 9 mi at 7:26/mi / Easy enough to talk / 9 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Fast steady, then hard | 5×1000m + 5×400m | 1:28 per 400 | 9",
+     "sess": {
+      "name": "Fast steady, then hard",
+      "tag": "cv",
+      "note": "",
+      "sets": [
+       "5|1000|220.974599|46|fast steady pace|cv|+1 rep, 14s less rest",
+       "5|400|83.655524|68|hard interval pace|i|+1 rep, 22s less rest"
+      ]
+     },
+     "page": "88e84a82bd6b28f1"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:26/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Thu | q | Race workout | 6×800m | 1:24 per 400 | 7",
+     "sess": {
+      "name": "Race workout",
+      "tag": "i",
+      "note": "",
+      "sets": [
+       "6|800|167.311047|137|race effort|i|+1 rep, 43s less rest"
+      ]
+     },
+     "page": "3e01ab1f562f9d6c"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:26/mi | Easy enough to talk | 9"
+    },
+    {
+     "row": "Sun | long | Long run | 9 mi at 7:26/mi | Easy enough to talk | 9"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 05 2027",
+   "to": "Sun Apr 11 2027",
+   "phase": "Sharpen · rest up and race",
+   "step": 0,
+   "V": 56.875192,
+   "mi": 31,
+   "down": false,
+   "taper": true,
+   "meet": "State 2027-04-10 A",
+   "goal": {
+    "800": 143.20385,
+    "1600": 309.840211,
+    "3200": 663.382181,
+    "5000": 1070.927317
+   },
+   "warn": "cce683d44a54555d",
+   "cards": [
+    "Rest / Full day off",
+    "Short and fast / 3×200m / 1:18 per 400 / 4 mi · tap for splits →",
+    "Easy run / 7:25/mi / Easy enough to talk / 7 mi",
+    "Easy run / 7:25/mi / Easy enough to talk / 8 mi",
+    "Rest / Full day off",
+    "State — 3200m / Championship / Goal 11:03 / 5 mi · tap for splits →",
+    "Long run / 7 mi at 7:25/mi / Easy enough to talk / 7 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Short and fast | 3×200m | 1:18 per 400 | 4",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "3|200|39.24314|180|race pace|r|fewer reps so you are fresh"
+      ]
+     },
+     "page": "222dddf5f06bfa45"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:25/mi | Easy enough to talk | 7"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:25/mi | Easy enough to talk | 8"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | race | State — 3200m | Championship | Goal 11:03 | 5",
+     "page": "058d10f852a79a51"
+    },
+    {
+     "row": "Sun | long | Long run | 7 mi at 7:25/mi | Easy enough to talk | 7"
+    }
+   ]
+  },
+  {
+   "from": "Mon Apr 12 2027",
+   "to": "Sun Apr 18 2027",
+   "phase": "Sharpen · rest up and race",
+   "step": 1,
+   "V": 56.895202,
+   "mi": 23,
+   "down": false,
+   "taper": true,
+   "meet": null,
+   "goal": {
+    "800": 143.168601,
+    "1600": 309.743249,
+    "3200": 663.17669,
+    "5000": 1070.603644
+   },
+   "warn": "e3b0c44298fc1c14",
+   "cards": [
+    "Rest / Full day off",
+    "Short and fast / 3×200m / 1:18 per 400 / 3 mi · tap for splits →",
+    "Easy run / 7:25/mi / Easy enough to talk / 5 mi",
+    "Easy run / 7:25/mi / Easy enough to talk / 5 mi",
+    "Rest / Full day off",
+    "Easy run / 7:25/mi / Easy enough to talk / 5 mi",
+    "Long run / 5 mi at 7:25/mi / Easy enough to talk / 5 mi"
+   ],
+   "days": [
+    {
+     "row": "Mon | rest |  |  |  | "
+    },
+    {
+     "row": "Tue | q | Short and fast | 3×200m | 1:18 per 400 | 3",
+     "sess": {
+      "name": "Short and fast",
+      "tag": "r",
+      "note": "",
+      "sets": [
+       "3|200|39.231967|180|race pace|r|fewer reps so you are fresh"
+      ]
+     },
+     "page": "e860e186ebcf242a"
+    },
+    {
+     "row": "Wed | easy | Easy run | 7:25/mi | Easy enough to talk | 5"
+    },
+    {
+     "row": "Thu | easy | Easy run | 7:25/mi | Easy enough to talk | 5"
+    },
+    {
+     "row": "Fri | rest |  |  |  | "
+    },
+    {
+     "row": "Sat | easy | Easy run | 7:25/mi | Easy enough to talk | 5"
+    },
+    {
+     "row": "Sun | long | Long run | 5 mi at 7:25/mi | Easy enough to talk | 5"
+    }
+   ]
+  }
+ ]
+}
