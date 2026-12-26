@@ -47,7 +47,7 @@ function exportCalendar(){
 function printSeason(){
   const all=seasonDays(), p=progressOf(all);
   document.getElementById('printView').innerHTML=`<h1>Bell Lap: ${esc(document.getElementById('s2h').textContent)}</h1>
-    <p>${esc(document.getElementById('s2sub').textContent)} · ${p.done} of ${p.total} sessions done</p>
+    <p>${esc(document.getElementById('s2sub').textContent)} · ${p.done} of ${p.total} sessions done${planGoals().map(g=>` · ${evName(g.ev)} goal ${fmt(g.t)}`).join('')}</p>
     ${PLAN.weeks.map((w,i)=>`<section><h2>Week ${i+1} · ${esc(w.phase.name)} · ${w.vol.mi} mi</h2><table><tbody>${all.filter(x=>x.wi===i).map(x=>`<tr class="${isPlanned(x)?'':'r'}">
       <td class="b">${isPlanned(x)?(isDone(x.date)?'☑':'☐'):''}</td><td class="a">${niceDay(x.date)}</td><td class="n">${isPlanned(x)?esc(x.day.title):'Rest'}</td>
       <td>${isPlanned(x)?dayLines(x).map(esc).join('<br>'):''}</td><td class="mm">${x.day.mi?x.day.mi+' mi':''}</td></tr>`).join('')}</tbody></table></section>`).join('')}

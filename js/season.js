@@ -134,6 +134,7 @@ function decorateWeek(){
 }
 function decorateWorkout(){
   const x=PLAN&&seasonDays().find(x=>x.wi===curWeek&&x.j===curDay);
+  document.getElementById('wgoal').innerHTML=x?goalLaps(x.day):'';
   document.getElementById('wdone').innerHTML=x&&isPlanned(x)?`${doneButton(x.date)}<span class="hint">${niceDay(x.date,{weekday:'long',month:'long',day:'numeric'})}</span>`:'';
 }
 function decorateSeason(){
@@ -182,7 +183,7 @@ function drawToday(){
   else body=`<div class="tl"><b>Rest day</b>${next?`<span class="dd">Next, ${niceDay(next.date)}: ${esc(next.day.title)}</span>`:''}</div>${next?`<div class="tb">${go2(next.date,'See next')}</div>`:''}`;
   el.innerHTML=`<div class="card tcard"><div class="k">Today · ${niceDay(now)}</div>${body}</div>`;
 }
-function refreshProgress(){ if(!PLAN) return; decorateSeason(); drawOthers(); decorateWeek(); decorateWorkout(); drawToday(); }
+function refreshProgress(){ if(!PLAN) return; decorateSeason(); drawGoalBox(); drawOthers(); decorateWeek(); decorateWorkout(); drawToday(); }
 
 /* ============ SAVE AND RESTORE THE SEASON ============ */
 let currentSeasonSettings=null;
@@ -204,3 +205,4 @@ function showSavedSeason(){
 window.addEventListener('storage',e=>{ if(e.key==='bellLap.v1.'+BLStore.owner&&e.newValue){BLStore.reload(); showSavedSeason();} });
 document.addEventListener('visibilitychange',()=>{ if(!document.hidden) refreshProgress(); });   // the date may have moved on
 showSavedSeason();
+drawGoals();

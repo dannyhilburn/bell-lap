@@ -4,9 +4,9 @@ Choices made while building, each the simplest one that can be undone.
 
 ## Training logic that looks wrong (not changed)
 
-Standard mode's plans are exactly as they were. These need a decision from Dan. The first two matter most.
+Standard mode's plans are exactly as they were, apart from the fixed item. The rest need a decision from Dan. Item 2 matters most.
 
-1. **The "5K XC / 8000m" option treats a 5K as 8000 m.** A 19:00 5K entered there gives a VDOT of 94.7 instead of 52.9, so every pace is far too fast. Until it is fixed, enter a 5K XC time under "5000m".
+1. **Fixed at Dan's request: a 5K XC time was read as an 8000 m time.** The race list had one option labelled "5K XC / 8000m" that used 8000 m. A 19:00 5K gave a VDOT of 94.7 instead of 52.9, so every pace was far too fast. There are now two options, "5000m / 5K XC" and "8000m / 8K XC". Anyone who saved a 5K under the old option must pick 5000m and rebuild.
 2. **A Monday start with a Saturday championship adds a week after the championship.** The championship then falls in the first taper week at about 75% of peak miles, not the 55% the app describes. Week count is rounded where it should be rounded down.
 3. **"Train through" meets do not replace a workout.** The app says one is removed. In a normal Daniels week with a C meet, both workouts stay.
 4. **Meets are always drawn on Saturday.** The calendar, print view and Today card use the real date and swap the two days. The plan is unchanged.
@@ -65,6 +65,7 @@ Sources, read 26 Dec 2026: [Firebase plans](https://firebase.google.com/docs/pro
 - **It assumes no fitness gain.** Standard mode projects improvement. For adults the plan holds today's fitness until a new race is entered.
 - **Marathon predictions from a shorter race are slowed 5%.** One study found the usual formula 10 minutes too fast for the median recreational runner.
 - **Endurance Mode is labelled for adults.** Marathon and ultra plans are not aimed at high school runners.
+- **Goals in Standard mode compare, they do not steer.** A goal is checked against today's fitness and the plan's projection. Within 2% of the projection counts as a stretch. Workouts and paces ignore it, so an ambitious goal cannot make training too hard.
 - **Small extras:** Today card, share a week as text, home screen icon, user guide.
 - **No offline mode.** It needs a service worker, which can leave people on an old version.
 

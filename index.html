@@ -126,6 +126,9 @@ tr.meetwk td{background:#1f1728}
   .seg h5 span{float:none!important;display:block!important;margin-top:4px}
   .auth-name{max-width:76px}
 }
+/* goals */
+.goal{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:9px 0;border-top:1px solid var(--line)}
+.goal b{font-size:19px}.goal div span{color:var(--dim);font-size:13px}.goal p{width:100%;margin:0}
 /* Standard and Endurance Mode */
 .end,body.endurance .trk{display:none}
 body.endurance .end{display:block}
@@ -247,11 +250,20 @@ body.endurance .end{display:block}
   </div>
 
   <div class="card trk" style="margin-bottom:14px">
+    <h4 style="margin:0 0 3px;font-size:14px">Your goals</h4>
+    <p class="hint" style="margin:0 0 14px">What do you want to run this season? The plan tells you if it is on track, a stretch, or one for later.</p>
+    <div class="two">
+      <div><label for="goal1" id="goal1Label">Goal</label><input id="goal1" placeholder="m:ss"><div class="hint" id="goal1Hint"></div></div>
+      <div><label for="goal2" id="goal2Label">Second goal</label><input id="goal2" placeholder="m:ss"><div class="hint" id="goal2Hint"></div></div>
+    </div>
+  </div>
+
+  <div class="card trk" style="margin-bottom:14px">
     <h4 style="margin:0 0 3px;font-size:14px">Your fitness</h4>
     <p class="hint" style="margin:0 0 14px">Two numbers, not one. A distance race tells us your aerobic fitness. A flat sprint tells us your speed. Most training apps only ask for the first one, which is why they're bad at the 800.</p>
     <div class="three">
       <div><label>Best recent distance race</label>
-        <select id="seedD"><option value="1600">1600m</option><option value="3200" selected>3200m</option><option value="5000">5000m</option><option value="8000">5K XC / 8000m</option></select>
+        <select id="seedD"><option value="1600">1600m</option><option value="3200" selected>3200m</option><option value="5000">5000m / 5K XC</option><option value="8000">8000m / 8K XC</option></select>
       </div>
       <div><label>Time (mm:ss)</label><input id="seedT" value="11:20" placeholder="11:20">
         <div class="hint">Recent and honest beats old and flattering.</div></div>
@@ -288,7 +300,7 @@ body.endurance .end{display:block}
     <div class="three">
       <div><label for="eRace">Distance</label><select id="eRace"><option value="10k">10K</option><option value="15k">15K</option><option value="half">Half marathon</option><option value="marathon" selected>Marathon</option><option value="50k">50K</option><option value="50mi">50 mile</option></select></div>
       <div><label for="eGoal">Goal time (optional)</label><input id="eGoal" placeholder="h:mm:ss">
-        <div class="hint">Blank uses what your recent race supports.</div></div>
+        <div class="hint" id="eGoalHint">Blank uses what your recent race supports.</div></div>
       <div><label for="eStart">Plan starts</label><input id="eStart" type="date"></div>
     </div>
     <div id="races" style="margin-top:14px"></div>
@@ -390,6 +402,7 @@ body.endurance .end{display:block}
   <p class="sub" id="s2sub"></p>
   <div class="kpis" id="kpis"></div>
 
+  <div id="goalbox"></div>
   <div class="card" style="margin-bottom:16px">
     <div id="progress"></div>
     <div id="others"></div>
@@ -438,6 +451,7 @@ body.endurance .end{display:block}
   <div class="kpis" id="wkpis"></div>
   <div id="wdone"></div>
   <div id="wbody"></div>
+  <div id="wgoal"></div>
   <button class="back" onclick="go(3)">← back to week</button>
 </section>
 
@@ -1017,12 +1031,13 @@ function buildWeek(wi){
    this classic script needing to know anything about Firebase. */
 const CLOUD_FIELD_IDS=['ev','ev2','dpw','seedD','seedT','spD','spT','vol','peak','start','maxSess',
   'lthr','hrmax','hrrest','hrcap','pSUB','pT','pI','pR','pUnit',
-  'pr800','pr1600','pr3200','pr5000','tage'];
+  'pr800','pr1600','pr3200','pr5000','tage','goal1','goal2'];
 // ignore a dropdown value that is not one of its options
 const setField=(el,v)=>{const was=el.value; el.value=v; if(el.tagName==='SELECT'&&el.selectedIndex<0) el.value=was;};
 window.collectSettings=function(){
   const data={};
   CLOUD_FIELD_IDS.forEach(id=>{const el=document.getElementById(id); if(el) data[id]=el.value;});
+  ['goal1','goal2'].forEach(id=>{if(!data[id].trim()) delete data[id];});   // seasons saved before goals existed stay identical
   data.method=method;
   data.meets=meets;
   return data;
@@ -1032,9 +1047,10 @@ window.applySettings=function(data){
   CLOUD_FIELD_IDS.forEach(id=>{
     if(data[id]!==undefined){const el=document.getElementById(id); if(el) setField(el,data[id]);}
   });
+  ['goal1','goal2'].forEach(id=>{if(data[id]===undefined) document.getElementById(id).value='';});
   if(data.method && METHODS[data.method]) method=data.method;
   if(Array.isArray(data.meets)) meets=data.meets;
-  drawMethods(); drawMeets(); drawHR();
+  drawMethods(); drawMeets(); drawHR(); drawGoals();
 };
 
 /* ============ BUILD ============ */
@@ -1046,6 +1062,12 @@ function build(opts){
   S={ev:g('ev'),ev2:g('ev2'),dpw:+g('dpw'),vol:+g('vol'),peak:+g('peak'),method,start:g('start'),maxSess:+g('maxSess')||0};
   const seedD=+g('seedD'), seedT=parseT(g('seedT'));
   if(!seedT)return stop('Enter a seed time like 11:20');
+  S.goals=[];
+  for(const [id,ev] of [['goal1',S.ev],['goal2',S.ev2]]){
+    if(!ev||!g(id).trim()||(id==='goal2'&&S.ev2===S.ev)) continue;
+    const t=parseT(g(id)); if(!goalOk(ev,t)) return stop(`Check your ${evName(ev)} goal. Enter it like 4:50, or leave it blank`);
+    S.goals.push({ev,t});
+  }
   if(!S.start)return stop('Pick a season start date');
   const valid=meets.filter(m=>m.dt).sort((a,b)=>a.dt<b.dt?-1:1);
   if(!valid.length)return stop('Add at least one meet with a date');
@@ -1112,7 +1134,7 @@ function renderSeason(){
 
   const stale=['800','1600','3200','5000'].filter(e=>S.prs[e]>0&&S.prs[e]<(e==='800'?PLAN.est800:equiv(+e,PLAN.V0))-1);
   document.getElementById('vdotline').innerHTML=
-    `VDOT ${PLAN.V0.toFixed(1)} → <b>${PLAN.Vend.toFixed(1)}</b> projected by championship (+${PLAN.gain.toFixed(1)}), seeded from ${PLAN.seedD>=8000?'5K XC':PLAN.seedD+'m'} in ${fmt(PLAN.seedT)}.
+    `VDOT ${PLAN.V0.toFixed(1)} → <b>${PLAN.Vend.toFixed(1)}</b> projected by championship (+${PLAN.gain.toFixed(1)}), seeded from ${PLAN.seedD+'m'} in ${fmt(PLAN.seedT)}.
      Week-1 equivalents: 800 ${fmt(PLAN.est800)} · 1600 ${fmt(equiv(1600,PLAN.V0))} · 3200 ${fmt(equiv(3200,PLAN.V0))} · 5K ${fmt(equiv(5000,PLAN.V0))}.
      ${stale.length?`<b style="color:var(--accent2)">Seed looks stale:</b> the ${stale.join(', ')} PR${stale.length>1?'s are':' is'} faster than this seed implies. Paces are anchored low — re-seed from the best recent race.`:''}`;
 
@@ -1329,6 +1351,7 @@ function go(n){[1,2,3,4,5].forEach(i=>{document.getElementById('s'+i).classList.
 })();
 </script>
 <script src="js/endurance.js"></script>
+<script src="js/goals.js"></script>
 <script src="js/season.js"></script>
 <script src="js/export.js"></script>
 <script src="js/strava.js"></script>
