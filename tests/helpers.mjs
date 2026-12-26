@@ -1,7 +1,7 @@
 // Shared test plumbing: a static file server, a browser, and local copies of
 // the Firebase SDK files that the live page loads from Google's CDN.
 import http from 'node:http';
-import { readFile } from 'node:fs/promises';
+import { readFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
@@ -58,3 +58,16 @@ export async function open(browser, url, { viewport = DESKTOP, config, cloud = t
 }
 
 export const noSideScroll = page => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+
+export const shot = async (page, name) => {
+  await mkdir(path.join(ROOT, 'test-output'), { recursive: true });
+  await page.screenshot({ path: path.join(ROOT, 'test-output', name + '.png') });
+};
+/* Set Setup fields and meets, then press the real Build button. */
+export async function buildSeason(page, { fields = {}, meets, method } = {}) {
+  await page.evaluate(({ fields, m, k }) => {
+    for (const [id, v] of Object.entries({ start: '2027-01-04', ...fields })) document.getElementById(id).value = v;
+    meets = m; if (k) method = k; drawMeets(); drawMethods();
+  }, { fields, k: method, m: meets || [{ nm: 'Invite', dt: '2027-02-20', ty: 'C' }, { nm: 'State', dt: '2027-04-10', ty: 'A' }] });
+  await page.locator('#s1 button.btn:has-text("Build my season")').click();
+}

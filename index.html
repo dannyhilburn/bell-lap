@@ -122,6 +122,28 @@ tr.meetwk td{background:#1f1728}
   .seg h5 span{float:none!important;display:block!important;margin-top:4px}
   .auth-name{max-width:76px}
 }
+/* check-off, progress, Today */
+.ck{padding:9px 12px;font-size:12.5px}
+.ck.on{background:rgba(46,194,126,.16);border-color:var(--t);color:#8ff0c0}
+.day{display:flex;flex-direction:column}
+.day .ckrow{margin-top:auto;padding-top:9px}
+.day .ckrow .ck{width:100%;max-width:none}
+.day .dt{font-size:11px;color:var(--faint);margin-bottom:6px}
+.day.done .tt{color:var(--dim)}
+.wkdone{color:var(--t);font-size:11px;margin-top:2px}
+#wdone{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+#wdone .hint{margin:0}
+#progress h4{margin:0;font-size:14px}
+.prow{display:flex;justify-content:space-between;align-items:baseline}
+.ptrack{height:9px;border-radius:9px;background:var(--panel2);border:1px solid var(--line);overflow:hidden;margin:9px 0 8px}
+.ptrack div{height:100%;background:var(--t)}
+.tcard{margin-top:18px;display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;border-left:3px solid var(--accent)}
+.tcard .k{width:100%;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--dim)}
+.tcard .tl{flex:1;min-width:190px;font-size:15px}
+.tcard .dd{display:block;font-size:12.5px;color:var(--dim)}
+.tcard .tb{display:flex;gap:8px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 28px);background:#2c1c3a;border:1px solid #6d3f8f;color:#e9d9ff;border-radius:10px;padding:12px 15px;font-size:13px;z-index:60;box-shadow:0 8px 30px #000a}
+.toast button{margin-left:12px;background:none;border:0;color:#fff;font:700 13px/1 inherit;text-decoration:underline;cursor:pointer;padding:8px 4px}
 .back{background:none;border:0;color:var(--dim);cursor:pointer;font:600 13px/1 inherit;padding:0;margin:22px 0 0}
 .doc{max-width:760px}
 .doc p{color:var(--dim);font-size:14px}
@@ -147,6 +169,8 @@ tr.meetwk td{background:#1f1728}
 </div></header>
 
 <div class="wrap">
+
+<div id="today"></div>
 
 <!-- ================= 1 SETUP ================= -->
 <section id="s1">
@@ -295,6 +319,8 @@ tr.meetwk td{background:#1f1728}
   <p class="sub" id="s2sub"></p>
   <div class="kpis" id="kpis"></div>
 
+  <div class="card" id="progress" style="margin-bottom:16px"></div>
+
   <div class="card" style="margin-bottom:16px">
     <h4 style="margin:0 0 2px;font-size:14px">Your training paces</h4>
     <p class="hint" style="margin:0 0 13px" id="vdotline"></p>
@@ -328,6 +354,7 @@ tr.meetwk td{background:#1f1728}
   <h2 id="s4h">Workout</h2>
   <p class="sub" id="s4sub"></p>
   <div class="kpis" id="wkpis"></div>
+  <div id="wdone"></div>
   <div id="wbody"></div>
   <button class="back" onclick="go(3)">← back to week</button>
 </section>
@@ -432,7 +459,12 @@ wk12  4×1000m @ 3:26  rest 180s  [down week]</pre>
 
 </div>
 
+<div id="toast" class="toast hide" role="status"></div>
+<script src="js/config.js"></script>
+<script src="js/progress-data.js"></script>
 <script>
+/* meet names are typed by people and can arrive in a shared backup, so never let them act as HTML */
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* ============ PACE ENGINE (Daniels VDOT, verified vs published tables) ============ */
 const vo2=v=>-4.60+0.182258*v+0.000104*v*v;
 const pctMax=t=>0.8+0.1894393*Math.exp(-0.012778*t)+0.2989558*Math.exp(-0.1932605*t);
@@ -558,8 +590,8 @@ function addMeet(nm,dt,ty){
 function drawMeets(){
   document.getElementById('meets').innerHTML=meets.map((m,i)=>`
    <div class="meetrow">
-    <div><label${i?' style="display:none"':''}>Meet name</label><input value="${m.nm}" oninput="meets[${i}].nm=this.value"></div>
-    <div><label${i?' style="display:none"':''}>Date</label><input type="date" value="${m.dt}" onchange="meets[${i}].dt=this.value"></div>
+    <div><label${i?' style="display:none"':''}>Meet name</label><input value="${esc(m.nm)}" oninput="meets[${i}].nm=this.value"></div>
+    <div><label${i?' style="display:none"':''}>Date</label><input type="date" value="${esc(m.dt)}" onchange="meets[${i}].dt=this.value"></div>
     <div><label${i?' style="display:none"':''}>Priority</label><select onchange="meets[${i}].ty=this.value">
       <option value="C"${m.ty=='C'?' selected':''}>C · train through</option>
       <option value="B"${m.ty=='B'?' selected':''}>B · small taper</option>
@@ -886,6 +918,8 @@ function buildWeek(wi){
 const CLOUD_FIELD_IDS=['ev','ev2','dpw','seedD','seedT','spD','spT','vol','peak','start','maxSess',
   'lthr','hrmax','hrrest','hrcap','pSUB','pT','pI','pR','pUnit',
   'pr800','pr1600','pr3200','pr5000','tage'];
+// ignore a dropdown value that is not one of its options
+const setField=(el,v)=>{const was=el.value; el.value=v; if(el.tagName==='SELECT'&&el.selectedIndex<0) el.value=was;};
 window.collectSettings=function(){
   const data={};
   CLOUD_FIELD_IDS.forEach(id=>{const el=document.getElementById(id); if(el) data[id]=el.value;});
@@ -896,7 +930,7 @@ window.collectSettings=function(){
 window.applySettings=function(data){
   if(!data) return;
   CLOUD_FIELD_IDS.forEach(id=>{
-    if(data[id]!==undefined){const el=document.getElementById(id); if(el) el.value=data[id];}
+    if(data[id]!==undefined){const el=document.getElementById(id); if(el) setField(el,data[id]);}
   });
   if(data.method && METHODS[data.method]) method=data.method;
   if(Array.isArray(data.meets)) meets=data.meets;
@@ -904,14 +938,16 @@ window.applySettings=function(data){
 };
 
 /* ============ BUILD ============ */
-function build(){
+/* opts.quiet rebuilds a saved season: no alerts, no change of screen */
+function build(opts){
+  const quiet=!!(opts&&opts.quiet), stop=msg=>{if(!quiet)alert(msg);return false;};
   const g=id=>document.getElementById(id).value;
   S={ev:g('ev'),ev2:g('ev2'),dpw:+g('dpw'),vol:+g('vol'),peak:+g('peak'),method,start:g('start'),maxSess:+g('maxSess')||0};
   const seedD=+g('seedD'), seedT=parseT(g('seedT'));
-  if(!seedT){alert('Enter a seed time like 11:20');return;}
-  if(!S.start){alert('Pick a season start date');return;}
+  if(!seedT)return stop('Enter a seed time like 11:20');
+  if(!S.start)return stop('Pick a season start date');
   const valid=meets.filter(m=>m.dt).sort((a,b)=>a.dt<b.dt?-1:1);
-  if(!valid.length){alert('Add at least one meet with a date');return;}
+  if(!valid.length)return stop('Add at least one meet with a date');
   const champ=valid.filter(m=>m.ty==='A').pop()||valid[valid.length-1];
 
   const V=vdot(seedD,seedT);
@@ -952,8 +988,9 @@ function build(){
   PLAN={V0:V,V,weeks,champ,nw,est800,ASR,vVO2,vMax,seedD,seedT,gain,tage,userPace,
         Vend:weeks[nw-1].V};
 
-  renderSeason(); go(2);
-  if(window.__onSeasonBuilt) window.__onSeasonBuilt();
+  renderSeason(); if(!quiet) go(2);
+  if(window.__onSeasonBuilt) window.__onSeasonBuilt(quiet);
+  return true;
 }
 
 /* ============ RENDER ============ */
@@ -1039,7 +1076,7 @@ function renderSeason(){
       <td class="mono" style="font-size:12px">${w.V.toFixed(1)}<br><span style="color:var(--faint);font-size:11px">T ${perMi(tv)}</span></td>
       <td class="mono" style="font-size:12px">${fmt(gl.t)}${gl.src==='PR floor'?'<br><span style="color:var(--accent2);font-size:10px">PR floor</span>':''}</td>
       <td><div style="display:flex;align-items:center;gap:8px"><div class="bar" style="width:${w.vol.mi/mx*60}px"></div><span class="mono" style="font-size:12px">${w.vol.mi}</span></div></td>
-      <td>${w.meet?`<span class="chip" style="background:${w.meet.ty=='A'?'var(--r)':w.meet.ty=='B'?'var(--cv)':'var(--line)'};color:${w.meet.ty=='C'?'var(--dim)':'#0c0a10'}">${w.meet.ty}</span> <span style="font-size:11.5px;color:var(--dim)">${w.meet.nm||'Meet'}</span>`:''}</td>
+      <td>${w.meet?`<span class="chip" style="background:${w.meet.ty=='A'?'var(--r)':w.meet.ty=='B'?'var(--cv)':'var(--line)'};color:${w.meet.ty=='C'?'var(--dim)':'#0c0a10'}">${w.meet.ty}</span> <span style="font-size:11.5px;color:var(--dim)">${esc(w.meet.nm||'Meet')}</span>`:''}</td>
     </tr>`;}).join('');
   ['n2','n3','n4'].forEach(id=>document.getElementById(id).disabled=false);
 }
@@ -1063,11 +1100,11 @@ function openWeek(i){
     return `<div class="day ${clickable?'q':''}" ${clickable?`onclick="openWorkout(${j})"`:''}
       ${d.tag?`style="border-left-color:${col[d.tag]}"`:d.type==='race'?'style="border-left:3px solid var(--r)"':''}>
       <div class="dn">${d.d}${d.sess&&d.sess.ampm?' · '+d.sess.ampm:''}</div>
-      <div class="tt">${d.title}</div><div class="dd">${d.sub||''}</div>
+      <div class="tt">${esc(d.title)}</div><div class="dd">${d.sub||''}</div>
       <div class="dd" style="color:var(--faint)">${d.detail||''}</div>
       <div class="mi">${d.mi||0} mi${clickable?' · tap for splits →':''}</div></div>`;
   }).join('');
-  go(3);
+  decorateWeek(); go(3);
 }
 
 function openWorkout(j){
@@ -1101,7 +1138,7 @@ function openWorkout(j){
         ? `Your projected fitness this week would suggest something slower than you have already run, so the goal is held at your <b>${fmt(gl.pr)}</b> PR. You will never be shown a goal slower than your own PR.`
         : `Projected from your week ${curWeek+1} fitness (VDOT ${V.toFixed(1)}), not from where you started. It gets faster each week as your projected fitness rises${gl.pr?`, and is floored at the ${fmt(gl.pr)} PR`:''}.`}
       </div>`;
-    go(4); return;
+    decorateWorkout(); go(4); return;
   }
 
   const wu=wuMiles(w.vol.mi);
@@ -1116,7 +1153,7 @@ function openWorkout(j){
       <div class="kpi"><div class="l">Gap between</div><div class="v" style="font-size:13px">6+ hrs</div></div>`;
     document.getElementById('wbody').innerHTML=am.html+pm.html+
       `<div class="note" style="margin-top:11px">${d.sess.note}</div>`;
-    go(4); return;
+    decorateWorkout(); go(4); return;
   }
 
   const s=d.sess, blk=sessionBlock(s,wu,P,hr,'');
@@ -1128,7 +1165,7 @@ function openWorkout(j){
     <div class="kpi"><div class="l">Session time</div><div class="v">${fmt(blk.sec)}</div></div>
     <div class="kpi"><div class="l">Blood lactate</div><div class="v" style="font-size:13px">${lac}</div></div>`;
   document.getElementById('wbody').innerHTML=blk.html;
-  go(4);
+  decorateWorkout(); go(4);
 }
 
 /* one quality session's HTML + stats — shared by the single-session view and the
@@ -1163,7 +1200,8 @@ function sessionBlock(s,wu,P,hr,laneLabel){
 
 /* ============ NAV ============ */
 function go(n){[1,2,3,4,5].forEach(i=>{document.getElementById('s'+i).classList.toggle('hide',i!==n);
-  document.getElementById('n'+i).classList.toggle('on',i===n);});window.scrollTo(0,0);}
+  document.getElementById('n'+i).classList.toggle('on',i===n);});
+  document.getElementById('today').classList.toggle('hide',n>2);window.scrollTo(0,0);}
 
 /* ============ INIT ============ */
 (function(){
@@ -1185,6 +1223,7 @@ function go(n){[1,2,3,4,5].forEach(i=>{document.getElementById('s'+i).classList.
   drawMethods();
 })();
 </script>
+<script src="js/season.js"></script>
 
 <!-- ---- Google sign-in (Firebase Auth) + saved settings (Firestore) ----
      Phase 2 of the roadmap's "Secure login" item. Signing in now saves your
@@ -1315,8 +1354,10 @@ async function loadSettingsFromCloud(uid){
 }
 
 // build() (main app script) calls this after every successful season build
-window.__onSeasonBuilt = function(){
-  if(auth.currentUser) saveSettingsToCloud();
+const afterBuild = window.__onSeasonBuilt;
+window.__onSeasonBuilt = function(quiet){
+  if(afterBuild) afterBuild(quiet);
+  if(!quiet && auth.currentUser) saveSettingsToCloud();
 };
 
 onAuthStateChanged(auth, (user)=>{
