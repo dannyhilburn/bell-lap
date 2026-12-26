@@ -142,6 +142,22 @@ tr.meetwk td{background:#1f1728}
 .tcard .tl{flex:1;min-width:190px;font-size:15px}
 .tcard .dd{display:block;font-size:12.5px;color:var(--dim)}
 .tcard .tb{display:flex;gap:8px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.acts label.btn{margin:0;color:var(--ink);text-transform:none;letter-spacing:0;font-weight:400;line-height:normal;display:inline-block}
+.link{display:inline;color:var(--accent2);text-decoration:underline;cursor:pointer;font-size:inherit;text-transform:none;letter-spacing:0;padding:10px 0}
+#printView{display:none}
+@media print{
+  body.printing{background:#fff;color:#000}
+  body.printing>*{display:none!important}
+  body.printing #printView{display:block!important;font-size:11px;line-height:1.4}
+  #printView h1{font-size:18px;margin:0 0 4px}
+  #printView h2{font-size:12.5px;margin:12px 0 3px;border-bottom:1.5px solid #000}
+  #printView section{break-inside:avoid}
+  #printView table{min-width:0;font-size:10.5px}
+  #printView td{padding:3px 6px;border-bottom:1px solid #ccc;vertical-align:top}
+  #printView .b{width:20px;font-size:13px}#printView .a{width:86px}#printView .n{width:150px;font-weight:700}#printView .mm{width:46px;text-align:right}
+  #printView .r{color:#777}
+}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 28px);background:#2c1c3a;border:1px solid #6d3f8f;color:#e9d9ff;border-radius:10px;padding:12px 15px;font-size:13px;z-index:60;box-shadow:0 8px 30px #000a}
 .toast button{margin-left:12px;background:none;border:0;color:#fff;font:700 13px/1 inherit;text-decoration:underline;cursor:pointer;padding:8px 4px}
 .back{background:none;border:0;color:var(--dim);cursor:pointer;font:600 13px/1 inherit;padding:0;margin:22px 0 0}
@@ -311,6 +327,7 @@ tr.meetwk td{background:#1f1728}
   </div>
 
   <button class="btn" onclick="build()">Build my season →</button>
+  <p class="hint" style="margin-top:14px">Have a Bell Lap backup? <label class="link" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">Restore it<input type="file" accept=".json,application/json" hidden onchange="restoreFile(this)"></label></p>
 </section>
 
 <!-- ================= 2 SEASON ================= -->
@@ -319,7 +336,15 @@ tr.meetwk td{background:#1f1728}
   <p class="sub" id="s2sub"></p>
   <div class="kpis" id="kpis"></div>
 
-  <div class="card" id="progress" style="margin-bottom:16px"></div>
+  <div class="card" style="margin-bottom:16px">
+    <div id="progress"></div>
+    <div class="acts">
+      <button type="button" class="btn ghost" onclick="printSeason()">Print or PDF</button>
+      <button type="button" class="btn ghost" onclick="exportCalendar()">Calendar file</button>
+      <button type="button" class="btn ghost" onclick="exportBackup()">Back up</button>
+      <label class="btn ghost" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">Restore<input type="file" accept=".json,application/json" hidden onchange="restoreFile(this)"></label>
+    </div>
+  </div>
 
   <div class="card" style="margin-bottom:16px">
     <h4 style="margin:0 0 2px;font-size:14px">Your training paces</h4>
@@ -346,6 +371,7 @@ tr.meetwk td{background:#1f1728}
   <p class="sub" id="s3sub"></p>
   <div id="weekwarn"></div>
   <div class="days" id="days" style="margin-top:14px"></div>
+  <div class="acts"><button type="button" class="btn ghost" onclick="shareWeek()">Share this week</button></div>
   <button class="back" onclick="go(2)">← back to season</button>
 </section>
 
@@ -459,6 +485,7 @@ wk12  4×1000m @ 3:26  rest 180s  [down week]</pre>
 
 </div>
 
+<div id="printView"></div>
 <div id="toast" class="toast hide" role="status"></div>
 <script src="js/config.js"></script>
 <script src="js/progress-data.js"></script>
@@ -1224,6 +1251,7 @@ function go(n){[1,2,3,4,5].forEach(i=>{document.getElementById('s'+i).classList.
 })();
 </script>
 <script src="js/season.js"></script>
+<script src="js/export.js"></script>
 
 <!-- ---- Google sign-in (Firebase Auth) + saved settings (Firestore) ----
      Phase 2 of the roadmap's "Secure login" item. Signing in now saves your
