@@ -345,6 +345,7 @@ tr.meetwk td{background:#1f1728}
       <button type="button" class="btn ghost" onclick="exportBackup()">Back up</button>
       <label class="btn ghost" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">Restore<input type="file" accept=".json,application/json" hidden onchange="restoreFile(this)"></label>
     </div>
+    <div id="strava"></div>
   </div>
 
   <div class="card" style="margin-bottom:16px">
@@ -1253,6 +1254,7 @@ function go(n){[1,2,3,4,5].forEach(i=>{document.getElementById('s'+i).classList.
 </script>
 <script src="js/season.js"></script>
 <script src="js/export.js"></script>
+<script src="js/strava.js"></script>
 
 <!-- ---- Sign-in (Firebase Auth) + season sync (Firestore) ----
      One document per athlete at athletes/{uid}, locked down by firestore.rules

@@ -6,7 +6,7 @@
 const BLStore=(function(){
   const PRE='bellLap.v1.', ACTIVE='bellLap.v1.active';
   let owner='anon', state=BLData.empty(), works=true;
-  const listeners=[];
+  const listeners=[], ownerListeners=[];
   const get=k=>{try{return localStorage.getItem(k);}catch(e){works=false;return null;}};
   const put=(k,v)=>{try{localStorage.setItem(k,v);return true;}catch(e){works=false;return false;}};
   const drop=k=>{try{localStorage.removeItem(k);}catch(e){}};
@@ -23,10 +23,10 @@ const BLStore=(function(){
   owner=get(ACTIVE)||'anon'; state=read(owner);
   return {
     get state(){return state;}, get owner(){return owner;}, get works(){return works;},
-    onChange(f){listeners.push(f);},
-    read, 
+    onChange(f){listeners.push(f);}, onOwner(f){ownerListeners.push(f);},
+    read,
     reload(){state=BLData.mergeSame(state,read(owner));},
-    use(o){owner=o; state=read(o); o==='anon'?drop(ACTIVE):put(ACTIVE,o);},
+    use(o){const was=owner; owner=o; state=read(o); o==='anon'?drop(ACTIVE):put(ACTIVE,o); if(was!==o) ownerListeners.forEach(f=>f(was,o));},
     absorb(other){state=BLData.mergeSame(state,other); save();},        // from the cloud: no change event, so no echo
     absorbSignedOut(){
       const anon=read('anon'); if(owner==='anon'||!BLData.hasData(anon)) return false;
