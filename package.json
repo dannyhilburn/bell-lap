@@ -13,7 +13,7 @@
     "@firebase/rules-unit-testing": "^5.0.2",
     "@playwright/test": "^1.66.1",
     "firebase": "^12.18.0",
-    "firebase-tools": "^16.0.1",
+    "firebase-tools": "^15.40.0",
     "ical.js": "^2.2.1"
   }
 }

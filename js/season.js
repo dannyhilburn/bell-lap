@@ -43,6 +43,12 @@ const BLStore=(function(){
       const c={d:done?1:0,t:stamp(state.checks[key]&&state.checks[key].t)}; if(done&&src) c.s=src;
       state.checks[key]=c; return changed();
     },
+    switchTo(season){
+      const old=state.season;
+      state.season={t:stamp(old&&old.t),settings:season.settings};
+      if(old) state=BLData.mergeSame(state,Object.assign(BLData.empty(),{others:[old]}));
+      return changed();
+    },
     // make this browser match `target` exactly, as new actions, so the result also wins when it syncs
     replaceWith(target){
       const now=Date.now(), next=BLData.cleanState(target);
@@ -145,6 +151,17 @@ function decorateSeason(){
   });
 }
 
+/* Seasons set aside when signed-out work met an account that already had one. */
+function otherSeasons(){const s=BLStore.state; return s.others.filter(o=>!BLData.sameSeason(o,s.season));}
+function drawOthers(){
+  document.getElementById('others').innerHTML=otherSeasons().map((o,i)=>`<div class="note" style="margin-top:12px">You also have a saved ${esc(o.settings.mode==='endurance'?'Endurance':o.settings.ev+'m')} season starting ${niceDay(o.settings.start)}.
+    <button type="button" class="btn ghost" style="margin-left:8px" onclick="useOther(${i})">Switch to it</button></div>`).join('');
+}
+function useOther(i){
+  BLStore.switchTo(otherSeasons()[i]); showSavedSeason(); go(2);
+  say('Switched. Your other season is still saved here.');
+}
+
 /* ============ TODAY ============ */
 function openDay(date){
   const x=seasonDays().find(x=>x.date===date); if(!x) return;
@@ -165,7 +182,7 @@ function drawToday(){
   else body=`<div class="tl"><b>Rest day</b>${next?`<span class="dd">Next, ${niceDay(next.date)}: ${esc(next.day.title)}</span>`:''}</div>${next?`<div class="tb">${go2(next.date,'See next')}</div>`:''}`;
   el.innerHTML=`<div class="card tcard"><div class="k">Today · ${niceDay(now)}</div>${body}</div>`;
 }
-function refreshProgress(){ if(!PLAN) return; decorateSeason(); decorateWeek(); decorateWorkout(); drawToday(); }
+function refreshProgress(){ if(!PLAN) return; decorateSeason(); drawOthers(); decorateWeek(); decorateWorkout(); drawToday(); }
 
 /* ============ SAVE AND RESTORE THE SEASON ============ */
 let currentSeasonSettings=null;

@@ -1,0 +1,23 @@
+rules_version = '2';
+// Each athlete can reach one document: their own. Everything else is closed.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /athletes/{uid} {
+      function own() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+      // Only the fields the app uses, so nothing personal can creep in.
+      function valid() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(['settings', 'settingsT', 'others', 'checks', 'updatedAt'])
+          && d.updatedAt == request.time
+          && (!('settings' in d) || (d.settings is map && d.settings.size() <= 81))
+          && (!('settingsT' in d) || d.settingsT is number)
+          && (!('others' in d) || (d.others is list && d.others.size() <= 5))
+          && (!('checks' in d) || (d.checks is map && d.checks.size() <= 3000));
+      }
+      allow get, delete: if own();
+      allow create, update: if own() && valid();
+    }
+  }
+}

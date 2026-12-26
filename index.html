@@ -338,6 +338,7 @@ tr.meetwk td{background:#1f1728}
 
   <div class="card" style="margin-bottom:16px">
     <div id="progress"></div>
+    <div id="others"></div>
     <div class="acts">
       <button type="button" class="btn ghost" onclick="printSeason()">Print or PDF</button>
       <button type="button" class="btn ghost" onclick="exportCalendar()">Calendar file</button>
@@ -1253,18 +1254,17 @@ function go(n){[1,2,3,4,5].forEach(i=>{document.getElementById('s'+i).classList.
 <script src="js/season.js"></script>
 <script src="js/export.js"></script>
 
-<!-- ---- Google sign-in (Firebase Auth) + saved settings (Firestore) ----
-     Phase 2 of the roadmap's "Secure login" item. Signing in now saves your
-     Setup-page inputs to Firestore (one document per athlete, keyed by uid,
-     locked down by security rules so only that athlete can read/write it)
-     and reloads them the next time you sign in. Season/week/workout data
-     itself is still generated fresh each time, not persisted. Signed-in
-     state never gates existing app functionality. -->
+<!-- ---- Sign-in (Firebase Auth) + season sync (Firestore) ----
+     One document per athlete at athletes/{uid}, locked down by firestore.rules
+     so only that athlete can reach it. It holds Setup inputs and check-offs,
+     never a name, email or photo. The plan itself is rebuilt from the inputs.
+     The browser copy (js/season.js) always comes first: signing in is never
+     required, and nothing here can block the app. -->
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
-import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged }
+import { getAuth, GoogleAuthProvider, OAuthProvider, signInWithPopup, signOut, onAuthStateChanged, connectAuthEmulator }
   from "https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js";
-import { getFirestore, doc, setDoc, getDoc, serverTimestamp }
+import { getFirestore, doc, setDoc, getDocFromServer, runTransaction, serverTimestamp, connectFirestoreEmulator }
   from "https://www.gstatic.com/firebasejs/12.18.0/firebase-firestore.js";
 
 const firebaseConfig = {
@@ -1280,6 +1280,13 @@ const authApp = initializeApp(firebaseConfig);
 const auth = getAuth(authApp);
 const db = getFirestore(authApp);
 const googleProvider = new GoogleAuthProvider();
+const microsoftProvider = new OAuthProvider('microsoft.com');
+microsoftProvider.setCustomParameters({ prompt: 'select_account' });
+const flags = window.BELLLAP_CONFIG || {};
+if(flags.emulators){                                  // tests only
+  connectAuthEmulator(auth, flags.emulators.auth, { disableWarnings: true });
+  connectFirestoreEmulator(db, ...flags.emulators.firestore);
+}
 const authWidget = document.getElementById('authWidget');
 
 function mkEl(tag, cls, text){
@@ -1293,8 +1300,14 @@ function renderSignedOut(){
   authWidget.innerHTML = '';
   const btn = mkEl('button', 'btn ghost auth-btn', 'Sign in with Google');
   btn.type = 'button';
-  btn.addEventListener('click', doSignIn);
+  btn.addEventListener('click', () => doSignIn(googleProvider));
   authWidget.appendChild(btn);
+  if(flags.microsoftSignIn){
+    const ms = mkEl('button', 'btn ghost auth-btn', 'Sign in with Microsoft');
+    ms.type = 'button';
+    ms.addEventListener('click', () => doSignIn(microsoftProvider));
+    authWidget.appendChild(ms);
+  }
 }
 
 function renderSignedIn(user){
@@ -1326,23 +1339,27 @@ function showAuthMsg(text){
   authMsgTimer = setTimeout(()=>{ if(m && m.parentNode) m.remove(); }, 4000);
 }
 
-async function doSignIn(){
+async function doSignIn(provider){
   try{
-    await signInWithPopup(auth, googleProvider);
+    await signInWithPopup(auth, provider);
   }catch(err){
     const code = err && err.code ? err.code : 'unknown';
     if(code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request'){
       // user closed/cancelled the popup — nothing to report
     }else if(code === 'auth/popup-blocked'){
       showAuthMsg('Popup blocked — allow popups for this site to sign in.');
+    }else if(code === 'auth/account-exists-with-different-credential'){
+      showAuthMsg('That email already uses the other sign-in button.');
     }else{
-      console.warn('Google sign-in failed:', code);
+      console.warn('Sign-in failed:', code);
       showAuthMsg('Sign-in failed. Try again.');
     }
   }
 }
 
 async function doSignOut(){
+  // give the last few ticks a moment to reach the account
+  await Promise.race([syncNow(), new Promise(r => setTimeout(r, 4000))]);
   try{
     await signOut(auth);
   }catch(err){
@@ -1350,47 +1367,123 @@ async function doSignOut(){
   }
 }
 
-/* ---- saved settings (Firestore) ----
-   One document per athlete at athletes/{uid}, holding their Setup-page
-   inputs. collectSettings()/applySettings() live on window, defined by the
-   main app script — this module never touches form fields directly. */
-async function saveSettingsToCloud(){
-  if(!auth.currentUser || !window.collectSettings) return;
-  try{
-    await setDoc(doc(db, 'athletes', auth.currentUser.uid), {
-      settings: window.collectSettings(),
-      updatedAt: serverTimestamp()
-    }, {merge: true});
-    showAuthMsg('Settings saved');
-  }catch(err){
-    console.warn('Settings save failed:', err && err.code ? err.code : err);
-    showAuthMsg('Save failed — try again');
-  }
+/* ---- season sync (Firestore) ----
+   Fields: settings, updatedAt (both from before), settingsT, others, checks.
+   `settings` keeps its old shape, so an older copy of the app still works. */
+const athleteDoc = uid => doc(db, 'athletes', uid);
+function fromCloud(data){
+  if(!data) return BLData.empty();
+  const t = data.settingsT || (data.updatedAt && data.updatedAt.toMillis ? data.updatedAt.toMillis() : 0);
+  return BLData.cleanState({ season: data.settings ? { t, settings: data.settings } : null, others: data.others, checks: data.checks });
+}
+function toCloud(state){
+  const out = { others: state.others, checks: state.checks, updatedAt: serverTimestamp() };
+  if(state.season){ out.settings = state.season.settings; out.settingsT = state.season.t; }
+  return out;
 }
 
-async function loadSettingsFromCloud(uid){
-  if(!window.applySettings) return;
+let syncing = null, syncAgain = false, pending = false, lastSync = 0, syncTimer = null;
+function syncNow(){
+  if(!auth.currentUser || BLStore.owner !== auth.currentUser.uid) return Promise.resolve();
+  if(syncing){ syncAgain = true; return syncing; }
+  syncing = syncOnce(auth.currentUser.uid).finally(() => {
+    syncing = null;
+    if(syncAgain){ syncAgain = false; return syncNow(); }
+  });
+  return syncing;
+}
+async function syncOnce(uid){
+  clearTimeout(syncTimer);
+  const before = BLStore.state.season;
+  let merged, wrote = false;
+  pending = false;                                    // a tick made while this runs sets it again
   try{
-    const snap = await getDoc(doc(db, 'athletes', uid));
-    if(snap.exists() && snap.data().settings){
-      window.applySettings(snap.data().settings);
-      showAuthMsg('Loaded your saved settings — Build my season to regenerate your plan');
+    await runTransaction(db, async tx => {
+      const snap = await tx.get(athleteDoc(uid));
+      const cloud = fromCloud(snap.data());
+      merged = BLData.mergeSame(cloud, BLStore.state);
+      wrote = !BLData.same(merged, cloud);
+      if(wrote){ const d = toCloud(merged); tx.set(athleteDoc(uid), d, { mergeFields: Object.keys(d) }); }
+    });
+  }catch(err){
+    pending = true;
+    const code = err && err.code ? err.code : err;
+    console.warn('Sync failed:', code);
+    // Live rules older than firestore.rules may refuse the new fields. Setup still saves the way it always did.
+    if(code === 'permission-denied' && BLStore.state.season && auth.currentUser && auth.currentUser.uid === uid){
+      try{
+        await setDoc(athleteDoc(uid), { settings: BLStore.state.season.settings, updatedAt: serverTimestamp() }, { merge: true });
+        showAuthMsg('Setup saved. Check-offs are in this browser only');
+        return;
+      }catch(e){ /* fall through to the general message */ }
     }
-  }catch(err){
-    console.warn('Settings load failed:', err && err.code ? err.code : err);
+    showAuthMsg('Not synced yet — saved in this browser');
+    return;
   }
+  lastSync = Date.now();
+  if(!auth.currentUser || auth.currentUser.uid !== uid || BLStore.owner !== uid) return;
+  BLStore.absorb(merged);
+  showSynced(before);
+  if(wrote) showAuthMsg('Saved to your account');
+}
+/* Show what arrived from another device, without wiping a form someone is filling in. */
+function showSynced(before){
+  const now = BLStore.state.season;
+  if(!now || BLData.sameSeason(before, now)){ refreshProgress(); return; }
+  const editing = before && !document.getElementById('s1').classList.contains('hide')
+    && !BLData.same(BLData.cleanSettings(window.collectSettings()), before.settings);
+  if(editing) say('A newer season was built on another device. It loads the next time you open this page.');
+  else showSavedSeason();
 }
 
-// build() (main app script) calls this after every successful season build
-const afterBuild = window.__onSeasonBuilt;
-window.__onSeasonBuilt = function(quiet){
-  if(afterBuild) afterBuild(quiet);
-  if(!quiet && auth.currentUser) saveSettingsToCloud();
-};
+BLStore.onChange(() => {
+  pending = true; clearTimeout(syncTimer);
+  syncTimer = setTimeout(retry, 1200);
+});
+function retry(){
+  const user = auth.currentUser; if(!user) return;
+  return BLStore.owner === user.uid ? syncNow() : joinAccount(user);
+}
+window.addEventListener('online', retry);
+document.addEventListener('visibilitychange', () => { if(!document.hidden && (pending || Date.now() - lastSync > 60000)) retry(); });
 
-onAuthStateChanged(auth, (user)=>{
-  if(user){ renderSignedIn(user); loadSettingsFromCloud(user.uid); }
-  else renderSignedOut();
+/* First sign-in on this browser: read the account, then add signed-out progress to it.
+   Until the account has been read, stay on the signed-out copy so nothing is misfiled. */
+let joining = null;
+function joinAccount(user){ return joining || (joining = joinOnce(user).finally(() => { joining = null; })); }
+async function joinOnce(user){
+  let snap;
+  try{ snap = await getDocFromServer(athleteDoc(user.uid)); }
+  catch(err){
+    console.warn('Could not read saved season:', err && err.code ? err.code : err);
+    showAuthMsg('Could not reach your saved season — working in this browser');
+    return;
+  }
+  if(!auth.currentUser || auth.currentUser.uid !== user.uid) return;
+  const cloud = fromCloud(snap.data());
+  BLStore.use(user.uid);
+  BLStore.absorb(cloud);
+  const added = BLStore.absorbSignedOut();
+  if(BLStore.state.season){
+    showSavedSeason();
+    say(added && cloud.season ? 'Signed in. Your progress from this browser was added to your account.' : cloud.season ? 'Your saved season is loaded.' : 'Signed in. Your season is now saved to your account.');
+  } else refreshProgress();
+  await syncNow();
+}
+
+onAuthStateChanged(auth, (user) => {
+  if(user){
+    renderSignedIn(user);
+    retry();
+  } else {
+    renderSignedOut();
+    const was = BLStore.owner;
+    if(was !== 'anon'){
+      // shared computers: leave nothing behind once it is safely in the account
+      if(!pending && lastSync) BLStore.forget(was);
+      BLStore.use('anon'); refreshProgress();
+    }
+  }
 });
 </script>
 </body>
